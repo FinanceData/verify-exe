@@ -158,21 +158,6 @@ verify-exe/
 └─ demo/                # 데모 영상 생성기 (아래)
 ```
 
-## 데모 영상 다시 만들기
-
-영상의 실행·결과 장면은 실제 `evidence.json`·`run.log` 로 그립니다(정답 하드코딩 없음).
-
-```powershell
-python demo/build_data.py outputs/mock_lecture_2024   # 실행 결과 → demo/data.js
-python demo/narration.py                              # 내레이션 + 자막 타이밍 (Liner Gateway TTS)
-python demo/render.py                                 # → dist/VERIFY-exe_demo.mp4 (ffmpeg·playwright 필요)
-```
-
-내레이션은 Liner Gateway 의 `google/gemini-3.8-flash-tts`(목소리 Charon)로, 배경음은 `google/lyria-3-clip-preview` 로 만들었습니다.
-목소리는 TTS 12종을 같은 대본으로 비교해 골랐습니다 — 받아쓰기(ElevenLabs Scribe) 정확도와 청취 평가(Gemini 3.1 Pro) 결과는 [docs/voice-bakeoff.md](docs/voice-bakeoff.md).
-
-브라우저로 `demo/video.html` 을 열면 실시간으로 재생됩니다(`?t=90` 으로 특정 시점).
-
 ---
 
 ## 데이터 규정 준수
