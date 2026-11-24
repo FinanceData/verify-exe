@@ -1,0 +1,45 @@
+{
+ "id": "chatcmpl-b73e5cb892ed40619b217025fed5f9c0",
+ "object": "chat.completion",
+ "created": 1795530518,
+ "model": "openai/gpt-6-luna",
+ "choices": [
+  {
+   "index": 0,
+   "message": {
+    "role": "assistant",
+    "content": "{\"verdict\":\"CHANGED\",\"change_kind\":\"replaced\",\"confidence\":0.98,\"current_value\":\"3.00% (2026년 10월 기준)\",\"proposed_text\":\"한국은행 기준금리는 3.00%입니다(2026년 10월 기준).\",\"reason\":\"E9의 월별 시계열에서 가장 최근 행인 2026년 10월 기준 금리는 3.0%로, 원문의 3.50%와 다릅니다. 한국은행 공식 페이지 E2도 기준금리 3.00%를 표시합니다.\",\"evidence_ids\":[\"E9\",\"E2\"]}",
+    "refusal": null,
+    "reasoning": null,
+    "reasoning_details": [
+     {
+      "type": "reasoning.encrypted",
+      "data": "gAAAAABrBZ8VcbuzGxRAR55R37PciJ048PAI_3YcJs0ZtUE_OliIbQIpvGKPkWD94NjoeGU7c1msR97ApGzeZp9XjGGnT2XOJdgf2GZEwAMMghBqLPq9SuDYcTjavXES47z9J9wjQMP4GRWiyMViZhugI8bqF_lP1lmivvjJKamCx6OHEtRu-E7a5cvww6Y6CKHaULs9B_-TbQngNkr5Tq1Q3TxVjNRtLsT1M-IwHuQmFLDN0OOH3VxeUg038q8Sl1Ht1Uzw41BMhm_KRqYnxrqutF0fBfUcd-fQ_MZlgWuYQG9z-JbBQEk0HDsCww8xSsc9dslmRi7feMsliHDCf81nzLc5YKBX-hX7IqXrMN49jtDTikLPvlFbPHcb_OS8rXXUZHW-pZ7pKXxH5AqQI-HEYW2mhRM42QTi7iuCkgNpemMmRlklOGbeFIMcGMrpl4Fg8MSqsxXHOBxjLNh63x7PnkRLz2H6GKW3QBQKjvtxUl3H2J_B6dUmw3O_XZW_QHX9iIQSr18b3uR06X1F8XYqSu-rzvc37AhKMz9pW7RZskU85230xcf4tmNub0OXGv65NUWy_DaUfgPEL1rb4aP6BkHTuoUxoIPr2Q7F_7QHh98EW9om1MITCeGLAe4IcMHN5i_k2mYwXkiYtlMUu_weFJ-G3H1DIThtEVS1DxagVorKYDZRLYZC4ML3l8mX3BwXwR03AhI3JQPRcibKxapsZFe4FZa1lwRL8m4czy3IirJCtF6HFhzfr4f2o6mDNPlu7W3AzmchYDqVJWnKf_7glEC9IUqLFe1Qh31fXYOU1exLsyZUhSOX9Dmpz_ZN5s6gW23dfHnp_TTuFfitWotf3orPSC3mH4eCM4sIpZ34eYcnTJ8besT5CF30lXZ9n-kGnebio16QT4KI09sAmKLzPfqUwtL-A-YyEa9LlXon0_6ktEFq63F9UMz9_wWflLiPnLWBwl9sSZTkOEjtls-Mr9kJIJRPnneY1hZH_kkb9hyNE5grY7-MRdJqPjBURtqkC-vvWTYfzv6P4DJZJQYIZIrJP1zsAu3MX3qMfsjd9Rn38pSG2x7V0QvFqcRu_jpZN86Zqy3xjpWNJHSTQeUB2zUX_5xxLxcoCNwSwAx6PP_WrEnbn2sKiDHgdhxd874sC1VCmiffRx3GmvK8TUzkZobHGCnELJNmfsjcF9eEYIWIpsEk3D6ZJ3oDT_rF3k-zFRXybyZ530n6YIUk-3-Umz0m-MU4cXg_r_VzLjugIN26GbgOg5PLAgOtDaou00uXpfEOuv396d8zVc2G9eFCXMxAOeN3n7mScJ26tCZTUDvT2hmMMRRLi4utQuhIUYTj-_wHPd0-H7S58ZJRpcukCQ2S5STtHMYM1SEzCtO2uptyG1lp3tIVY_pK74TKAycEju_x6QwV1OrfCfS-ss-KftLlvbcTAd91e7M1tkKWYJkR0-xq0rbNGdGsRGD6ie9WS1GlZKhJqO5eH0tBuvE1PP_dXCYamyWTYP2B4EK_bQoB4Vuw5oNWm45yxMRSHrARmBtoiTKWGVqd6tnT2OW9zzr7lsbmBK8Rp62lSgnsxdzAOpxlZortOE0jL6JyhgiPTCOPLweJmf_npNtJviF5swMpo9oTk4WrQbLtC6LlRtW42wl8iemv60lzg6qpZMhP-oud7-D6cwIqimAFkHg2-0n8ULuS96T_R7nTji2pStctRHFMPvy5d4o86N8vqwfo0SmaUQrefEH_sekHHIaJnYNNVRwR31m21CwJ2j-G9qKFNgXTUfGHKnZiz3UWnWQ6g9Kw-FquIA2Ty9-F9DMOUJRgO4khJ3MsUk6YMNGkI5XOiULc1UugREbnt0S6sfKLbm0LlCfuurADAseI_IpSHvDT8Qq9FUG_Jbc2slZzATBOs0wOPxngO-Ho08vI2sUejoDNSSeOstJA8tmO9K9JtYcy9Wv4oAKfnlq6Mdk5eNZfFYcst0vUEHDfdfLikQnuHMhdMPlJ_gXvpyAnv_xptrQX_Bj_Judcj8eKG7PB6SiBIk_6sEbQzbjctxRy1aUf1zQY2dejFwH3ybMHdkmWyzF3Mt_cckb7h05SFjIOHzcmt7X1-6k3Pv168Mht5lB5h0q1jCKRUqnro03AZy7HhWQKGUdEGCbW_N24h3nY-W6iaFoP9-SEp2C8MUOPGP0cqmoeHt-A8-CvP7y9gMRrJu_d4f5R6mCWuOY03NozYSqKLi_NNxQtRaQwOH1SEjqC5DNKHxx_D99L2C0tt_4y19OKHhwYJVQmSpa8n-H9d3P8jvzNKRFo31dOg4kU7iGAdhTl5HekAkhHoiGelk9zGWRAnALXrs4u0-ooVP9w9lHjtvSlB9WS7me1ohASq4FyVFbDfZqs8OdbkoHm0S7Tm1DTD8GBE13JQIYuo_DNv7Lu_UYCrSh43eNdLpA_-0YM1rqyYlCy20e6ixpsZKSMhIEA4Qy_1YlGSZ-O1Gmq-OsjyhXJSxoU4v78r4o3aQ0gflA1hyq-r8u2C_JB0hMpdrqXNx2MVQRVvGlC7LcIBz0sFHRa4wSCpO5uF_iZ4GUTLVza77UCEo1skQL7foTxMfcjKrwbwSU2-YjTi1IaG4Z68va7j2Simn-YA50Xc06tN59JHlNaSr0UoPZCR3HD_Z-BbvHu5IO4kJC1bDE6FEz8VV7KX70xnuu0GwbqR3-dsgIvxR222O5KRnTiSYR-x8dEfuIYUw9GLdhZknohTUnzBwDyrQuv7sgsvYvTI32KOGJ0DF-RvlQcaBL9fdX7-FJouzWUoCcSTZ3FbbUwMBW9X1muwh2iMVMTu4UWzMEPdJf4DviJCEoNjRQGFxTFOu0Kx1eY5-hF8T8RvnAmoP7HWYW_9qrDVMI8rYExzLqVuz6Cg0Ckq3Pny5MJzQcIwrCxjKl0Xh3DicSbOMuLZcgrWzF0aIE=.eyJlbmRwb2ludF9zbHVnIjoib3BlbmFpL2dwdC02LWx1bmEtMjAyNjA5MjJ8YXp1cmUifQ",
+      "format": "azure-openai-responses-v1",
+      "id": "rs_018cca92f91095bc016b059f12bdcc8190a1849dd0ed366619",
+      "index": 0
+     }
+    ]
+   },
+   "finish_reason": "stop"
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 2252,
+  "completion_tokens": 292,
+  "total_tokens": 2544,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 2249,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 148,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  },
+  "cost": 0.000427425
+ },
+ "routed_model": "openai/gpt-6-luna"
+}

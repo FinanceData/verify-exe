@@ -1,0 +1,33 @@
+{
+ "id": "chatcmpl-fd7b25a97b27484cb9d5a1ad217f5809",
+ "object": "chat.completion",
+ "created": 1795530398,
+ "model": "gpt-6.1-terra",
+ "choices": [
+  {
+   "index": 0,
+   "message": {
+    "role": "assistant",
+    "content": "{\"verdict\":\"UNVERIFIED\",\"change_kind\":null,\"confidence\":0.96,\"current_value\":\"\",\"proposed_text\":\"\",\"reason\":\"E4는 후속 Claude 모델을 언급하지만 코딩 벤치마크 순위를 제시하지 않습니다. 제공된 근거만으로는 원문의 현재 유효성이나 다른 1위 모델을 확인할 수 없습니다.\",\"evidence_ids\":[\"E4\"]}"
+   },
+   "finish_reason": "stop"
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 1757,
+  "completion_tokens": 130,
+  "total_tokens": 1887,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 1754,
+   "cache_write_tokens_details": {
+    "ttl_5m_tokens": 0,
+    "ttl_1h_tokens": 0,
+    "ttl_30m_tokens": 1754
+   }
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 35
+  }
+ }
+}

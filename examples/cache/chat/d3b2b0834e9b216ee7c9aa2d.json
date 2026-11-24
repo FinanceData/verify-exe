@@ -1,0 +1,33 @@
+{
+ "id": "chatcmpl-59692383b05849fc98eb8f69a5b41254",
+ "object": "chat.completion",
+ "created": 1795529992,
+ "model": "gpt-6.1-sol",
+ "choices": [
+  {
+   "index": 0,
+   "message": {
+    "role": "assistant",
+    "content": "{\"verdict\":\"UNVERIFIED\",\"change_kind\":null,\"confidence\":0.97,\"current_value\":\"\",\"proposed_text\":\"\",\"reason\":\"어느 발췌도 원문이 가리키는 개정안의 시행일이 2024년 9월 15일인지 확인해 주지 않습니다. E2·E4의 2025년 개정안 본회의 통과 및 E3의 2026년 하위법령 입법예고만으로는 원문 시행일의 변경이나 해당 개정안의 대체를 판단할 수 없습니다.\",\"evidence_ids\":[\"E1\",\"E2\",\"E3\",\"E4\"]}"
+   },
+   "finish_reason": "stop"
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 1465,
+  "completion_tokens": 146,
+  "total_tokens": 1611,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 1462,
+   "cache_write_tokens_details": {
+    "ttl_5m_tokens": 0,
+    "ttl_1h_tokens": 0,
+    "ttl_30m_tokens": 1462
+   }
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ }
+}

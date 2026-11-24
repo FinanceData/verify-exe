@@ -1,0 +1,1169 @@
+{
+  "doc": {
+    "doc_id": "mock_lecture_2024",
+    "title": "2024년 금융 AI 활용 실무 교안 (가상 예제 — 교육용으로 작성)",
+    "as_of": "2026-11-24",
+    "doc_date": "2024-06",
+    "pages": 24
+  },
+  "summary": {
+    "total": 10,
+    "valid": 0,
+    "changed": 3,
+    "unverified": 7,
+    "elapsed_sec": 50.8,
+    "cost_usd": 0.081828,
+    "api_calls": 16
+  },
+  "claims": [
+    {
+      "claim_id": "C-01",
+      "block_id": "B006",
+      "heading_path": "1. 생성형 AI 도구 현황 > 1.1 대표 모델",
+      "page": 4,
+      "text": "현재 OpenAI의 최신 최상위 모델은 GPT-4 Turbo(128K 컨텍스트)입니다.",
+      "claim_type": "TOOL_VERSION",
+      "why": "최신 최상위 모델과 컨텍스트 사양은 신제품 출시에 따라 바뀝니다.",
+      "search_query": "OpenAI GPT 최신 버전 2026",
+      "knowledge_query": null,
+      "priority": 2,
+      "verdict": "CHANGED",
+      "change_kind": "superseded",
+      "confidence": 0.9,
+      "current_value": "GPT-6의 ChatGPT 전 세계 배포 발표",
+      "proposed_text": "OpenAI는 GPT-6을 ChatGPT에 전 세계적으로 배포 중이라고 발표했습니다(2026년 10월 7일 기준).",
+      "reason": "공식 발표 E2가 GPT-6의 배포를 명시하므로 GPT-4 Turbo를 최신 모델로 소개하는 표현은 대체되어야 합니다. 다만 최신 최상위 모델의 정확한 명칭과 컨텍스트 크기는 발췌만으로 확정할 수 없습니다.",
+      "evidence": [
+        {
+          "evidence_id": "E1",
+          "grade": "A",
+          "source": "web",
+          "title": "Model Release Notes | OpenAI Help Center",
+          "url": "https://help.openai.com/en/articles/9624314-model-release-notes",
+          "hostname": "help.openai.com",
+          "published_date": null,
+          "snippet": "Review OpenAI model releases, capability updates, retirements, and changes to the Model Spec. Updated: 4 days ago. November 17, 2026. GPT-6.2 Astra and GPT-6.2 ...",
+          "knowledge_used": false
+        },
+        {
+          "evidence_id": "E2",
+          "grade": "A",
+          "source": "web",
+          "title": "GPT-6 and Intelligent UI for everyone",
+          "url": "https://openai.com/index/gpt-6-for-everyone/",
+          "hostname": "openai.com",
+          "published_date": "2026-10-07",
+          "snippet": "GPT‑6 is rolling out globally in ChatGPT with Intelligent UI, delivering faster responses with visuals and interactive experiences you can ...",
+          "knowledge_used": false
+        },
+        {
+          "evidence_id": "E3",
+          "grade": "A",
+          "source": "web",
+          "title": "ChatGPT release notes | OpenAI Help Center",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "hostname": "help.openai.com",
+          "published_date": null,
+          "snippet": "June 12, 2026. Retiring GPT-5.2 models. As of June 12, 2026, GPT-5.2 models are no longer available in ChatGPT. This applies to GPT-5.2 Instant, GPT-5.2 ...",
+          "knowledge_used": false
+        },
+        {
+          "evidence_id": "E4",
+          "grade": "D",
+          "source": "web",
+          "title": "OpenAI GPT Model Release Timeline - Model Lineage, ChatGPT and ...",
+          "url": "https://hidekazu-konishi.com/entry/openai_gpt_model_release_timeline.html",
+          "hostname": "hidekazu-konishi.com",
+          "published_date": "2026-06-19",
+          "snippet": "On September 29, 2026, GPT-6.1 Sol followed for complex coding and professional work, and on October 7, 2026, GPT-6 reached the Chat experience ...",
+          "knowledge_used": false
+        },
+        {
+          "evidence_id": "E5",
+          "grade": "D",
+          "source": "web",
+          "title": "OpenAI Models Updates & Release Notes",
+          "url": "https://releasebot.io/updates/openai/openai-models",
+          "hostname": "releasebot.io",
+          "published_date": null,
+          "snippet": "GPT-6.2 Astra and GPT-6.2 Sol in the OpenAI API (November 18, 2026) ... OpenAI Models releases GPT-6.2 Astra for coding and professional work, plus GPT-6.2 Sol ...",
+          "knowledge_used": false
+        },
+        {
+          "evidence_id": "E6",
+          "grade": "D",
+          "source": "web",
+          "title": "ChatGPT models in 2026: what each one does and which is right for you",
+          "url": "https://www.lisdatasolutions.com/en/blog/chatgpt-models-in-2026-what-each-one-does-and-which-is-right-for-you/",
+          "hostname": "lisdatasolutions.com",
+          "published_date": "2026-11-18",
+          "snippet": "What changes with GPT-6.1 Sol. OpenAI positions GPT-6.1 Sol as a model with performance close to Astra for complex work, but at a lower cost.",
+          "knowledge_used": false
+        },
+        {
+          "evidence_id": "E7",
+          "grade": "D",
+          "source": "web",
+          "title": "ChatGPT 5.1: Full Guide to OpenAI's 2026 Upgrade & Features",
+          "url": "https://www.youtube.com/watch?v=3QxiTfTSU8Q",
+          "hostname": "youtube.com",
+          "published_date": null,
+          "snippet": "... model modes (Auto, Instant, Thinking), upgraded Memory, Canvas ... GPT 5.1 work for your workflow. ⏱️ TIMESTAMPS: 00:00 - What's New ...",
+          "knowledge_used": false
+        },
+        {
+          "evidence_id": "E8",
+          "grade": "A",
+          "source": "web",
+          "title": "Introducing GPT-Live",
+          "url": "https://openai.com/index/introducing-gpt-live/",
+          "hostname": "openai.com",
+          "published_date": "2026-07-08",
+          "snippet": "At launch, GPT‑Live will use GPT‑5.5 in the background. As we release new frontier models, we'll continuously update the model used by GPT‑Live.",
+          "knowledge_used": false
+        }
+      ],
+      "cited_evidence_ids": [
+        "E2"
+      ],
+      "human_review": {
+        "status": "pending",
+        "note": ""
+      }
+    },
+    {
+      "claim_id": "C-02",
+      "block_id": "B007",
+      "heading_path": "1. 생성형 AI 도구 현황 > 1.1 대표 모델",
+      "page": 5,
+      "text": "코딩 벤치마크에서는 Claude 3.5 Sonnet이 1위를 차지하고 있습니다.",
+      "claim_type": "TOOL_VERSION",
+      "why": "모델의 코딩 벤치마크 순위는 신규 모델과 평가 결과에 따라 바뀝니다.",
+      "search_query": "Claude 최신 버전 2026",
+      "knowledge_query": null,
+      "priority": 2,
+      "verdict": "UNVERIFIED",
+      "change_kind": null,
+      "confidence": 0.59,
+      "current_value": "",
+      "proposed_text": "",
+      "reason": "제공된 근거에는 코딩 벤치마크의 종류나 최신 순위가 제시되어 있지 않습니다. E4와 E8에 후속 모델이 언급되지만, 이것만으로 Claude 3.5 Sonnet의 현재 코딩 벤치마크 1위 여부를 확인하거나 순위가 바뀌었다고 판정할 수 없습니다.",
+      "evidence": [
+        {
+          "evidence_id": "E1",
+          "grade": "D",
+          "source": "web",
+          "title": "16 Newest Claude Features of 2026: From Chatbot to AI Assistant! ...",
+          "url": "https://www.youtube.com/watch?v=G1EJfOmaJZI",
+          "hostname": "youtube.com",
+          "published_date": null,
+          "snippet": "감독_김보연 #생성형AI출판콘텐츠작가_김보연 2026 클로드(Claude) 최신 기능 16가지 총정리｜챗봇을 넘어 나만의 AI 비서로! 클로드(Claude) ...",
+          "knowledge_used": false
+        },
+        {
+          "evidence_id": "E2",
+          "grade": "D",
+          "source": "web",
+          "title": "클로드 ai 사용법 2026년 최신판 챗GPT와 차별화되는 5가지 핵심 기능",
+          "url": "https://m.blog.naver.com/solution-note/224273760988?targetKeyword=%ED%81%B4%EB%A1%9C%EB%93%9Cai",
+          "hostname": "m.blog.naver.com",
+          "published_date": "2026-05-03",
+          "snippet": "특화 기능. 아티팩트(실시간 시각화). 멀티모달(DALL-E 등) 및 GPTs ; 데이터 보안. 기업용 보안 및 안전성 중심. 사용자 편의성 및 확장성 위주 ; 권장 ...",
+          "knowledge_used": false
+        },
+        {
+          "evidence_id": "E3",
+          "grade": "D",
+          "source": "web",
+          "title": "[2026년 최신·완전판] 중학생도 이해하는! Claude 활용 가이드",
+          "url": "https://note.com/howtoclaude/n/n275d3416b486?hl=ko",
+          "hostname": "note.com",
+          "published_date": "2026-03-28",
+          "snippet": "일반적인 Claude는 채팅으로 대화하는 것만 가능합니다. 하지만 MCP를 사용하면 Claude가 직접 Google 캘린더에 일정을 추가하거나, Notion 페이지를 ...",
+          "knowledge_used": false
+        },
+        {
+          "evidence_id": "E4",
+          "grade": "A",
+          "source": "web",
+          "title": "Claude Platform 릴리스 노트",
+          "url": "https://platform.claude.com/docs/ko/release-notes/overview",
+          "hostname": "platform.claude.com",
+          "published_date": null,
+          "snippet": "2026년 4월 30일에 Claude Sonnet 4.5 및 Claude Sonnet 4의 1M 토큰 “context ... API에 웹 검색 도구를 출시하여, Claude가 웹에서 최신 정보에 액세스할 수 있습니다.",
+          "knowledge_used": false
+        },
+        {
+          "evidence_id": "E5",
+          "grade": "D",
+          "source": "web",
+          "title": "2026년 11월 1일 Claude Code 잘 활용하기",
+          "url": "https://www.youtube.com/watch?v=5Xjdrp_QJn0",
+          "hostname": "youtube.com",
+          "published_date": null,
+          "snippet": "... 기능들을 소개하는 세미나 영상입니다. #claudecode #클로드코드 # ... 2026년 최신 클로드 올인원 무료 강의 (코워크, 코드, 디자인, 챗).",
+          "knowledge_used": false
+        },
+        {
+          "evidence_id": "E6",
+          "grade": "D",
+          "source": "web",
+          "title": "클로드(Claude) 2026 초보자 가이드! 챗GPT 뛰어넘는 무료 플랜 핵심 기능 ...",
+          "url": "https://likeshow.tistory.com/314",
+          "hostname": "likeshow.tistory.com",
+          "published_date": "2026-08-19",
+          "snippet": "클로드(Claude) 2026 초보자 가이드! 챗GPT 뛰어넘는 무료 플랜 핵심 기능 7가지 · 1. 클로드 기본 설정 및 개인 맞춤 설정 (소크라테스 모드) · 2. 웹 검색 ...",
+          "knowledge_used": false
+        },
+        {
+          "evidence_id": "E7",
+          "grade": "D",
+          "source": "web",
+          "title": "[2026 최신] Claude 신기능 총정리 — 코딩 몰라도, 무료 버전으로도 여기 ...",
+          "url": "https://ideas42422.tistory.com/21",
+          "hostname": "ideas42422.tistory.com",
+          "published_date": "2026-03-28",
+          "snippet": "Claude 신기능 2026 총정리. 코딩 몰라도 쓸 수 있는 인라인 시각화·파일 생성·Artifacts 기능만 골라서 직장인·블로거 실전 활용법으로 풀었습니다.",
+          "knowledge_used": false
+        },
+        {
+          "evidence_id": "E8",
+          "grade": "D",
+          "source": "web",
+          "title": "[Claude] 2026년 Claude(클로드) 모델 비교 - Opus, Sonnet, Haiku 특징 정리",
+          "url": "https://leevigong.tistory.com/30",
+          "hostname": "leevigong.tistory.com",
+          "published_date": "2026-03-19",
+          "snippet": "Opus 4.6 · 출시일: 2026년 2월 5일 · 컨텍스트 윈도우: 1,000,000 토큰 (1M) - 약 75만 단어 · 최대 출력: 128K 토큰 · 사용 조건: Pro($20/월) 이상 구독 ...",
+          "knowledge_used": false
+        }
+      ],
+      "cited_evidence_ids": [
+        "E4",
+        "E8"
+      ],
+      "human_review": {
+        "status": "pending",
+        "note": ""
+      }
+    },
+    {
+      "claim_id": "C-03",
+      "block_id": "B009",
+      "heading_path": "2. 금리와 채권 기초 > 2.1 기준금리",
+      "page": 6,
+      "text": "한국은행 기준금리는 3.50%입니다.",
+      "claim_type": "STAT",
+      "why": "기준금리는 한국은행의 통화정책 결정에 따라 바뀝니다.",
+      "search_query": "기준금리 한국은행 최신 발표",
+      "knowledge_query": "South Korea central bank policy rate",
+      "priority": 1,
+      "verdict": "CHANGED",
+      "change_kind": "replaced",
+      "confidence": 0.95,
+      "current_value": "3.00%",
+      "proposed_text": "한국은행 기준금리는 3.00%입니다(2026년 10월 기준).",
+      "reason": "E9의 시계열에서 최신 행인 2026년 10월 금리는 3.0%로, 원문의 3.50%와 다릅니다. 한국은행 공식 페이지 E2도 기준금리 3.00% 유지를 명시합니다.",
+      "evidence": [
+        {
+          "evidence_id": "E1",
+          "grade": "A",
+          "source": "web",
+          "title": "| 한국은행 기준금리 추이(목록) | 통화정책방향 결정회의 일정 및 자료",
+          "url": "https://www.bok.or.kr/portal/singl/baseRate/list.do?dataSeCd=01&menuNo=200643",
+          "hostname": "bok.or.kr",
+          "published_date": null,
+          "snippet": "한국은행 기준금리 추이 ; 2023, 01월 13일, 3.50 ; 2022, 11월 24일, 3.25 ; 2022, 10월 12일, 3.00 ; 2022, 08월 25일, 2.50.",
+          "knowledge_used": false
+        },
+        {
+          "evidence_id": "E2",
+          "grade": "A",
+          "source": "web",
+          "title": "한국은행",
+          "url": "https://www.bok.or.kr/portal/main/main.do",
+          "hostname": "bok.or.kr",
+          "published_date": null,
+          "snippet": "금융통화위원회는 다음 통화정책방향 결정시까지 한국은행 기준금리를 현 수준(3.00%)에서 유지하여 통화정책을 운용하기로 하였습니다. ... 향후 통화정책은 물가·경기 흐름 ...",
+          "knowledge_used": false
+        },
+        {
+          "evidence_id": "E3",
+          "grade": "D",
+          "source": "web",
+          "title": "한국 금리결정",
+          "url": "https://kr.investing.com/economic-calendar/interest-rate-decision-473",
+          "hostname": "kr.investing.com",
+          "published_date": null,
+          "snippet": "한국은행, 중동 불확실성 속 기준금리 동결 · Ambar Warrick. 2026년 5월 28일. 한국은행, 기준금리 연 2.50% 3연속 동결…집값·환율 부담. 알파경제 alphabiz. 2025년 10월 ...",
+          "knowledge_used": false
+        },
+        {
+          "evidence_id": "E4",
+          "grade": "D",
+          "source": "web",
+          "title": "[속보] 한은, 기준금리 2연속 인상…연 2.75%→3.00%｜3년 7개월 만에 첫 ' ...",
+          "url": "https://www.youtube.com/watch?v=ZziN6wXC7W0",
+          "hostname": "youtube.com",
+          "published_date": null,
+          "snippet": "한국은행이 기준금리를 연 3%로 인상했습니다. 한은 금융 ... 결정으로 보입니다. 아울러, 한은은 올해 실질 국내총생산 성장률 전망치 ...",
+          "knowledge_used": false
+        },
+        {
+          "evidence_id": "E5",
+          "grade": "A",
+          "source": "web",
+          "title": "| 한국은행 기준금리 | 목표 및 운영체계 | 통화정책",
+          "url": "https://www.bok.or.kr/portal/singl/baseRate/progress.do?dataSeCd=01&menuNo=200656",
+          "hostname": "bok.or.kr",
+          "published_date": null,
+          "snippet": "한국은행 금융통화위원회는 물가 동향, 국내외 경제 상황, 금융시장 여건 등을 종합적으로 고려하여 연 8회 기준금리를 결정하고 있다. 이렇게 결정된 기준금리는 초단기 ...",
+          "knowledge_used": false
+        },
+        {
+          "evidence_id": "E6",
+          "grade": "C",
+          "source": "web",
+          "title": "한국은행, 3연속 기준금리 인상?...오늘 오전 결정",
+          "url": "https://www.ytn.co.kr/_ln/0102_202610220032581479",
+          "hostname": "ytn.co.kr",
+          "published_date": "2026-10-22",
+          "snippet": "한국은행 금융통화위원회가 오늘(22일) 오전 통화정책방향 회의에서 기준금리 조정 여부를 결정합니다.현재 기준금리는 연 3%로, 앞서 한은은 두 차례 ...",
+          "knowledge_used": false
+        },
+        {
+          "evidence_id": "E7",
+          "grade": "D",
+          "source": "web",
+          "title": "한국은행 기준금리 8월 발표 일정, 예상은? 발표일 및 시간 총 정리",
+          "url": "https://m.blog.naver.com/nodae321/224379822790",
+          "hostname": "m.blog.naver.com",
+          "published_date": "2026-08-15",
+          "snippet": "결론부터 말씀드리면 2026년 8월 한국은행 기준금리 발표일은 8월 27일 목요일입니다. 현재 시장에서는 2.75% 동결 전망과 3.00% 추가 인상 전망이 모두 ...",
+          "knowledge_used": false
+        },
+        {
+          "evidence_id": "E8",
+          "grade": "D",
+          "source": "web",
+          "title": "기준금리",
+          "url": "https://namu.wiki/w/%EA%B8%B0%EC%A4%80%EA%B8%88%EB%A6%AC",
+          "hostname": "namu.wiki",
+          "published_date": "2026-10-31",
+          "snippet": "2022/08/25 (한국은행) 한국은행이 0.25%p 인상을 결정해 한국의 기준금리는 2.5%가 되었다. 22년 한국의 기준금리 결정 시기가 2회 남았기 때문에 연말 ...",
+          "knowledge_used": false
+        },
+        {
+          "evidence_id": "E9",
+          "grade": "A",
+          "source": "knowledge",
+          "title": "[Liner Premium Data] South Korea Interest Rate — Bank for International Settlements",
+          "url": "",
+          "hostname": "Bank for International Settlements",
+          "published_date": "2026-10-01",
+          "snippet": "The interest rate of South Korea is 3.0% as of Oct 2026. It is up 0.5 percentage points year-over-year. Monthly data from May 1999 to Oct 2026, max is 5.2% in Oct 2000 and min is 0.5% in May 2020. Japan's interest rate is 1.2% as of Oct 2026, max is 1.2% in Sep 2026 and min is -0.1% in Sep 2016.\nTimestamp | Interest Rate (Percent) - South Korea\n2024-05 | 3.5\n2024-06 | 3.5\n2024-07 | 3.5\n2024-08 | 3.5\n2024-09 | 3.5\n2024-10 | 3.25\n2024-11 | 3.0\n2024-12 | 3.0\n2025-01 | 3.0\n2025-02 | 2.75\n2025-03 | 2.75\n2025-04 | 2.75\n2025-05 | 2.5\n2025-06 | 2.5\n2025-07 | 2.5\n2025-08 | 2.5\n2025-09 | 2.5\n2025-10 | 2.5\n2025-11 | 2.5\n2025-12 | 2.5\n2026-01 | 2.5\n2026-02 | 2.5\n2026-03 | 2.5\n2026-04 | 2.5\n2026-05 | 2.5\n2026-06 | 2.5\n2026-07 | 2.75\n2026-08 | 3.0\n2026-09 | 3.0\n2026-10 | 3.0",
+          "knowledge_used": true
+        }
+      ],
+      "cited_evidence_ids": [
+        "E9",
+        "E2"
+      ],
+      "human_review": {
+        "status": "pending",
+        "note": ""
+      }
+    },
+    {
+      "claim_id": "C-04",
+      "block_id": "B011",
+      "heading_path": "3. 규제와 가이드라인 > 3.1 개인정보와 생성형 AI",
+      "page": 7,
+      "text": "개인정보보호위원회의 생성형 AI 가이드라인은 2023년 8월에 발표되었습니다.",
+      "claim_type": "LAW",
+      "why": "가이드라인의 발표 이력과 후속 개정 여부를 확인할 필요가 있습니다.",
+      "search_query": "\"개인정보보호위원회 생성형 AI 가이드라인\" 현행 개정 시행일",
+      "knowledge_query": null,
+      "priority": 1,
+      "verdict": "UNVERIFIED",
+      "change_kind": null,
+      "confidence": 0.59,
+      "current_value": "",
+      "proposed_text": "",
+      "reason": "E1은 2025년 8월의 「생성형 인공지능(AI) 개발·활용을 위한 개인정보 처리 안내서」를 확인해 주지만, 원문이 지칭하는 가이드라인과 동일하거나 이를 대체한 문서인지는 명시하지 않습니다. 제공된 근거만으로는 2023년 8월 발표 여부나 해당 문서의 개정·대체 여부를 확인할 수 없습니다.",
+      "evidence": [
+        {
+          "evidence_id": "E1",
+          "grade": "A",
+          "source": "web",
+          "title": "생성형 인공지능(AI) 개발·활용을 위한 개인정보 처리 안내서 (2025-08)",
+          "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=11410",
+          "hostname": "pipc.go.kr",
+          "published_date": "2025-08-06",
+          "snippet": "개인정보위는 안내서가 생성형 인공지능 개발과 활용의 전 과정에서 개인정보 보호법 적용의 불확실성을 해소하고, 기업·기관의 자율적 법준수 역량을 ...",
+          "knowledge_used": false
+        },
+        {
+          "evidence_id": "E2",
+          "grade": "A",
+          "source": "web",
+          "title": "생성형 인공지능(AI) 개발·활용을 위한 개인정보 처리 안내서 (2025.8.)",
+          "url": "https://www.privacy.go.kr/front/bbs/bbsView.do?bbsNo=BBSMSTR_000000000049&bbscttNo=20836",
+          "hostname": "privacy.go.kr",
+          "published_date": null,
+          "snippet": "o 본 안내서는 생성형 AI 수명주기(life cycle) 각 단계에서 고려해야 할 개인정보 처리 및 보호 이슈를 체계화하고, 그에 따른 법적 기준 및 안전조치 등을 제시하고 ...",
+          "knowledge_used": false
+        },
+        {
+          "evidence_id": "E3",
+          "grade": "A",
+          "source": "web",
+          "title": "생성형 인공지능 서비스 이용자 보호 가이드라인",
+          "url": "https://m.korea.kr/news/policyNewsView.do?newsId=148940197",
+          "hostname": "m.korea.kr",
+          "published_date": "2025-03-07",
+          "snippet": "오는 3월 28일부터 시행되는 이번 가이드라인은 서비스 전반에 걸쳐 추구해야 할 4가지 기본원칙과 이를 실현하기 위한 6가지 실행 방식을 제시하고 ...",
+          "knowledge_used": false
+        },
+        {
+          "evidence_id": "E4",
+          "grade": "D",
+          "source": "web",
+          "title": "[가이드라인] 생성형 AI 서비스 이용자를 위한 개인정보 보호 가이드(2026. ...",
+          "url": "https://www.cela.kr/4/?bmode=view&idx=171364556",
+          "hostname": "cela.kr",
+          "published_date": "2026-05-19",
+          "snippet": "개인정보보호위원회에서 「생성형 AI 서비스 이용자를 위한 개인정보 보호 가이드」 발간 되었습니다. 목차 및 주요 내용을 요약하면 다음과 같습니다.",
+          "knowledge_used": false
+        },
+        {
+          "evidence_id": "E5",
+          "grade": "B",
+          "source": "web",
+          "title": "생성형 인공지능(AI) 개발·활용을 위한 개인정보 처리 안내서",
+          "url": "https://www.kisa.or.kr/2060301/form?postSeq=41&lang_type=KO&page=1",
+          "hostname": "kisa.or.kr",
+          "published_date": null,
+          "snippet": "생성형 인공지능(AI) 개발·활용을 위한 개인정보 처리 안내서입니다. 첨부파일. 첨부파일 PDF ☆생성형 인공지능(AI) 개발·활용을 위한 개인정보 처리 안내서(2025.08.) ...",
+          "knowledge_used": false
+        },
+        {
+          "evidence_id": "E6",
+          "grade": "D",
+          "source": "web",
+          "title": "개인정보보호위원회의 '가명정보 처리 가이드라인' 개정 주요내용(안) 발표",
+          "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=215855",
+          "hostname": "lawtimes.co.kr",
+          "published_date": "2026-02-06",
+          "snippet": "기본 위험도 판단 후 데이터 자체의 위험도, 가명정보 처리 맥락·상황, 기관 자체 지침 등 요소를 고려하여 개별 사례마다 최종 위험도를 조정하도록 함.",
+          "knowledge_used": false
+        },
+        {
+          "evidence_id": "E7",
+          "grade": "D",
+          "source": "web",
+          "title": "개인정보위, 「생성형 인공지능(AI) 개발 · 활용을 위한 개인정보 처리 안내서」 ...",
+          "url": "https://www.hwawoo.com/kor/insights/newsletter/13204",
+          "hostname": "hwawoo.com",
+          "published_date": "2025-08-29",
+          "snippet": "개인정보보호위원회가 2025년 8월 「생성형 인공지능(AI) 개발·활용을 위한 개인정보 처리 안내서」를 발표하였습니다. 생성형 AI 기술의 급속한 확산 ...",
+          "knowledge_used": false
+        },
+        {
+          "evidence_id": "E8",
+          "grade": "C",
+          "source": "web",
+          "title": "인공지능 관련 개인정보 및 이용자 보호 법제 정비 동향 - Kim & Chang",
+          "url": "https://www.kimchang.com/ko/insights/detail.kc?sch_section=4&idx=32331",
+          "hostname": "kimchang.com",
+          "published_date": "2025-07-14",
+          "snippet": "가이드라인은 생성형 AI 서비스 이용 시 개발사 및 서비스 제공자가 추구해야 할 4가지 기본 원칙과 이를 달성하기 위한 6가지 실행 방식을 제시하고 ...",
+          "knowledge_used": false
+        }
+      ],
+      "cited_evidence_ids": [
+        "E1",
+        "E2"
+      ],
+      "human_review": {
+        "status": "pending",
+        "note": ""
+      }
+    },
+    {
+      "claim_id": "C-05",
+      "block_id": "B013",
+      "heading_path": "3. 규제와 가이드라인 > 3.2 전자금융",
+      "page": 9,
+      "text": "전자금융거래법 개정안은 2024년 9월 15일부터 시행됩니다.",
+      "claim_type": "LAW",
+      "why": "개정 법률의 시행일과 현행 적용 내용을 확인할 필요가 있습니다.",
+      "search_query": "\"전자금융거래법\" 현행 개정 시행일",
+      "knowledge_query": null,
+      "priority": 1,
+      "verdict": "UNVERIFIED",
+      "change_kind": null,
+      "confidence": 0.59,
+      "current_value": "",
+      "proposed_text": "",
+      "reason": "공식 법령 발췌 E1에는 해당 개정안의 시행일이 없고, E8도 '2024년 9월 예상'만 제시하여 2024년 9월 15일 시행을 확인할 수 없습니다. E7의 2026년 12월 17일 시행 예정 개정법이 원문과 동일한 개정안인지도 확인되지 않아 변경으로 판정할 수 없습니다.",
+      "evidence": [
+        {
+          "evidence_id": "E1",
+          "grade": "A",
+          "source": "web",
+          "title": "전자금융거래법 > 법령 > 본문",
+          "url": "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%A0%84%EC%9E%90%EA%B8%88%EC%9C%B5%EA%B1%B0%EB%9E%98%EB%B2%95",
+          "hostname": "law.go.kr",
+          "published_date": null,
+          "snippet": "... 법 시행일부터 3월 이내에 제28조제1항의 규정에 따라 금융감독위원회의 허가를 받아야 한다. ②이 법 시행당시 전자자금이체업무, 직불전자지급수단 또는 선불전자 ...",
+          "knowledge_used": false
+        },
+        {
+          "evidence_id": "E2",
+          "grade": "C",
+          "source": "web",
+          "title": "[금융규제] 「전자금융거래법 일부개정 법률안」 국회 본회의 통과",
+          "url": "https://www.jipyong.com/kr/board/news_view.php?seq=14688&page=1&value=&type=&nownum=1",
+          "hostname": "jipyong.com",
+          "published_date": "2025-12-03",
+          "snippet": "개정안은 2024년 7월 발생한 소위 '티몬ㆍ위메프 사태'를 계기로, PG업자가 보관하는 정산자금의 법적 보호장치를 도입하고 PG업자 등 전자금융업자의 ...",
+          "knowledge_used": false
+        },
+        {
+          "evidence_id": "E3",
+          "grade": "A",
+          "source": "web",
+          "title": "전자금융거래법 시행령·감독규정 개정안 입법예고",
+          "url": "https://www.fsc.go.kr/po040301/view?noticeId=4155",
+          "hostname": "fsc.go.kr",
+          "published_date": "2026-06-19",
+          "snippet": "이 개정안에 대하여 의견이 있는 기관‧단체 또는 개인은 2026년 7월 29일까지 통합입법예고센터(http://opinion.lawmaking.go.kr)를 통하여 법령안을 ...",
+          "knowledge_used": false
+        },
+        {
+          "evidence_id": "E4",
+          "grade": "C",
+          "source": "web",
+          "title": "「전자금융거래법 일부개정 법률안」 본회의 통과",
+          "url": "https://www.lexology.com/library/detail.aspx?g=a3d7dd32-2d8e-40a2-9557-2ec4e12f3673",
+          "hostname": "lexology.com",
+          "published_date": "2025-11-27",
+          "snippet": "I. 「전자금융거래법 일부개정 법률안」 (이하 “「전금법 개정안」”), 국회 본회의 통과. 2025. 11. 27. 국회 본회의에서 전자지급결제대행업(이하 ...",
+          "knowledge_used": false
+        },
+        {
+          "evidence_id": "E5",
+          "grade": "C",
+          "source": "web",
+          "title": "전자금융 거래법의 최근 개정 동향과 향후 개편 과제",
+          "url": "https://www.leeko.com/upload/news/research/196/20231206171512811.pdf",
+          "hostname": "leeko.com",
+          "published_date": "2023-12-06",
+          "snippet": "현행. 전자금융거래법은 디지털금융산업, 핀테크 등. 혁신금융사업자에 대한 육성과 지원책이 부족하고 규제. 일변도의 내용으로 구성되어 있다. 디지털 ...",
+          "knowledge_used": false
+        },
+        {
+          "evidence_id": "E6",
+          "grade": "A",
+          "source": "web",
+          "title": "전자금융거래법 일부개정법률안 - 국회입법현황",
+          "url": "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2212974/detailRP",
+          "hostname": "opinion.lawmaking.go.kr",
+          "published_date": null,
+          "snippet": "입법 기본정보. 발의정보 , 의안원문, 제안이유 및 주요내용 정보제공. 발의정보, 김병기의원 등 166인, 제2212974호(2025. 9. 15.). 제429회 국회(정기회). 의안원문.",
+          "knowledge_used": false
+        },
+        {
+          "evidence_id": "E7",
+          "grade": "C",
+          "source": "web",
+          "title": "전자금융거래법 개정안 국회 본회의 통과 및 공포 - Kim & Chang",
+          "url": "https://www.kimchang.com/ko/insights/detail.kc?sch_section=4&idx=33494",
+          "hostname": "kimchang.com",
+          "published_date": "2025-12-24",
+          "snippet": "개정 전자금융거래법은 2025. 12. 16. 공포되어, 1년 후인 2026. 12. 17.부터 시행될 예정이며, 다만 전자금융업자의 경영지도기준 ...",
+          "knowledge_used": false
+        },
+        {
+          "evidence_id": "E8",
+          "grade": "B",
+          "source": "web",
+          "title": "전자금융거래법 개정안 국회 본회의 통과 | 경제정책자료",
+          "url": "https://eiec.kdi.re.kr/policy/materialView.do?num=241954",
+          "hostname": "eiec.kdi.re.kr",
+          "published_date": "2026-11-12",
+          "snippet": "- 이번에 국회 본회의를 통과한 법 개정안은 정부의 법률 공포 절차를 거친 뒤 1년 후('24.9월 예상)에 시행될 예정임. ... 한국은행 경제통계1국 금융통계 ...",
+          "knowledge_used": false
+        }
+      ],
+      "cited_evidence_ids": [
+        "E1",
+        "E7",
+        "E8"
+      ],
+      "human_review": {
+        "status": "pending",
+        "note": ""
+      }
+    },
+    {
+      "claim_id": "C-06",
+      "block_id": "B014",
+      "heading_path": "3. 규제와 가이드라인 > 3.3 데이터 3법",
+      "page": 11,
+      "text": "데이터 3법 개정안은 2020년 8월 5일부터 시행되었습니다.",
+      "claim_type": "LAW",
+      "why": "법률의 개정 이력과 현행 시행 기준을 확인할 필요가 있습니다.",
+      "search_query": "\"데이터 3법\" 현행 개정 시행일",
+      "knowledge_query": null,
+      "priority": 1,
+      "verdict": "UNVERIFIED",
+      "change_kind": null,
+      "confidence": 0.5,
+      "current_value": "2020년 8월 5일 시행",
+      "proposed_text": "",
+      "reason": "[VALID→UNVERIFIED] 유효 판정을 뒷받침할 A·B등급(공식·공공·학술) 근거 없음. LLM 사유: 2020년 8월 5일자 E8은 데이터 3법이 당일 본격 시행된다고 명시해 원문의 시행일을 확인해 준다. E2의 시행 예정일도 같은 날짜이나, 직접 확인 근거가 공식 출처는 아니라는 한계가 있다.",
+      "evidence": [
+        {
+          "evidence_id": "E1",
+          "grade": "A",
+          "source": "web",
+          "title": "데이터 3법",
+          "url": "https://m.korea.kr/special/policyCurationView.do?newsId=148867915",
+          "hostname": "m.korea.kr",
+          "published_date": "2020-01-09",
+          "snippet": "데이터 3법 개정안은 2020년 1월 9일 국회 본회의를 통과했다. 법률 개정안 주요내용. - 데이터 이용 활성화를 위한 가명정보 개념 도입- 관련 법률의 ...",
+          "knowledge_used": false
+        },
+        {
+          "evidence_id": "E2",
+          "grade": "C",
+          "source": "web",
+          "title": "개정 데이터 3법 시행일 안내 - Kim & Chang",
+          "url": "https://www.kimchang.com/ko/insights/detail.kc?sch_section=4&idx=20884",
+          "hostname": "kimchang.com",
+          "published_date": null,
+          "snippet": "그에 따라 개정법은 공포 후 6개월이 경과한 날인 2020. 8. 5. 시행될 예정입니다(단, 개정 신용정보법 중 일부 규정들은 위 일자에 시행되지 않고, 공포 후 1년 ...",
+          "knowledge_used": false
+        },
+        {
+          "evidence_id": "E3",
+          "grade": "D",
+          "source": "web",
+          "title": "[카드뉴스] 쉽게 이해하는 '데이터 3법' 개정안",
+          "url": "https://www.boannews.com/news/articleView.html?idxno=86544",
+          "hostname": "boannews.com",
+          "published_date": "2020-02-24",
+          "snippet": "지난 1월 9일, 일명 '데이터 3법'이 국회 본회의를 통과했습니다. 개정안이 2월 4일 공포되어 오는 8월 5일 시행을 앞두고 있는 '데이터 3법'!",
+          "knowledge_used": false
+        },
+        {
+          "evidence_id": "E4",
+          "grade": "D",
+          "source": "web",
+          "title": "데이터 3법이란? 데이터 3법 주요 개정 내용",
+          "url": "https://m.blog.naver.com/highwaypat/221768003745",
+          "hostname": "m.blog.naver.com",
+          "published_date": "2020-01-12",
+          "snippet": "데이터 이용을 활성화하는 '개인정보 보호법', '정보통신망 이용촉진 및 ... 안전조치 의무의 내용을 구체적으로 규정하고, 과징금을 도입하여 개인 ...",
+          "knowledge_used": false
+        },
+        {
+          "evidence_id": "E5",
+          "grade": "A",
+          "source": "web",
+          "title": "데이터 3법 시행령 개정안 입법예고",
+          "url": "https://www.fsc.go.kr/no010101/74238?srchCtgry=&curPage=15&srchKey=all&srchText=%EC%A4%91%EA%B0%9C&srchBeginDt=&srchEndDt=",
+          "hostname": "fsc.go.kr",
+          "published_date": "2020-03-30",
+          "snippet": "안전한 데이터 결합 절차 마련, 가명정보 안전성 강화,. 개인정보 관련 시행령 일원화, 금융분야 마이데이터 산업 육성 등 -.",
+          "knowledge_used": false
+        },
+        {
+          "evidence_id": "E6",
+          "grade": "D",
+          "source": "web",
+          "title": "데이터 3법",
+          "url": "https://namu.wiki/w/%EB%8D%B0%EC%9D%B4%ED%84%B0%203%EB%B2%95",
+          "hostname": "namu.wiki",
+          "published_date": null,
+          "snippet": "1. 개요2. 특징3. 기대효과4. 문제점5. 문제의 의문점6. 해결방안7. 미국 법안 예시. 1. 개요[편집]. 데이터 3법 신용정보법 개정안은 상업 통계 작성, 연구, ...",
+          "knowledge_used": false
+        },
+        {
+          "evidence_id": "E7",
+          "grade": "D",
+          "source": "web",
+          "title": "데이터 3법 시행 2개월...'마이데이터' 확대하고 '가명ㆍ익명 정보'활용 ...",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=132650",
+          "hostname": "aitimes.com",
+          "published_date": "2020-10-07",
+          "snippet": "데이터 3법은 기존 불필요한 규제를 제거하고 개인ㆍ기업의 정보 활용 폭을 넓혀 신산업 연구개발(R&D)을 비교적 활발히 할 수 있도록 했다는 점에 의의가 ...",
+          "knowledge_used": false
+        },
+        {
+          "evidence_id": "E8",
+          "grade": "D",
+          "source": "web",
+          "title": "'데이터 3법' 마침내 시행...동의없는 개인정보 이용·가명정보 결합 방법은",
+          "url": "https://byline.network/2020/08/4-70/",
+          "hostname": "byline.network",
+          "published_date": "2020-08-05",
+          "snippet": "'데이터 3법'으로 불리는 개정 개인정보보호법, 신용정보법, 정보통신망법이 5일 본격 시행된다. 데이터 3법의 핵심인 개인정보보호법에 가명정보 개념을 ...",
+          "knowledge_used": false
+        }
+      ],
+      "cited_evidence_ids": [
+        "E8",
+        "E2"
+      ],
+      "human_review": {
+        "status": "pending",
+        "note": ""
+      }
+    },
+    {
+      "claim_id": "C-07",
+      "block_id": "B015",
+      "heading_path": "4. 도입 현황과 효과 > 4.1 국내 기업 도입률",
+      "page": 13,
+      "text": "연구에 따르면 국내 기업의 생성형 AI 도입률은 5.8%에 그칩니다.",
+      "claim_type": "STAT",
+      "why": "[scholar] 기업의 생성형 AI 도입률은 조사 시점과 후속 연구에 따라 달라집니다.",
+      "search_query": "국내 기업 생성형 AI 도입률 최신 발표",
+      "knowledge_query": null,
+      "priority": 2,
+      "verdict": "UNVERIFIED",
+      "change_kind": null,
+      "confidence": 0.45,
+      "current_value": "",
+      "proposed_text": "",
+      "reason": "제시된 근거에는 국내 기업의 생성형 AI 도입률이 5.8%임을 확인하는 통계가 없습니다. E7·E9의 수치는 AI 전반의 도입률로 생성형 AI 도입률과 직접 비교할 수 없어 현재 값의 변경도 확인할 수 없습니다.",
+      "evidence": [
+        {
+          "evidence_id": "E1",
+          "grade": "B",
+          "source": "scholar",
+          "title": "한국 생성형 AI 산업의 경쟁력 향상 방안 연구: 포터의 다이아몬드 모형을 중심으로",
+          "url": "http://dx.doi.org/10.14365/ibj.2024.35.3.1",
+          "hostname": "dx.doi.org",
+          "published_date": "2024-08-31",
+          "snippet": "최근 급부상한 생성형 AI는 현실적인 이미지, 텍스트, 음악 및 가상 환경 등을 만들어내는 능력 에 기반하여 엔터테인먼트, 디자인, 의료 및 교육 분야 등 다양한 산업 분야에 근본적인 변화를 가 져올 혁신 동력으로서 주목받고 있다. 오픈AI 등을 중심으로 한 글로벌 빅테크 기업들은 막강한 자 본력을 바탕으로 이 분야의 기술의 고도화와 함께 산업 생태계를 빠르게 구축하며 선도적인 지위를 굳히고 있어 한국의 생성형 AI 산업의 국가경쟁력 강화가 시급하다고 할 수 있다. 본 연구는 국가 경쟁력을 설명하는 Porter의 다이아몬드 모형에 기반해 한국의 생성형 AI 경쟁력에 영향을 미치는 다양한 요인들을 분석하여 한국의 생성형 AI 산업의 성장과 혁신을 육성하기 위한 기업의 전략적 방안과 정부의 정책적 방향성을 다음과 같이 제시하였다. 연구 결과 생성형 AI 관련 기업들의 투자 활동이 응용프로그램 개발을 우선시하고 있는 것으로 나타나 정부는 근본적인 기술 혁신 분야에 R&D 지원에 나서야 함을 알 수 있었다. 또한 기업 사용자들의 생성형 AI 수요가 제한적임에 따라 다양한 관련 교육 프로그램을 개발하고 맞춤 솔루션을 제공해야하며 개인 사용자들간의 디지털 격 차를 해소",
+          "knowledge_used": false
+        },
+        {
+          "evidence_id": "E2",
+          "grade": "B",
+          "source": "scholar",
+          "title": "Big Data-based Network Analysis from Korean Online News on Generative AI",
+          "url": "https://doi.org/10.5573/ieie.2024.61.6.22",
+          "hostname": "doi.org",
+          "published_date": "2024-06-30",
+          "snippet": "인공지능과 빅데이터의 개발과 적용은 국가 경쟁 우위를 재형성하고 경제적 변혁과 성장을 위한 새로운 동력이 되었다. 세계각국 정부는 디지털 인프라 구축을 가속화하고 있으며, 이는 경제와 사회의 다양한 분야에서 인공지능의 적용을 크게 발전시켰다. 본 연구에서는 국내 온라인 뉴스 데이터를 활용한 텍스트 마이닝과 네트워크 분석을 통해 생성형 AI의 주요 키워드와 그 연관성을 도출하였다. 분석한 결과에서 가장 많이 사용되는 키워드로 ‘기업’, ‘서비스’, ‘지능’ 등이 있었고 이 키워드들이 네트워크내의 중심성 수치의 상위 값을 나타내었다. CONCOR 분석의 결과로 6개의 단어 군집이 형성되었는데, 클러스터 1은 ‘생성형 AI의 주요 기업 및 활용’, 클러스터 2는 ‘생성형 AI 적용에 대한 계획’, 클러스터 3은 ‘한국 금융 산업에서의 생성형 AI’, 클러스터4는 ‘생성형 AI의 활용 분야’, 클러스터 5는 ‘거대 기업의 생성형 AI와 관련된 경제 성장’, 클러스터 6은 ‘생성형 AI의 미국 관점’의 주제로 형성되었다. 결론적으로, 생성형 AI는 다양한 분야에서 디지털 및 데이터 기반 서비스를 제공하며, 지속적인 연구와 투자를 통해 그 잠재력을 최대한 활용하는 것이",
+          "knowledge_used": false
+        },
+        {
+          "evidence_id": "E3",
+          "grade": "B",
+          "source": "scholar",
+          "title": "생성형 AI 챗봇을 활용한 KIIP 한국어 교육의 읽기 능력 향상 효과 분석 – 국내 유학생을 중심으로",
+          "url": "https://doi.org/10.5281/zenodo.18162786",
+          "hostname": "doi.org",
+          "published_date": "2025-12-30",
+          "snippet": "본 연구는 생성형 AI 챗봇을 활용한 읽기 중심 학습이 유학생의 한국어 읽기 학습 효과에 미치는 영향을 실증적으로 분석하는 것을 목적으로 한다. 최근 생성형 인공지능 기술의 발전으로 외국어 교육에서 AI 기반 학습 도구의 활용 가능성이 확대되고 있으나, 유학생을 대상으로 한 한국어 읽기 학습 효과에 대한 실증 연구는 부족한 실정이다. 이에 본 연구는 사회통합프로그램(KIIP) 학습 환경과 유사한 맥락에서 한국어를 학습하는 베트남 국적 유학생 170명을 대상으로 온라인 설문조사를 실시하였다. 생성형 AI 챗봇 사용 경험, 읽기 학습 동기, 챗봇 활용 빈도, 챗봇 기반 읽기 학습에 대한 인지된 만족도를 독립변수로, 한국어 읽기 학습 효과를 종속변수로 설정하여 SPSS를 활용한 통계 분석을 수행하였다. 분석 결과, 모든 독립변수는 읽기 학습 효과에 유의미한 정적 영향을 미쳤으며, 특히 인지된 만족도의 영향력이 가장 크게 나타났다. 본 연구는 생성형 AI 챗봇 기반 읽기 학습을 통합형 CALL 이론의 관점에서 해석하고, 유학생 대상 한국어 읽기 교육에서 AI 기반 학습 도구의 활용 가능성을 실증적으로 제시하였다는 점에서 의의를 지닌다.",
+          "knowledge_used": false
+        },
+        {
+          "evidence_id": "E4",
+          "grade": "B",
+          "source": "scholar",
+          "title": "Perception Gaps between IT Managers and Developers on Generative AI Coding: A Co-orientation Approach",
+          "url": "https://doi.org/10.9708/jksci.2026.31.02.097",
+          "hostname": "doi.org",
+          "published_date": "2025-02-28",
+          "snippet": "본 연구는 생성형 AI 코딩 도입의 국내 현황에서 IT관리자와 개발자 간 인식 차이를 상호지향성(co-orientation) 모형으로 분석하고자 한다. 국내 기업 종사자 10명 심층 인터뷰와 문헌 및 산업 리포트를 통해 주요 쟁점을 도출 후, IT관리자와 개발자 각 462명(총 924부)의 설문지의 유효 표본을 확보하였다. 측정변수는 다수 요인을 검토한 후 주성분 요인분석과 신뢰도 분석을 통해 생산성 향상, 직무불안정성, 법적·윤리적 이슈, 산출물 품질, 조직의 지원 등 5개 핵심 요인으로 정제하였다. 결과, IT관리자는 생산성 향상과 산출물 품질, 조직 지원에 대해 개발자보다 더 긍정적이었고, 개발자는 법적·윤리적 이슈에 더 민감했다. 상호지향성 지표에서도 대부분 영역에서 객관적·주관적 일치도와 정확도가 낮아 상호 오해가 확인되었다. 이는 생성형 AI 코딩을 조직 차원에서 체계적으로 활용하기 위해서는 조직의 개발 문화에 맞게 설계가 필요함을 시사한다.",
+          "knowledge_used": false
+        },
+        {
+          "evidence_id": "E5",
+          "grade": "B",
+          "source": "scholar",
+          "title": "College Students' Use of Generative AI and Their Perceptions in Academic Presentations",
+          "url": "https://doi.org/10.24173/jge.2025.10.31.6",
+          "hostname": "doi.org",
+          "published_date": "2025-10-31",
+          "snippet": "이 연구는 대학생들이 학술 발표 과제를 수행하는 과정에서 나타나는 생성형 AI 활용 양상과 인식을 분석하고, 그 교육적 시사점을 탐색하는 데 목적이 있다. 최근 생성형 AI는 대학 교육 전반에 확산되었으나, 학술 발표라는 복합적 수행 과제 맥락에서의 연구는 부족한 실정이다.<br/> 서울 소재 C 대학 교양 발표 교과목 수강생 160명을 대상으로 설문조사를 실시한 결과, 학생들은 주로 자료 조사와 아이디어 생성, 발표 내용 검토 단계에서 AI를 활용하고 있었으며, 대다수는 효용성을 인정하면서도 출처 불명확성, 오류, 윤리적 문제 가능성 등을 한계로 지적하였다. 또한 응답자의 거의 전원이 발표 교육에서 AI 활용에 대한 체계적 교육이 필요하다고 응답하였다.<br/> 이러한 결과는 발표 교육이 AI를 단순한 편의 도구로 다루는 것을 넘어, 비판적 활용 역량과 윤리적 책임성을 강화하는 방향으로 전환되어야 함을 보여준다. 본 연구는 단계별 모듈화된 교육, 단계적 스캐폴딩-페이딩 구조를 적용한 AI의 교육적 활용 가치 제고, 개선된 평가 루브릭, 윤리적 활용 규범 제시, AI 리터러시 통합 교육 등 교육적 제언을 통해 대학 발표 교육에서 생성형 AI와 학습 역량을 통",
+          "knowledge_used": false
+        },
+        {
+          "evidence_id": "E6",
+          "grade": "B",
+          "source": "web",
+          "title": "국내 인공지능(AI) 도입기업 현황 분석 및 시사점",
+          "url": "https://spri.kr/download/23319",
+          "hostname": "spri.kr",
+          "published_date": null,
+          "snippet": "본 연구에서는 첫째, AI 기술을 도입·활용하는 주요. 산업분야를 제시한 국내·외 문헌을 종합적으로 검토하여 '주요 AI 활용산업'을 선정하였다. 둘째,. 주요 AI 활용산업 ...",
+          "knowledge_used": false
+        },
+        {
+          "evidence_id": "E7",
+          "grade": "D",
+          "source": "web",
+          "title": "국내 기업 AI 도입률 58%, 1년 새 10%포인트 상승… 문제는 확장",
+          "url": "https://platum.kr/archives/294497",
+          "hostname": "platum.kr",
+          "published_date": null,
+          "snippet": "보고서는 이 도입률을 국내 기업 수에 적용해 지난 1년간 약 62만4천 곳이 AI를 새로 도입한 것으로 추산했다. 전년 조사 기준 연간 신규 도입 기업 추산치는 약 49만9천 ...",
+          "knowledge_used": false
+        },
+        {
+          "evidence_id": "E8",
+          "grade": "C",
+          "source": "web",
+          "title": "기업의 AI 활용 현황 2026",
+          "url": "https://www.deloitte.com/kr/ko/issues/generative-ai/state-of-ai-in-enterprise.html",
+          "hostname": "deloitte.com",
+          "published_date": null,
+          "snippet": ": 기업의 AI 도입 확대 · 2025년 전 세계 기업 직원들의 AI 접근성은 · 단 1년 만에 50% 확대됐으며, AI 이니셔티브의 · 전사적 확장에 대한 기대 또한 높습니다. · 자사 AI ...",
+          "knowledge_used": false
+        },
+        {
+          "evidence_id": "E9",
+          "grade": "D",
+          "source": "web",
+          "title": "기업 AI 도입 현황, 국내 기업 10곳 중 4곳 활용… 생산성 진짜 올라갈까?",
+          "url": "https://m.blog.naver.com/fuzewire/224371847722",
+          "hostname": "m.blog.naver.com",
+          "published_date": "2026-08-08",
+          "snippet": "산업통상자원부 조사 결과에 따르면, 국내 전체 기업 중 40%에 달하는 기업이 인공지능(AI) 기술을 사업에 도입한 것으로 집계되었습니다. 기업 규모에 ...",
+          "knowledge_used": false
+        },
+        {
+          "evidence_id": "E10",
+          "grade": "C",
+          "source": "web",
+          "title": "\"생성형 AI 업무 활용, 주요국 중 최고\"...생산량 확대는 '글쎄'",
+          "url": "https://m.science.ytn.co.kr/program/view_today.php?s_mcd=0082&key=202611171605064354",
+          "hostname": "m.science.ytn.co.kr",
+          "published_date": null,
+          "snippet": "",
+          "knowledge_used": false
+        },
+        {
+          "evidence_id": "E11",
+          "grade": "D",
+          "source": "web",
+          "title": "한국 기업 AI 도입률 58%…신제품 혁신은 18%에 불과 - SBHNews",
+          "url": "https://www.sbhnews.com/news/south-korea-ai-adoption-innovation-gap-d5969bc3-2026-09-14-AM-09-02",
+          "hostname": "sbhnews.com",
+          "published_date": "2026-09-14",
+          "snippet": "국내 기업의 인공지능(AI) 도입률이 58%로 산업 전반에 걸쳐 보편화됐으나, 실제 비즈니스 혁신으로 연결되는 사례는 여전히 미흡한 것으로 나타났습니다.",
+          "knowledge_used": false
+        },
+        {
+          "evidence_id": "E12",
+          "grade": "D",
+          "source": "web",
+          "title": "한국 AI 도입률, 10년 뒤 주요국 1위…생산성은 미국 영국보다 낮아",
+          "url": "https://www.hankookilbo.com/news/article/A2026071911450002554",
+          "hostname": "hankookilbo.com",
+          "published_date": "2026-07-19",
+          "snippet": "한국의 생성형 인공지능 AI 도입률이 10년 뒤 주요 7개국 중 최고 50%로 전망된다. 산업별 맞춤형 AI 투자와 제조업, 음식숙박업 등 AI 인프라 확대가 ...",
+          "knowledge_used": false
+        },
+        {
+          "evidence_id": "E13",
+          "grade": "C",
+          "source": "web",
+          "title": "\"한국 기업 AI 도입 58%\"…차세대 기술 준비도는 24% 뿐 - 이데일리",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=02177926645580120&mediaCodeNo=257",
+          "hostname": "edaily.co.kr",
+          "published_date": "2026-09-14",
+          "snippet": "한국 기업의 인공지능(AI) 도입률이 1년 새 48%에서 58%로 뛰어올랐다. 산업계의 시선은 단순 챗봇이나 생산성 도구로 대표되던 '생성형 AI' 시대를 ...",
+          "knowledge_used": false
+        }
+      ],
+      "cited_evidence_ids": [
+        "E7",
+        "E9"
+      ],
+      "human_review": {
+        "status": "pending",
+        "note": ""
+      }
+    },
+    {
+      "claim_id": "C-08",
+      "block_id": "B017",
+      "heading_path": "4. 도입 현황과 효과 > 4.2 참고 자료",
+      "page": 15,
+      "text": "https://www.bok.or.kr/archive/2024/fin-ai-lecture-2024.pdf",
+      "claim_type": "URL",
+      "why": "링크는 이전·삭제되기 쉬움",
+      "search_query": "",
+      "knowledge_query": null,
+      "priority": 2,
+      "verdict": "CHANGED",
+      "change_kind": "replaced",
+      "confidence": 0.95,
+      "current_value": "HTTP 404 (링크 사망)",
+      "proposed_text": "링크를 현행 주소로 교체하거나 삭제",
+      "reason": "두 번 모두 404 응답 — 페이지가 삭제·이전됨",
+      "evidence": [
+        {
+          "evidence_id": "E1",
+          "grade": "A",
+          "source": "http",
+          "title": "HTTP 상태 확인: 404 → 404",
+          "url": "https://www.bok.or.kr/archive/2024/fin-ai-lecture-2024.pdf",
+          "hostname": "bok.or.kr",
+          "published_date": "2026-11-24",
+          "snippet": "HEAD/GET 결과 404 → 404",
+          "knowledge_used": false
+        }
+      ],
+      "cited_evidence_ids": [
+        "E1"
+      ],
+      "human_review": {
+        "status": "pending",
+        "note": ""
+      }
+    },
+    {
+      "claim_id": "C-09",
+      "block_id": "B018",
+      "heading_path": "5. 비용 관리 > 5.1 API 요금",
+      "page": 17,
+      "text": "GPT-4o API 요금은 입력 100만 토큰당 5달러입니다.",
+      "claim_type": "STAT",
+      "why": "API 요금은 제공사의 가격 정책에 따라 바뀝니다.",
+      "search_query": "GPT-4o API 입력 100만 토큰 요금 OpenAI 최신 발표",
+      "knowledge_query": null,
+      "priority": 1,
+      "verdict": "UNVERIFIED",
+      "change_kind": null,
+      "confidence": 0.25,
+      "current_value": "입력 100만 토큰당 2.50달러",
+      "proposed_text": "",
+      "reason": "[CHANGED→UNVERIFIED] A등급 1개 또는 독립 출처 2개 이상 조건 미충족. LLM 사유: 발행일이 있는 E8은 gpt-4o-2024-08-06의 입력 요금을 100만 토큰당 2.50달러로 명시해 원문의 5달러와 다릅니다. 날짜가 없는 E6도 같은 입력 요금을 제시하지만, 검수 기준일의 공식 요금표 발췌에는 GPT-4o 요금이 없어 확신도에는 제한이 있습니다.",
+      "evidence": [
+        {
+          "evidence_id": "E1",
+          "grade": "A",
+          "source": "web",
+          "title": "GPT-4o mini: advancing cost-efficient intelligence",
+          "url": "https://openai.com/index/gpt-4o-mini-advancing-cost-efficient-intelligence/",
+          "hostname": "openai.com",
+          "published_date": "2024-07-18",
+          "snippet": "Developers pay 15 cents per 1M input tokens and 60 cents per 1M output tokens (roughly the equivalent of 2500 pages in a standard book). We plan ...",
+          "knowledge_used": false
+        },
+        {
+          "evidence_id": "E2",
+          "grade": "A",
+          "source": "web",
+          "title": "Pricing | OpenAI API",
+          "url": "https://developers.openai.com/api/docs/pricing",
+          "hostname": "developers.openai.com",
+          "published_date": null,
+          "snippet": "For GPT‑6.2 Astra, GPT‑6.2 Sol, GPT‑6.1 Terra, and GPT‑6 Luna, model token rates for eligible background requests are 30% below Standard for the 2‑hour ...",
+          "knowledge_used": false
+        },
+        {
+          "evidence_id": "E3",
+          "grade": "D",
+          "source": "web",
+          "title": "After a recent price reduction by OpenAI, GPT-4o tokens now cost $4 ...",
+          "url": "https://x.com/AndrewYNg/status/1829190549842321758",
+          "hostname": "x.com",
+          "published_date": null,
+          "snippet": "GPT-4 cost $36 per million tokens at its initial release in March 2023. This price reduction over 17 months corresponds to about a 79% drop in ...",
+          "knowledge_used": false
+        },
+        {
+          "evidence_id": "E4",
+          "grade": "D",
+          "source": "web",
+          "title": "OpenAI offering 1 million GPT-4o and o1 tokens a day for free if you share ...",
+          "url": "https://www.reddit.com/r/ChatGPT/comments/1hke8d8/openai_offering_1_million_gpt4o_and_o1_tokens_a/",
+          "hostname": "reddit.com",
+          "published_date": null,
+          "snippet": "OpenAI offering 1 million GPT-4o and o1 tokens a day for free if you share API usage with them. News 📰.",
+          "knowledge_used": false
+        },
+        {
+          "evidence_id": "E5",
+          "grade": "D",
+          "source": "web",
+          "title": "OpenAI API Pricing per 1M Tokens (2026): All Models Compared",
+          "url": "https://www.silicondata.com/use-cases/openai-api-pricing-per-1m-tokens",
+          "hostname": "silicondata.com",
+          "published_date": "2026-03-16",
+          "snippet": "Short-context GPT-5.4 starts at $2.50 input and $15 output per million tokens; the long-context schedule moves to $5.00 and $22.50. GPT-5.4 Pro ...",
+          "knowledge_used": false
+        },
+        {
+          "evidence_id": "E6",
+          "grade": "D",
+          "source": "web",
+          "title": "GPT 4o by OpenAI — Pricing, Specs & API Access",
+          "url": "https://inworld.ai/models/openai-gpt-4o",
+          "hostname": "inworld.ai",
+          "published_date": null,
+          "snippet": "Priced at $2.5 per million input tokens and $10 per million output tokens. Access GPT 4o through Inworld LLM Inference with OpenAI SDK compatibility, built-in ...",
+          "knowledge_used": false
+        },
+        {
+          "evidence_id": "E7",
+          "grade": "A",
+          "source": "web",
+          "title": "Confused about OpenAI Batch API (GPT-4o-mini) pricing – Why are the ...",
+          "url": "https://community.openai.com/t/confused-about-openai-batch-api-gpt-4o-mini-pricing-why-are-the-total-costs-higher/936262",
+          "hostname": "community.openai.com",
+          "published_date": "2024-09-11",
+          "snippet": "$0.075 per 1M input tokens; $0.300 per 1M output tokens. Are there any other hidden costs? The price should be much lower than 0.9 USD based on ...",
+          "knowledge_used": false
+        },
+        {
+          "evidence_id": "E8",
+          "grade": "D",
+          "source": "web",
+          "title": "OpenAI once again lowers its prices for the latest model of GPT-4o",
+          "url": "https://www.techzine.eu/news/applications/123252/openai-once-again-lowers-its-prices-for-the-latest-model-of-gpt-4o/",
+          "hostname": "techzine.eu",
+          "published_date": "2024-08-07",
+          "snippet": "This latest version, fully named gpt-4o-2024-08-06, now costs 2.50 dollars (2.29 euros) for the input of 1 million tokens and 10 dollars (9.16 ...",
+          "knowledge_used": false
+        }
+      ],
+      "cited_evidence_ids": [
+        "E8",
+        "E6"
+      ],
+      "human_review": {
+        "status": "pending",
+        "note": ""
+      }
+    },
+    {
+      "claim_id": "C-10",
+      "block_id": "B020",
+      "heading_path": "6. 앞으로 볼 일정 > 6.1 AI 기본법",
+      "page": 19,
+      "text": "인공지능 기본법은 2026년 1월에 시행될 예정입니다.",
+      "claim_type": "LAW",
+      "why": "검수 기준일에 시행 예정 시점이 지났으므로 실제 시행 여부와 현행 규정을 확인해야 합니다.",
+      "search_query": "\"인공지능 기본법\" 현행 개정 시행일",
+      "knowledge_query": null,
+      "priority": 1,
+      "verdict": "UNVERIFIED",
+      "change_kind": null,
+      "confidence": 0.59,
+      "current_value": "",
+      "proposed_text": "",
+      "reason": "E6은 시행일을 2026년 1월 22일로 명시하고 E4는 시행을 언급하지만, 둘 다 발행일이 없어 CHANGED의 주된 근거로 사용할 수 없습니다. 날짜가 있는 E1의 발췌는 법의 목적만 제시하므로, 제공된 근거만으로 시행 완료를 확정하기 어렵습니다.",
+      "evidence": [
+        {
+          "evidence_id": "E1",
+          "grade": "A",
+          "source": "web",
+          "title": "인공지능 발전과 신뢰 기반 조성 등에 관한 기본법 (약칭",
+          "url": "https://www.law.go.kr/lsInfoP.do?lsiSeq=268543",
+          "hostname": "law.go.kr",
+          "published_date": "2026-01-22",
+          "snippet": "제1조(목적) 이 법은 인공지능의 건전한 발전과 신뢰 기반 조성에 필요한 기본적인 사항을 규정함으로써 국민의 권익과 존엄성을 보호하고 국민의 삶 ...",
+          "knowledge_used": false
+        },
+        {
+          "evidence_id": "E2",
+          "grade": "A",
+          "source": "web",
+          "title": "인공지능기본법의 개선방향에 관한 고찰",
+          "url": "https://www.moleg.go.kr/boardDownload.es?bid=mpblegpst&list_key=134315&seq=1",
+          "hostname": "moleg.go.kr",
+          "published_date": "2026-04-15",
+          "snippet": "AI 기반 의료기기와 같은 특정 고위험. 제품에 대한 규정은 발효 36개월 후인 2027년 8월부터 적용된다(김현경, “「AI 기본법」 주요 내용과 시행과제”, ...",
+          "knowledge_used": false
+        },
+        {
+          "evidence_id": "E3",
+          "grade": "A",
+          "source": "web",
+          "title": "[AI 특집①] AI와 법·규제 - 국가전략포털 - 국회도서관",
+          "url": "https://nsp.nanet.go.kr/trend/expert/detail.do?nationalPlanControlNo=PLAN0000062128&listChk=list",
+          "hostname": "nsp.nanet.go.kr",
+          "published_date": null,
+          "snippet": "EU의 인공지능법은 인공지능을 위험도에 따라 전면금지ㆍ고위험ㆍ제한적 위험ㆍ최소 위험으로 분류하고, 위험 수준에 따라 차등적인 규제와 처벌을 명시함으로써 기본권 ...",
+          "knowledge_used": false
+        },
+        {
+          "evidence_id": "E4",
+          "grade": "C",
+          "source": "web",
+          "title": "인공지능(AI) 관련 최신 동향 - Kim & Chang",
+          "url": "https://www.kimchang.com/ko/insights/detail.kc?sch_section=4&idx=34353",
+          "hostname": "kimchang.com",
+          "published_date": null,
+          "snippet": "1. '인공지능 발전과 신뢰 기반 조성 등에 관한 기본법'시행과 더불어 시행령 및 주요 가이드라인을 확정·공개하면서, 국내 인공지능 산업을 둘러싼 규제 환경이 빠르게 ...",
+          "knowledge_used": false
+        },
+        {
+          "evidence_id": "E5",
+          "grade": "D",
+          "source": "web",
+          "title": "인공지능 발전과 신뢰 기반 조성 등에 관한 기본법",
+          "url": "https://namu.wiki/w/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5%20%EB%B0%9C%EC%A0%84%EA%B3%BC%20%EC%8B%A0%EB%A2%B0%20%EA%B8%B0%EB%B0%98%20%EC%A1%B0%EC%84%B1%20%EB%93%B1%EC%97%90%20%EA%B4%80%ED%95%9C%20%EA%B8%B0%EB%B3%B8%EB%B2%95",
+          "hostname": "namu.wiki",
+          "published_date": null,
+          "snippet": "제1조(목적) 이 법은 인공지능의 건전한 발전과 신뢰 기반 조성에 필요한 기본적인 사항을 규정함으로써 국민의 권익과 존엄성을 보호하고 국민의 삶의 질 향상과 국가 ...",
+          "knowledge_used": false
+        },
+        {
+          "evidence_id": "E6",
+          "grade": "A",
+          "source": "web",
+          "title": "인공지능 기본법의 입법 연혁과 과제",
+          "url": "https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003277612",
+          "hostname": "kci.go.kr",
+          "published_date": null,
+          "snippet": "「인공지능 발전과 신뢰 기반 조성 등에 관한 기본법」(2025년 1월 21일 공포, 2026년 1월 22일 시행)의 제정은 인공지능(AI)이 국가정책 및 행정 전반의 핵심 쟁점 ...",
+          "knowledge_used": false
+        },
+        {
+          "evidence_id": "E7",
+          "grade": "B",
+          "source": "web",
+          "title": "연구보고서",
+          "url": "https://www.nkis.re.kr/subject_view1.do?otpId=OTP_0000000000014952&otpSeq=0&popup=P",
+          "hostname": "nkis.re.kr",
+          "published_date": null,
+          "snippet": "스탠포드 연구소 분석 결과, 우리나라는 2016-2023년 기준 인공지능 관련 법안을 법률로 통과시킨 개수가 11개로 집계되어 전 세계 5위를 기록하였고, 2023년도에 한정할 ...",
+          "knowledge_used": false
+        },
+        {
+          "evidence_id": "E8",
+          "grade": "B",
+          "source": "web",
+          "title": "인공지능기본법 주요 내용의 검토와 향후 과제* **",
+          "url": "https://ils.inha.ac.kr/bbs/ils/3464/150908/download.do",
+          "hostname": "ils.inha.ac.kr",
+          "published_date": "2025-03-31",
+          "snippet": "이 논문은 2025년 1월 21일 공포된 「인공지능 발전과 신뢰 기반 조성 등에 관한 기. 본법」(“인공지능기본법”)의 주요 내용을 분석하고 문제점과 ...",
+          "knowledge_used": false
+        }
+      ],
+      "cited_evidence_ids": [
+        "E1",
+        "E4",
+        "E6"
+      ],
+      "human_review": {
+        "status": "pending",
+        "note": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+ "id": "chatcmpl-7a4aff6000bd4476ac44bea178b0b87e",
+ "object": "chat.completion",
+ "created": 1795530240,
+ "model": "gpt-6.1-sol",
+ "choices": [
+  {
+   "index": 0,
+   "message": {
+    "role": "assistant",
+    "content": "{\"verdict\":\"CHANGED\",\"change_kind\":\"superseded\",\"confidence\":0.95,\"current_value\":\"GPT-6의 ChatGPT 전 세계 배포 발표\",\"proposed_text\":\"OpenAI는 GPT-6을 ChatGPT에 전 세계적으로 배포 중이라고 발표했습니다(2026년 10월 7일 기준).\",\"reason\":\"공식 발표 E2가 GPT-6의 배포를 명시하므로 GPT-4 Turbo를 최신 모델로 소개하는 표현은 대체되어야 합니다. 다만 최신 최상위 모델의 정확한 명칭과 컨텍스트 크기는 발췌만으로 확정할 수 없습니다.\",\"evidence_ids\":[\"E2\"]}"
+   },
+   "finish_reason": "stop"
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 1581,
+  "completion_tokens": 468,
+  "total_tokens": 2049,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 1578,
+   "cache_write_tokens_details": {
+    "ttl_5m_tokens": 0,
+    "ttl_1h_tokens": 0,
+    "ttl_30m_tokens": 1578
+   }
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 313
+  }
+ }
+}

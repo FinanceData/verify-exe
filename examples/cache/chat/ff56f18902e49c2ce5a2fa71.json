@@ -1,0 +1,33 @@
+{
+ "id": "chatcmpl-334d39af31734428b0fb38b2a006f161",
+ "object": "chat.completion",
+ "created": 1795529968,
+ "model": "gpt-6.1-sol",
+ "choices": [
+  {
+   "index": 0,
+   "message": {
+    "role": "assistant",
+    "content": "{\n  \"doc_date\": \"2024-06\",\n  \"claims\": [\n    {\n      \"block_id\": \"B006\",\n      \"text\": \"현재 OpenAI의 최신 최상위 모델은 GPT-4 Turbo(128K 컨텍스트)입니다.\",\n      \"claim_type\": \"TOOL_VERSION\",\n      \"why\": \"최신 최상위 모델과 컨텍스트 사양은 신모델 출시에 따라 달라질 수 있음\",\n      \"search_query\": \"OpenAI GPT 최신 버전 2026\",\n      \"needs_scholar\": false,\n      \"priority\": 2\n    },\n    {\n      \"block_id\": \"B007\",\n      \"text\": \"코딩 벤치마크에서는 Claude 3.5 Sonnet이 1위를 차지하고 있습니다.\",\n      \"claim_type\": \"TOOL_VERSION\",\n      \"why\": \"모델의 벤치마크 순위는 신모델 출시와 평가 갱신에 따라 바뀜\",\n      \"search_query\": \"Claude 최신 버전 2026\",\n      \"needs_scholar\": false,\n      \"priority\": 2\n    },\n    {\n      \"block_id\": \"B009\",\n      \"text\": \"한국은행 기준금리는 3.50%입니다.\",\n      \"claim_type\": \"STAT\",\n      \"why\": \"기준금리는 금융통화위원회 결정에 따라 변경됨\",\n      \"search_query\": \"기준금리 한국은행 최신 발표\",\n      \"needs_scholar\": false,\n      \"priority\": 1\n    },\n    {\n      \"block_id\": \"B011\",\n      \"text\": \"개인정보보호위원회의 생성형 AI 가이드라인은 2023년 8월에 발표되었습니다.\",\n      \"claim_type\": \"LAW\",\n      \"why\": \"가이드라인이 개정되거나 새로 발표되면 현재 참조할 지침과 발표 시점의 확인이 필요함\",\n      \"search_query\": \"\\\"생성형 AI 가이드라인\\\" 현행 개정 시행일\",\n      \"needs_scholar\": false,\n      \"priority\": 1\n    },\n    {\n      \"block_id\": \"B013\",\n      \"text\": \"전자금융거래법 개정안은 2024년 9월 15일부터 시행됩니다.\",\n      \"claim_type\": \"LAW\",\n      \"why\": \"개정법의 시행 여부와 현행 적용 조항을 확인해야 함\",\n      \"search_query\": \"\\\"전자금융거래법\\\" 현행 개정 시행일\",\n      \"needs_scholar\": false,\n      \"priority\": 1\n    },\n    {\n      \"block_id\": \"B015\",\n      \"text\": \"연구에 따르면 국내 기업의 생성형 AI 도입률은 5.8%에 그칩니다.\",\n      \"claim_type\": \"STAT\",\n      \"why\": \"기업의 생성형 AI 도입률은 조사 시점과 후속 연구에 따라 달라짐\",\n      \"search_query\": \"국내 기업 생성형 AI 도입률 최신 발표\",\n      \"needs_scholar\": true,\n      \"priority\": 2\n    },\n    {\n      \"block_id\": \"B018\",\n      \"text\": \"GPT-4o API 요금은 입력 100만 토큰당 5달러입니다.\",\n      \"claim_type\": \"STAT\",\n      \"why\": \"API 요금은 제공사의 가격 정책에 따라 변경됨\",\n      \"search_query\": \"GPT-4o API 입력 100만 토큰 요금 OpenAI 최신 발표\",\n      \"needs_scholar\": false,\n      \"priority\": 1\n    },\n    {\n      \"block_id\": \"B020\",\n      \"text\": \"인공지능 기본법은 2026년 1월에 시행될 예정입니다.\",\n      \"claim_type\": \"LAW\",\n      \"why\": \"검수 기준일에 시행 예정 시점이 지났으므로 실제 시행 여부와 현행 법령 확인이 필요함\",\n      \"search_query\": \"\\\"인공지능 기본법\\\" 현행 개정 시행일\",\n      \"needs_scholar\": false,\n      \"priority\": 1\n    }\n  ]\n}"
+   },
+   "finish_reason": "stop"
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 1991,
+  "completion_tokens": 1120,
+  "total_tokens": 3111,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 1988,
+   "cache_write_tokens_details": {
+    "ttl_5m_tokens": 0,
+    "ttl_1h_tokens": 0,
+    "ttl_30m_tokens": 1988
+   }
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 219
+  }
+ }
+}

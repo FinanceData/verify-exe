@@ -1,0 +1,33 @@
+{
+ "id": "chatcmpl-b496366063c749918688877ea398ad21",
+ "object": "chat.completion",
+ "created": 1795530247,
+ "model": "gpt-6.1-sol",
+ "choices": [
+  {
+   "index": 0,
+   "message": {
+    "role": "assistant",
+    "content": "{\"verdict\":\"CHANGED\",\"change_kind\":\"replaced\",\"confidence\":0.99,\"current_value\":\"3.00%\",\"proposed_text\":\"한국은행 기준금리는 3.00%입니다(2026년 10월 기준).\",\"reason\":\"E9의 시계열에서 최신 행인 2026년 10월 금리는 3.0%로, 원문의 3.50%와 다릅니다. 한국은행 공식 페이지 E2도 기준금리 3.00% 유지를 명시합니다.\",\"evidence_ids\":[\"E9\",\"E2\"]}"
+   },
+   "finish_reason": "stop"
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 2240,
+  "completion_tokens": 131,
+  "total_tokens": 2371,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 2237,
+   "cache_write_tokens_details": {
+    "ttl_5m_tokens": 0,
+    "ttl_1h_tokens": 0,
+    "ttl_30m_tokens": 2237
+   }
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ }
+}

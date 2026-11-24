@@ -1,0 +1,72 @@
+[
+  {
+    "claim_id": "C-01",
+    "verdict": "CHANGED",
+    "change_kind": "superseded",
+    "confidence": 0.9,
+    "proposed_text": "OpenAI는 GPT-6을 ChatGPT에 전 세계적으로 배포 중이라고 발표했습니다(2026년 10월 7일 기준)."
+  },
+  {
+    "claim_id": "C-02",
+    "verdict": "UNVERIFIED",
+    "change_kind": null,
+    "confidence": 0.59,
+    "proposed_text": ""
+  },
+  {
+    "claim_id": "C-03",
+    "verdict": "CHANGED",
+    "change_kind": "replaced",
+    "confidence": 0.95,
+    "proposed_text": "한국은행 기준금리는 3.00%입니다(2026년 10월 기준)."
+  },
+  {
+    "claim_id": "C-04",
+    "verdict": "UNVERIFIED",
+    "change_kind": null,
+    "confidence": 0.59,
+    "proposed_text": ""
+  },
+  {
+    "claim_id": "C-05",
+    "verdict": "UNVERIFIED",
+    "change_kind": null,
+    "confidence": 0.59,
+    "proposed_text": ""
+  },
+  {
+    "claim_id": "C-06",
+    "verdict": "UNVERIFIED",
+    "change_kind": null,
+    "confidence": 0.5,
+    "proposed_text": ""
+  },
+  {
+    "claim_id": "C-07",
+    "verdict": "UNVERIFIED",
+    "change_kind": null,
+    "confidence": 0.45,
+    "proposed_text": ""
+  },
+  {
+    "claim_id": "C-08",
+    "verdict": "CHANGED",
+    "change_kind": "replaced",
+    "confidence": 0.95,
+    "proposed_text": "링크를 현행 주소로 교체하거나 삭제"
+  },
+  {
+    "claim_id": "C-09",
+    "verdict": "UNVERIFIED",
+    "change_kind": null,
+    "confidence": 0.25,
+    "proposed_text": ""
+  },
+  {
+    "claim_id": "C-10",
+    "verdict": "UNVERIFIED",
+    "change_kind": null,
+    "confidence": 0.59,
+    "proposed_text": ""
+  }
+]

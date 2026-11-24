@@ -1,0 +1,70 @@
+{
+ "requestId": "42c2698b-8bfe-4db5-ba51-8c513804bda1",
+ "results": [
+  {
+   "title": "New models and developer products announced at DevDay",
+   "url": "https://openai.com/index/new-models-and-developer-products-announced-at-devday/",
+   "hostname": "openai.com",
+   "faviconUrl": "https://www.google.com/s2/favicons?domain=openai.com&sz=128",
+   "description": "GPT‑4 Turbo is more capable and has knowledge of world events up to April 2023. It has a 128k context window so it can fit the equivalent of ...",
+   "date": "2023-11-06"
+  },
+  {
+   "title": "GPT-4",
+   "url": "https://openai.com/index/gpt-4-research/",
+   "hostname": "openai.com",
+   "faviconUrl": "https://www.google.com/s2/favicons?domain=openai.com&sz=128",
+   "description": "GPT‑4 is a large multimodal model (accepting image and text inputs, emitting text outputs) that, while less capable than humans in many real- ...",
+   "date": "2023-03-14"
+  },
+  {
+   "title": "GPT-4 Turbo vs GPT-4: What Is OpenAI's ChatGPT Turbo? - Tech.co",
+   "url": "https://tech.co/news/gpt-4-turbo-vs-gpt-4-openai-chatgpt",
+   "hostname": "tech.co",
+   "faviconUrl": "https://www.google.com/s2/favicons?domain=tech.co&sz=128",
+   "description": "GPT-4 Turbo is the latest language model to be released by ChatGPT owner OpenAI. It's more powerful than the previous two language models that were used to ...",
+   "date": null
+  },
+  {
+   "title": "The Next Leap in AI: OpenAI Launches GPT-4 Turbo with Customizable ...",
+   "url": "https://www.cmswire.com/digital-experience/openai-launches-gpt-4-turbo-pioneering-new-era-of-personalized-ai/",
+   "hostname": "cmswire.com",
+   "faviconUrl": "https://www.google.com/s2/favicons?domain=cmswire.com&sz=128",
+   "description": "GPT-4 Turbo can handle up to 128,000 tokens of context, which is equivalent to about 300 pages of a standard book. This is a substantial ...",
+   "date": "2023-11-06"
+  },
+  {
+   "title": "GPT-4 - 위키백과, 우리 모두의 백과사전",
+   "url": "https://ko.wikipedia.org/wiki/GPT-4",
+   "hostname": "ko.wikipedia.org",
+   "faviconUrl": "https://www.google.com/s2/favicons?domain=ko.wikipedia.org&sz=128",
+   "description": "2023년 11월 OpenAI는 128K 컨텍스트 창과 훨씬 저렴한 가격을 특징으로 하는 GPT-4 터보 및 GPT-4 터보 위드 비전(Turbo with Vision) 모델을 발표했다. GPT-4o. 편집.",
+   "date": null
+  },
+  {
+   "title": "GPT-4 Turbo preview Model | OpenAI API",
+   "url": "https://developers.openai.com/api/docs/models/gpt-4-turbo-preview",
+   "hostname": "developers.openai.com",
+   "faviconUrl": "https://www.google.com/s2/favicons?domain=developers.openai.com&sz=128",
+   "description": "This is a research preview of the GPT-4 Turbo model, an older high-intelligence GPT model. ... Pricing is based on the number of tokens used, or other metrics ...",
+   "date": null
+  },
+  {
+   "title": "Microsoft-backed OpenAI announces GPT-4 Turbo, its most powerful AI yet",
+   "url": "https://www.cnbc.com/2023/11/06/openai-announces-more-powerful-gpt-4-turbo-and-cuts-prices.html",
+   "hostname": "cnbc.com",
+   "faviconUrl": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=128",
+   "description": "OpenAI announced its new, more powerful GPT-4 Turbo artificial intelligence model during its first in-person event on Monday.",
+   "date": "2023-11-06"
+  },
+  {
+   "title": "OpenAI announces GPT-4 Turbo plus customizable version of ChatGPT",
+   "url": "https://www.fastcompany.com/90978606/openai-announces-gpt-4-turbo-plus-customizable-version-of-chatgpt",
+   "hostname": "fastcompany.com",
+   "faviconUrl": "https://www.google.com/s2/favicons?domain=fastcompany.com&sz=128",
+   "description": "OpenAI CEO Sam Altman told a room full of developers (OpenAI API customers) that GPT-4 Turbo will allow users to input up to 128,000 tokens, or ...",
+   "date": "2023-11-06"
+  }
+ ],
+ "totalCount": 8
+}

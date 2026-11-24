@@ -1,0 +1,33 @@
+{
+ "id": "chatcmpl-fb9b9aff3c684041a3e4d15849a3c1b2",
+ "object": "chat.completion",
+ "created": 1795529985,
+ "model": "gpt-6.1-sol",
+ "choices": [
+  {
+   "index": 0,
+   "message": {
+    "role": "assistant",
+    "content": "{\"verdict\":\"UNVERIFIED\",\"change_kind\":null,\"confidence\":0.95,\"current_value\":\"\",\"proposed_text\":\"\",\"reason\":\"E1은 개인정보보호위원회의 2025년 8월 개인정보 처리 안내서를 확인해 주지만, 원문이 지칭하는 가이드라인의 2023년 8월 발표 여부나 해당 안내서와의 개정·대체 관계는 명시하지 않습니다. 나머지 근거도 원문의 발표 시점을 확인하거나 반박하지 못합니다.\",\"evidence_ids\":[\"E1\"]}"
+   },
+   "finish_reason": "stop"
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 1328,
+  "completion_tokens": 207,
+  "total_tokens": 1535,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 1325,
+   "cache_write_tokens_details": {
+    "ttl_5m_tokens": 0,
+    "ttl_1h_tokens": 0,
+    "ttl_30m_tokens": 1325
+   }
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 82
+  }
+ }
+}

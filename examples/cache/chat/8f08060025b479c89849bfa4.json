@@ -1,0 +1,33 @@
+{
+ "id": "chatcmpl-d8c337f9cd124fd3a2da2d68eb49caa0",
+ "object": "chat.completion",
+ "created": 1795530411,
+ "model": "gpt-6.1-sol",
+ "choices": [
+  {
+   "index": 0,
+   "message": {
+    "role": "assistant",
+    "content": "{\"verdict\":\"UNVERIFIED\",\"change_kind\":null,\"confidence\":0.97,\"current_value\":\"\",\"proposed_text\":\"\",\"reason\":\"E2·E8은 입력 100만 토큰당 2.50달러를 제시하지만 발행일이 없어 CHANGED의 단독 근거로 사용할 수 없습니다. 날짜가 있는 E6은 2024년 당시 gpt-4o의 5달러와 특정 버전의 2.50달러를 구분하므로, 검수 기준일의 요금을 확정하기 어렵습니다.\",\"evidence_ids\":[\"E2\",\"E6\",\"E8\"]}"
+   },
+   "finish_reason": "stop"
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 1528,
+  "completion_tokens": 215,
+  "total_tokens": 1743,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 1525,
+   "cache_write_tokens_details": {
+    "ttl_5m_tokens": 0,
+    "ttl_1h_tokens": 0,
+    "ttl_30m_tokens": 1525
+   }
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 73
+  }
+ }
+}

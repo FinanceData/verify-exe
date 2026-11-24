@@ -1,0 +1,33 @@
+{
+ "id": "chatcmpl-401eabfe6eda44c3b5cb7e303b9370ed",
+ "object": "chat.completion",
+ "created": 1795529992,
+ "model": "gpt-6.1-sol",
+ "choices": [
+  {
+   "index": 0,
+   "message": {
+    "role": "assistant",
+    "content": "{\"verdict\":\"UNVERIFIED\",\"change_kind\":null,\"confidence\":0.99,\"current_value\":\"\",\"proposed_text\":\"\",\"reason\":\"E1은 기업 사용자들의 생성형 AI 수요가 제한적이라고만 설명하며, 도입률 5.8%를 제시하지 않는다. 나머지 발췌에도 국내 기업의 생성형 AI 도입률 수치가 없어 검수 기준일 현재 원문의 유지 또는 변경 여부를 확인할 수 없다.\",\"evidence_ids\":[\"E1\",\"E2\",\"E3\",\"E4\",\"E5\",\"E6\"]}"
+   },
+   "finish_reason": "stop"
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 2671,
+  "completion_tokens": 129,
+  "total_tokens": 2800,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 2668,
+   "cache_write_tokens_details": {
+    "ttl_5m_tokens": 0,
+    "ttl_1h_tokens": 0,
+    "ttl_30m_tokens": 2668
+   }
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ }
+}

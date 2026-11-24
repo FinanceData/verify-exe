@@ -1,0 +1,65 @@
+23:23:26 [info] Liner 잔액 확인: 199870709 (prepaid)
+23:23:26 [stage] S1 파싱·청킹
+23:23:26 [info] 블록 22개 · 24쪽 · 표 1개
+23:23:26 [stage] S2 검증 대상 추출·분류
+23:23:45 [call] Router gpt-6.1-sol · claim 추출 1 · live · 누적 $0.0162
+23:23:48 [call] Router gpt-6.1-sol · claim 추출 2 · live · 누적 $0.0183
+23:23:48 [claims] 검증 대상 10건 (문서 기준일 2024-06)
+23:23:48 [stage] S3 교차 검증·판정
+23:23:48 [call] Search web · "Claude 최신 버전 2026" · 8 results · ee552cd5-54e · cache · 누적 $0.0183
+23:23:48 [call] Search web · "OpenAI GPT 최신 버전 2026" · 8 results · 45ba4d57-36f · cache · 누적 $0.0183
+23:23:53 [call] Router gpt-6.1-sol · 판정 C-02 · live · 누적 $0.0231
+23:23:53 [verdict] C-02 UNVERIFIED (0.59) 코딩 벤치마크에서는 Claude 3.5 Sonnet이 1위를 차지하고 있
+23:23:53 [call] Search web · ""전자금융거래법" 현행 개정 시행일" · 8 results · 680e9ea3-f3d · cache · 누적 $0.0231
+23:23:55 [call] Search web · ""개인정보보호위원회 생성형 AI 가이드라인" 현행 개정 시행일" · 8 results · ceb72386-43b · live · 누적 $0.0241
+23:23:56 [call] Search web · "기준금리 한국은행 최신 발표" · 8 results · 7b82a427-408 · live · 누적 $0.0251
+23:23:58 [call] Router gpt-6.1-sol · 판정 C-05 · live · 누적 $0.0309
+23:23:58 [verdict] C-05 UNVERIFIED (0.59) 전자금융거래법 개정안은 2024년 9월 15일부터 시행됩니다.
+23:23:59 [call] Router gpt-6.1-sol · 판정 C-01 · live · 누적 $0.0388
+23:23:59 [verdict] C-01 CHANGED (0.90) 현재 OpenAI의 최신 최상위 모델은 GPT-4 Turbo(128K 컨
+23:23:59 [call] Search scholar · "국내 기업 생성형 AI 도입률 최신 발표" · 5 results · f14ed7b3-af4 · cache · 누적 $0.0388
+23:23:59 [call] Search web · "국내 기업 생성형 AI 도입률 최신 발표" · 8 results · 4e18fe1c-d59 · cache · 누적 $0.0388
+23:24:02 [call] Router gpt-6.1-sol · 판정 C-04 · live · 누적 $0.0448
+23:24:02 [verdict] C-04 UNVERIFIED (0.59) 개인정보보호위원회의 생성형 AI 가이드라인은 2023년 8월에 발표되었습
+23:24:02 [call] Search web +knowledge · "South Korea central bank policy rate" · 1 results · 481caaef-764 · live · 누적 $0.0468
+23:24:02 [verdict] C-08 CHANGED (0.95) https://www.bok.or.kr/archive/2024/fin-a
+23:24:03 [call] Router gpt-6.1-sol · 판정 C-07 · live · 누적 $0.0544
+23:24:03 [verdict] C-07 UNVERIFIED (0.45) 연구에 따르면 국내 기업의 생성형 AI 도입률은 5.8%에 그칩니다.
+23:24:03 [call] Search web · ""인공지능 기본법" 현행 개정 시행일" · 8 results · a9bc86fa-454 · cache · 누적 $0.0544
+23:24:03 [call] Search web · ""데이터 3법" 현행 개정 시행일" · 8 results · 243e2113-c7e · live · 누적 $0.0554
+23:24:06 [call] Router gpt-6.1-sol · 판정 C-03 · live · 누적 $0.0611
+23:24:06 [verdict] C-03 CHANGED (0.95) 한국은행 기준금리는 3.50%입니다.
+23:24:09 [call] Router gpt-6.1-sol · 판정 C-06 · live · 누적 $0.0671
+23:24:09 [verdict] C-06 UNVERIFIED (0.50) 데이터 3법 개정안은 2020년 8월 5일부터 시행되었습니다.
+23:24:09 [call] Search web · "GPT-4o API 입력 100만 토큰 요금 OpenAI 최신 발표" · 8 results · e13c2daf-627 · live · 누적 $0.0681
+23:24:10 [call] Router gpt-6.1-sol · 판정 C-10 · live · 누적 $0.0752
+23:24:10 [verdict] C-10 UNVERIFIED (0.59) 인공지능 기본법은 2026년 1월에 시행될 예정입니다.
+23:24:16 [call] Router gpt-6.1-sol · 판정 C-09 · live · 누적 $0.0818
+23:24:16 [verdict] C-09 UNVERIFIED (0.25) GPT-4o API 요금은 입력 100만 토큰당 5달러입니다.
+23:24:16 [stage] S4 리포트 생성
+23:24:16 [done] 완료: 변경 3 · 유효 0 · 확인불가 7 · 51초 · $0.0818
+
+# Liner API 호출 원장
+23:23:45 /chat/completions      liner_model         live  n=0   $0.016220 req=chatcmpl-ed122874fb0d47e39f590f4c5e458992 model=gpt-6.1-sol :: claim 추출 1
+23:23:48 /chat/completions      liner_model         live  n=0   $0.002042 req=chatcmpl-caf7ece551f246408bb22b3387aa1c4d model=gpt-6.1-sol :: claim 추출 2
+23:23:48 /tools/search/web      search_web          cache n=8   $0.000000 req=ee552cd5-54eb-484d-8614-df0465d97d6b model= :: Claude 최신 버전 2026
+23:23:48 /tools/search/web      search_web          cache n=8   $0.000000 req=45ba4d57-36f1-4a5a-9506-3546b22620a0 model= :: OpenAI GPT 최신 버전 2026
+23:23:53 /chat/completions      liner_model         live  n=0   $0.004794 req=chatcmpl-4a57bad0c1e74c4593d88f20dd501de1 model=gpt-6.1-sol :: 판정 C-02
+23:23:53 /tools/search/web      search_web          cache n=8   $0.000000 req=680e9ea3-f3d5-45d8-bb97-d02340fa2de4 model= :: "전자금융거래법" 현행 개정 시행일
+23:23:55 /tools/search/web      search_web          live  n=8   $0.001000 req=ceb72386-43bf-4aef-bc78-63fcd4fcc102 model= :: "개인정보보호위원회 생성형 AI 가이드라인" 현행 개정 시행일
+23:23:56 /tools/search/web      search_web          live  n=8   $0.001000 req=7b82a427-4088-4fd4-909e-70189bd8ff73 model= :: 기준금리 한국은행 최신 발표
+23:23:58 /chat/completions      liner_model         live  n=0   $0.005870 req=chatcmpl-6e9ca7851fd34811895d19de5aef4da4 model=gpt-6.1-sol :: 판정 C-05
+23:23:59 /chat/completions      liner_model         live  n=0   $0.007842 req=chatcmpl-7a4aff6000bd4476ac44bea178b0b87e model=gpt-6.1-sol :: 판정 C-01
+23:23:59 /tools/search/scholar  search_scholar      cache n=5   $0.000000 req=f14ed7b3-af47-4f22-872d-ec182a99acb6 model= :: 국내 기업 생성형 AI 도입률 최신 발표
+23:23:59 /tools/search/web      search_web          cache n=8   $0.000000 req=4e18fe1c-d59b-4e0b-8bdd-89d724adb8d0 model= :: 국내 기업 생성형 AI 도입률 최신 발표
+23:24:02 /chat/completions      liner_model         live  n=0   $0.006050 req=chatcmpl-86e0639671f34bccb1780897642b3195 model=gpt-6.1-sol :: 판정 C-04
+23:24:02 /tools/search/web      search_web_premium  live  n=1   $0.002000 req=481caaef-7645-4257-ba89-52ab099cd9f6 model= :: South Korea central bank policy rate
+23:24:03 /chat/completions      liner_model         live  n=0   $0.007536 req=chatcmpl-9f4d57b9fa254c279e25f24ab29168eb model=gpt-6.1-sol :: 판정 C-07
+23:24:03 /tools/search/web      search_web          cache n=8   $0.000000 req=a9bc86fa-4547-458d-95bf-86652aefb0a6 model= :: "인공지능 기본법" 현행 개정 시행일
+23:24:03 /tools/search/web      search_web          live  n=8   $0.001000 req=243e2113-c7e1-45b8-aa30-769f6d054038 model= :: "데이터 3법" 현행 개정 시행일
+23:24:06 /chat/completions      liner_model         live  n=0   $0.005790 req=chatcmpl-b496366063c749918688877ea398ad21 model=gpt-6.1-sol :: 판정 C-03
+23:24:09 /chat/completions      liner_model         live  n=0   $0.005964 req=chatcmpl-b7fc3f032afa48b091b80bd5a2db5d28 model=gpt-6.1-sol :: 판정 C-06
+23:24:09 /tools/search/web      search_web          live  n=8   $0.001000 req=e13c2daf-6279-458a-9edd-a03d990fbaaa model= :: GPT-4o API 입력 100만 토큰 요금 OpenAI 최신 발표
+23:24:10 /chat/completions      liner_model         live  n=0   $0.007140 req=chatcmpl-78adcb1116414f47a058e4efce7c8e70 model=gpt-6.1-sol :: 판정 C-10
+23:24:16 /chat/completions      liner_model         live  n=0   $0.006580 req=chatcmpl-52ad5c7402f744ba968460e3813cb4b1 model=gpt-6.1-sol :: 판정 C-09
+합계: live 16회 · $0.081828

@@ -1,0 +1,45 @@
+{
+ "id": "chatcmpl-f70aca31c33e4dc69aebfb174a9ad5e6",
+ "object": "chat.completion",
+ "created": 1795530532,
+ "model": "openai/gpt-6-luna",
+ "choices": [
+  {
+   "index": 0,
+   "message": {
+    "role": "assistant",
+    "content": "{\"verdict\":\"UNVERIFIED\",\"change_kind\":null,\"confidence\":0.94,\"current_value\":\"\",\"proposed_text\":\"\",\"reason\":\"공식 API 가격 페이지(E1)는 GPT-4o의 입력 요금을 제시하지 않습니다. 2024-09-23 자료(E7)는 GPT-4o의 입력 요금을 100만 토큰당 5달러로 언급하지만 현재 요금은 확인해 주지 않으며, 날짜가 없는 E4만으로는 변경을 판정할 수 없습니다.\",\"evidence_ids\":[\"E1\",\"E4\",\"E7\"]}",
+    "refusal": null,
+    "reasoning": null,
+    "reasoning_details": [
+     {
+      "type": "reasoning.encrypted",
+      "data": "gAAAAABrBZ8izsbJddOJ7-2gIT1tAGnMzit0TEv22bviG6o8_CBG6YVn_ugfrpZ49oGhP8j6lMHVKdWVzzn65jfw6TJcOTyJDFsI26486QywXzTWhVunDP9Sp04WXB_tmJf9VQeKgrbQMgcPqxskchbWsXh5z18OG2UqUorj57P5SUpfgZzEFS7cWrZPYmvss2RADFE_kmPcf7Uh1xylY9FZIG2nr1sjcQ-fkUlPaNbrJ9DPWcS7ekuLy3cQjj2uGYvKGiMHV7chZ5RsnqLH7_llE3aIoJp3kv35p6yNdmNwba74B0iqvP_0ZyIzjvMp6d0wSbohy6KN8wgHsJ-52YQQLe4J-U8ASvh6lVLwSkATixmYdPoPM-HzWDW55pk9L9_t-v7AQq4q5egFd5ZpMph_f2jQka0q0F12FJDNI2cUxeY8-JpKwSoy7_Vyup1TePI34oVHqJm0Mt9_24Fk2N0_1NVEPUEO5ip8AW1gzKUeDdkEC7KWI2jLM8KSI65NuVbJOGcieBUyTHA6IgPBKRSnYbXGxy4tMmePj9iABHVGnfxqMOK8jj3bgXYuh-5aAetuciKmmOp-CWy5SQAAVbtBAt6NedhatkkKSJdQs4pw0ZGy47y5xrVDjNLrmIeK2bn6PsHC4sD3mw2sB0tyg3wnCsNpK-umWA01zxMx59ICzjbYo_4LF7X_M6_Jh1Z1j5734MrP2bzh5aouNueTtuo4Tz6LQnbzooVI0n3aIps9Rw3l8WH5gORGIUfZ5ng0paFMvuIx9wOwhKwwguh4qgDw2KkvJ2Cqn-1MyKd3WjmlyH-xLow0L9XQua5LqzehpvNWCRvPnRnIaZnQYW5hIBJUgx9OcjQTV2QtTTfeZeguHXtNNP213qAovakZqEmLwY0T760BK44Hq0ahnH4zPA73giVcji70F8MGjVPvwIdjEqHSSLvRR83bKwD_EjWble8dBlxHfn2Ac-O0rF9sQ6TQXNHbdZWa2ImR4iNavlmCDZlX5USvNCaaitZFbzwlqjIi8BOqc2CjYohDOpCR8fKsPT9IbV4dhskF7y_paZS03Dm8QxajvOggAhubVFWVXUJlYz_XfwuW27Q6PXH0phIeamBf1vfMWbt2XXsOKUJ2sDSyvInUfyTLyZ_a0c_vPm_PMHHe82_6TamVYsStGxYm1TCCc06gcQT0-UyvPB_2PC6gMfrseBFRens-7QdvIK0484oJP0vXDGBB_dP3VtvmzAp0mRq4PjmM_d0PGbksU0MsS1gAXgo0rvJ8HjAqHtYgSSeAaXFIKi2uroay6K74qec4fiCSlCR2b1JVuaAHCkzCGukRvGn6PGkQpHCIQ9Y-htGCH1hB0Kl5BvaSfyVDN8UrRUWfvCW77XbctG2916p2gY3_JUoveI0SZEm385nKzT44y_tgc-AO8OnlygqV3k9iEuCNTPtRFar-I7xaJ-raluI3IG96w6DMUdCla2pkPXH99Du33Hrq6H4HUEdg58U7SwdaXaMRR173_6QW0BRDfl16Ec3NlbdUTwg2UzIxMXBCvJDSH3G3W-usEvhmbogGvkgyIiopWAstFPaATwlakORO7F6_GLEvQJr0UdS13pLASy8fRLoKYxypUf2X698g8hxz2PaG5YhebBr__DtW6ymsV2wOAe01lRLBWz8A2_V-tdQNIC_dtLE74rChI9yLhqUW_uYyOK0oVaP1oyiGp0K3Ys2QzLtqkXRU_kTndBu86YixSCMIXXqPtKyqcpCXLq0XVrkrw7_tIgaRf31pHNt5Wxlx7EyKVf13JioXNmDI7Ur4t4IvfwLFs32e1goBmqcjQutATvNZa3H2B0gbXZvUT6KePbUXrXLmknfiFYhgX1W5ODhSjH3GJ00q9Dn3LsY9UCEqeCaNMVlJg1NzrbBpeneIMF0crXqWnBrf3iQKsHc3YWM8Bsw2-02D8fbNzKUTvIABcff0zp1fZx0uOvFMIzUQmkHwa0vJbsNw5BAADABQJgJgCE-gDQtD0og1osAaA_3ob0yM2LhaEtW7LzV6mhd3SL5NEljX8ITxDX16fZr_QZ7xrVqKp0-8QZzoqG1M8SxXqdSbG6f6uOS0rs0v4KTaTZt3BEFezuf_JrEa_g-J8zr__Sh8T-QOl-omOLqD6GbU4zR7ddvaK0uvMz9J7RdHDYPzH3TiARQ7oxCAeOV4vcBw2rWjfZT-K-ss3meg87AfUUy7y2HG9YawJ1ukTHBDoNd-YfCUXBZdNmxZr_uEDBHCHkQLrb9Ue3MpchT9OQZUyM8KadTEyLBZ_fu78M75l6gdvRjme-A-y7odwGk7gCP7OuGMZeKh6y9QDauQyqRfo0pkL4KJMXT-GnsjxXpYkksQkE841dAU3SjEpidSO_4yI1G9ToxQFapei2oext-dL0ixWe7zEbeQyZ0OeleDlp9IDQV1kBB--ZNPYMHlJNl0TDjOe7wZwSqOEqq4rq9aJKCYOlMgePi74a4-8RGx5-YaZqFYc_KdrJXbFpEomYL35Eu1til8-iHCaNnK00UJk2wLlQDWj8ehYzQA5hU3Z96B_L0uTNb8SSYE8ePRFk8tsJjDK7_K7Wl5oVngVY30f6OT91C3zhiczU_cySMvjs0ySDjVIqJji2PjE_x3xnxKO1K9cb7Y4o2EDT_UhSd_KNdU2xO8FxIienCzwTEa0pVHYe45DXj2f3pQqBessz70l286HcJ57_-bxGDO9JZg33DXrtPHKiyXpt_mEeK8A2IxqowpmwHhOcHslq9SEfuJ4dvz8CkMuQaTpS3Imh8VPQxKbQYIObFmrkfLI7M4Y9NkzCCkgMSx38IUghg1TsUmTvVdqooOoB-QPAwDGGtmhljobTqQCiwTZv1UW6ioVPrIPu0uImtnf9rgcJtA1rmMv4_UN8XuZ_0vdxL7zwNlw0G2vxogmw-bXhKgEANkKYCSjbjooK-YeC5E4JJnDMTeSGdSJpcXFh4qIk64iYD66vuj7O6qB3ReJhEJDBbBWEkL_aquYRqoINTDqX4APGL9AshYZcu9b_CJWvNDZ9f_tLQhtzt5V_Fhm4l_HM6cIBwA50MsG7qeGBGzheJy.eyJlbmRwb2ludF9zbHVnIjoib3BlbmFpL2dwdC02LWx1bmEtMjAyNjA5MjJ8YXp1cmUifQ",
+      "format": "azure-openai-responses-v1",
+      "id": "rs_0c27fe9f1b85856b016b059f201f9481968514d3988aa26d52",
+      "index": 0
+     }
+    ]
+   },
+   "finish_reason": "stop"
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 1525,
+  "completion_tokens": 282,
+  "total_tokens": 1807,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 1522,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 150,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  },
+  "cost": 0.00033155
+ },
+ "routed_model": "openai/gpt-6-luna"
+}

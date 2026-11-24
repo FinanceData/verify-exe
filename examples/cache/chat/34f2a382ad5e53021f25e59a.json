@@ -1,0 +1,33 @@
+{
+ "id": "chatcmpl-b05f78e321ad4f4a887f71e304e8f3a5",
+ "object": "chat.completion",
+ "created": 1795530391,
+ "model": "gpt-6-luna",
+ "choices": [
+  {
+   "index": 0,
+   "message": {
+    "role": "assistant",
+    "content": "{\"doc_date\":null,\"claims\":[]}"
+   },
+   "finish_reason": "stop"
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 851,
+  "completion_tokens": 89,
+  "total_tokens": 940,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_5m_tokens": 0,
+    "ttl_1h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 71
+  }
+ }
+}

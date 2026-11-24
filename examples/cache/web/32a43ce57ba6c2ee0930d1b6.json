@@ -1,0 +1,70 @@
+{
+ "requestId": "910499cf-3d5e-4718-8b66-dccc39fb35b8",
+ "results": [
+  {
+   "title": "Pricing | OpenAI API",
+   "url": "https://developers.openai.com/api/docs/pricing",
+   "hostname": "developers.openai.com",
+   "faviconUrl": "https://www.google.com/s2/favicons?domain=developers.openai.com&sz=128",
+   "description": "Prices per 1M tokens. ... GPT-6 Astra for Law, GPT-6.2 Astra for Law, and GPT-6 Rosalind promotional pricing is available at least through December 31, 2026.",
+   "date": null
+  },
+  {
+   "title": "Plans and Pricing",
+   "url": "https://chatgpt.com/pricing/",
+   "hostname": "chatgpt.com",
+   "faviconUrl": "https://www.google.com/s2/favicons?domain=chatgpt.com&sz=128",
+   "description": "Compare ChatGPT plans and pricing for Plus, Pro, Business, and Enterprise, with monthly and annual billing options available.",
+   "date": null
+  },
+  {
+   "title": "GPT-4o mini: advancing cost-efficient intelligence",
+   "url": "https://openai.com/index/gpt-4o-mini-advancing-cost-efficient-intelligence/",
+   "hostname": "openai.com",
+   "faviconUrl": "https://www.google.com/s2/favicons?domain=openai.com&sz=128",
+   "description": "Developers pay 15 cents per 1M input tokens and 60 cents per 1M output tokens (roughly the equivalent of 2500 pages in a standard book). We plan ...",
+   "date": "2024-07-18"
+  },
+  {
+   "title": "Confused about OpenAI Batch API (GPT-4o-mini) pricing – Why are the total costs higher?",
+   "url": "https://community.openai.com/t/confused-about-openai-batch-api-gpt-4o-mini-pricing-why-are-the-total-costs-higher/936262",
+   "hostname": "community.openai.com",
+   "faviconUrl": "https://www.google.com/s2/favicons?domain=community.openai.com&sz=128",
+   "description": "$0.075 per 1M input tokens; $0.300 per 1M output tokens. Are there any other hidden costs? The price should be much lower than 0.9 USD based on ...",
+   "date": "2024-09-11"
+  },
+  {
+   "title": "Andrew Ng on X: \"After a recent price reduction by OpenAI, GPT-4o tokens now cost $4 per ...",
+   "url": "https://x.com/AndrewYNg/status/1829190549842321758",
+   "hostname": "x.com",
+   "faviconUrl": "https://www.google.com/s2/favicons?domain=x.com&sz=128",
+   "description": "GPT-4 cost $36 per million tokens at its initial release in March 2023. This price reduction over 17 months corresponds to about a 79% drop in ...",
+   "date": null
+  },
+  {
+   "title": "GPT-4.5 has an API price of $75/1M input and $150/1M output. ChatGPT Plus users are going to get 5 queries per month with this level of pricing. : r/OpenAI",
+   "url": "https://www.reddit.com/r/OpenAI/comments/1izpgct/gpt45_has_an_api_price_of_751m_input_and_1501m/",
+   "hostname": "reddit.com",
+   "faviconUrl": "https://www.google.com/s2/favicons?domain=reddit.com&sz=128",
+   "description": "GPT-4.5 has an API price of $75/1M input and $150/1M output. ChatGPT Plus users are going to get 5 queries per month with this level of pricing.",
+   "date": null
+  },
+  {
+   "title": "OpenAI API Pricing 2026: Every Model Per Million Tokens - Justin McKelvey",
+   "url": "https://justinmckelvey.com/blog/openai-api-pricing",
+   "hostname": "justinmckelvey.com",
+   "faviconUrl": "https://www.google.com/s2/favicons?domain=justinmckelvey.com&sz=128",
+   "description": "As of September 2026, OpenAI API pricing per million tokens (input / cached input / output) is: GPT-6 Astra $10 / $1 / $50, GPT-5.6 Sol $4 ...",
+   "date": "2026-11-17"
+  },
+  {
+   "title": "OpenAI API Pricing per 1M Tokens (2026): All Models Compared",
+   "url": "https://www.silicondata.com/use-cases/openai-api-pricing-per-1m-tokens",
+   "hostname": "silicondata.com",
+   "faviconUrl": "https://www.google.com/s2/favicons?domain=silicondata.com&sz=128",
+   "description": "OpenAI API prices per 1M tokens in 2026: GPT-5.4, o3-pro, mini & nano rates from $0.05/MTok, batch and cached-input discounts, all service ...",
+   "date": "2026-03-16"
+  }
+ ],
+ "totalCount": 8
+}

@@ -1,0 +1,33 @@
+{
+ "id": "chatcmpl-86e0639671f34bccb1780897642b3195",
+ "object": "chat.completion",
+ "created": 1795530243,
+ "model": "gpt-6.1-sol",
+ "choices": [
+  {
+   "index": 0,
+   "message": {
+    "role": "assistant",
+    "content": "{\"verdict\":\"UNVERIFIED\",\"change_kind\":null,\"confidence\":0.92,\"current_value\":\"\",\"proposed_text\":\"\",\"reason\":\"E1은 2025년 8월의 「생성형 인공지능(AI) 개발·활용을 위한 개인정보 처리 안내서」를 확인해 주지만, 원문이 지칭하는 가이드라인과 동일하거나 이를 대체한 문서인지는 명시하지 않습니다. 제공된 근거만으로는 2023년 8월 발표 여부나 해당 문서의 개정·대체 여부를 확인할 수 없습니다.\",\"evidence_ids\":[\"E1\",\"E2\"]}"
+   },
+   "finish_reason": "stop"
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 1765,
+  "completion_tokens": 252,
+  "total_tokens": 2017,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 1762,
+   "cache_write_tokens_details": {
+    "ttl_5m_tokens": 0,
+    "ttl_1h_tokens": 0,
+    "ttl_30m_tokens": 1762
+   }
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 108
+  }
+ }
+}

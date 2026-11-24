@@ -1,0 +1,33 @@
+{
+ "id": "chatcmpl-bcb977e758884d089823bdab8859747c",
+ "object": "chat.completion",
+ "created": 1795529996,
+ "model": "gpt-6.1-sol",
+ "choices": [
+  {
+   "index": 0,
+   "message": {
+    "role": "assistant",
+    "content": "{\"verdict\":\"UNVERIFIED\",\"change_kind\":null,\"confidence\":0.99,\"current_value\":\"\",\"proposed_text\":\"\",\"reason\":\"E1은 GPT-4o의 구체적인 요금을 제시하지 않고, E3·E4는 다른 모델인 GPT-4o mini 요금입니다. E5도 발행일이 없고 GPT-4o의 입력 토큰 요금을 명확히 확인해 주지 않아, 검수 기준일의 요금이 5달러인지 또는 변경됐는지 판정할 수 없습니다.\",\"evidence_ids\":[\"E1\",\"E3\",\"E4\",\"E5\"]}"
+   },
+   "finish_reason": "stop"
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 1254,
+  "completion_tokens": 140,
+  "total_tokens": 1394,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 1251,
+   "cache_write_tokens_details": {
+    "ttl_5m_tokens": 0,
+    "ttl_1h_tokens": 0,
+    "ttl_30m_tokens": 1251
+   }
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ }
+}

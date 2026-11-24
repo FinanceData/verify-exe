@@ -1,0 +1,101 @@
+{
+  "claims": [
+    {
+      "claim_id": "C-01",
+      "block_id": "B006",
+      "heading_path": "1. 생성형 AI 도구 현황 > 1.1 대표 모델",
+      "page": 4,
+      "text": "현재 OpenAI의 최신 최상위 모델은 GPT-4 Turbo(128K 컨텍스트)입니다.",
+      "claim_type": "TOOL_VERSION",
+      "why": "최신 모델과 컨텍스트 길이는 바뀔 수 있음",
+      "search_query": "OpenAI GPT-4 Turbo 최신 버전 2026",
+      "knowledge_query": null,
+      "priority": 2
+    },
+    {
+      "claim_id": "C-02",
+      "block_id": "B007",
+      "heading_path": "1. 생성형 AI 도구 현황 > 1.1 대표 모델",
+      "page": 5,
+      "text": "코딩 벤치마크에서는 Claude 3.5 Sonnet이 1위를 차지하고 있습니다.",
+      "claim_type": "TOOL_VERSION",
+      "why": "모델의 벤치마크 순위는 바뀔 수 있음",
+      "search_query": "Claude 3.5 Sonnet 코딩 벤치마크 최신 순위 2026",
+      "knowledge_query": null,
+      "priority": 2
+    },
+    {
+      "claim_id": "C-03",
+      "block_id": "B009",
+      "heading_path": "2. 금리와 채권 기초 > 2.1 기준금리",
+      "page": 6,
+      "text": "한국은행 기준금리는 3.50%입니다.",
+      "claim_type": "STAT",
+      "why": "기준금리는 수시로 바뀜",
+      "search_query": "한국은행 기준금리 한국은행 최신 발표",
+      "knowledge_query": "South Korea central bank policy rate",
+      "priority": 1
+    },
+    {
+      "claim_id": "C-04",
+      "block_id": "B013",
+      "heading_path": "3. 규제와 가이드라인 > 3.2 전자금융",
+      "page": 9,
+      "text": "전자금융거래법 개정안은 2024년 9월 15일부터 시행됩니다.",
+      "claim_type": "LAW",
+      "why": "법령 시행일과 현행 내용은 확인이 필요함",
+      "search_query": "전자금융거래법 현행 개정 시행일",
+      "knowledge_query": null,
+      "priority": 1
+    },
+    {
+      "claim_id": "C-05",
+      "block_id": "B015",
+      "heading_path": "4. 도입 현황과 효과 > 4.1 국내 기업 도입률",
+      "page": 13,
+      "text": "연구에 따르면 국내 기업의 생성형 AI 도입률은 5.8%에 그칩니다.",
+      "claim_type": "STAT",
+      "why": "[scholar] 도입률 통계는 조사 시점과 발표에 따라 달라짐",
+      "search_query": "국내 기업 생성형 AI 도입률 발표기관 최신 발표",
+      "knowledge_query": null,
+      "priority": 2
+    },
+    {
+      "claim_id": "C-06",
+      "block_id": "B017",
+      "heading_path": "4. 도입 현황과 효과 > 4.2 참고 자료",
+      "page": 15,
+      "text": "https://www.bok.or.kr/archive/2024/fin-ai-lecture-2024.pdf",
+      "claim_type": "URL",
+      "why": "링크는 이전·삭제되기 쉬움",
+      "search_query": "",
+      "knowledge_query": null,
+      "priority": 2
+    },
+    {
+      "claim_id": "C-07",
+      "block_id": "B018",
+      "heading_path": "5. 비용 관리 > 5.1 API 요금",
+      "page": 17,
+      "text": "GPT-4o API 요금은 입력 100만 토큰당 5달러입니다.",
+      "claim_type": "STAT",
+      "why": "API 요금은 변경될 수 있음",
+      "search_query": "GPT-4o API 요금 OpenAI 최신 발표",
+      "knowledge_query": null,
+      "priority": 1
+    },
+    {
+      "claim_id": "C-08",
+      "block_id": "B020",
+      "heading_path": "6. 앞으로 볼 일정 > 6.1 AI 기본법",
+      "page": 19,
+      "text": "인공지능 기본법은 2026년 1월에 시행될 예정입니다.",
+      "claim_type": "LAW",
+      "why": "시행 예정일이 지난 만큼 실제 시행일과 현행 내용을 확인해야 함",
+      "search_query": "인공지능 기본법 현행 개정 시행일",
+      "knowledge_query": null,
+      "priority": 1
+    }
+  ],
+  "dropped": []
+}

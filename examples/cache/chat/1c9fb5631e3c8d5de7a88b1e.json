@@ -1,0 +1,33 @@
+{
+ "id": "chatcmpl-52ad5c7402f744ba968460e3813cb4b1",
+ "object": "chat.completion",
+ "created": 1795530257,
+ "model": "gpt-6.1-sol",
+ "choices": [
+  {
+   "index": 0,
+   "message": {
+    "role": "assistant",
+    "content": "{\"verdict\":\"CHANGED\",\"change_kind\":\"replaced\",\"confidence\":0.85,\"current_value\":\"입력 100만 토큰당 2.50달러\",\"proposed_text\":\"GPT-4o API 요금은 입력 100만 토큰당 2.50달러입니다(2024년 8월 7일 보도 기준, gpt-4o-2024-08-06).\",\"reason\":\"발행일이 있는 E8은 gpt-4o-2024-08-06의 입력 요금을 100만 토큰당 2.50달러로 명시해 원문의 5달러와 다릅니다. 날짜가 없는 E6도 같은 입력 요금을 제시하지만, 검수 기준일의 공식 요금표 발췌에는 GPT-4o 요금이 없어 확신도에는 제한이 있습니다.\",\"evidence_ids\":[\"E8\",\"E6\"]}"
+   },
+   "finish_reason": "stop"
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 1655,
+  "completion_tokens": 327,
+  "total_tokens": 1982,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 1652,
+   "cache_write_tokens_details": {
+    "ttl_5m_tokens": 0,
+    "ttl_1h_tokens": 0,
+    "ttl_30m_tokens": 1652
+   }
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 119
+  }
+ }
+}

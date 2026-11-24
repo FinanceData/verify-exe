@@ -1,0 +1,55 @@
+23:28:01 [info] Liner 잔액 확인: 199723070 (prepaid)
+23:28:01 [stage] S1 파싱·청킹
+23:28:01 [info] 블록 22개 · 24쪽 · 표 1개
+23:28:01 [stage] S2 검증 대상 추출·분류
+23:28:20 [call] Router openai/gpt-6-luna · claim 추출 1 · live · 누적 $0.0010
+23:28:24 [call] Router openai/gpt-6-luna · claim 추출 2 · live · 누적 $0.0012
+23:28:24 [claims] 검증 대상 8건 (문서 기준일 2024-06)
+23:28:24 [stage] S3 교차 검증·판정
+23:28:30 [call] Search web · "OpenAI GPT-4 Turbo 최신 버전 2026" · 8 results · 42c2698b-8bf · live · 누적 $0.0022
+23:28:30 [call] Search web · "전자금융거래법 현행 개정 시행일" · 8 results · 1422a146-0d8 · live · 누적 $0.0032
+23:28:32 [call] Search web · "한국은행 기준금리 한국은행 최신 발표" · 8 results · 39b3077f-12a · live · 누적 $0.0042
+23:28:32 [call] Search web +knowledge · "South Korea central bank policy rate" · 1 results · 481caaef-764 · cache · 누적 $0.0042
+23:28:32 [call] Search web · "Claude 3.5 Sonnet 코딩 벤치마크 최신 순위 2026" · 8 results · c6f379c1-607 · live · 누적 $0.0052
+23:28:36 [call] Router openai/gpt-6-luna · 판정 C-01 · live · 누적 $0.0055
+23:28:36 [verdict] C-01 UNVERIFIED (0.59) 현재 OpenAI의 최신 최상위 모델은 GPT-4 Turbo(128K 컨
+23:28:36 [call] Search scholar · "국내 기업 생성형 AI 도입률 발표기관 최신 발표" · 5 results · 21cc4141-5ce · live · 누적 $0.0058
+23:28:37 [call] Router openai/gpt-6-luna · 판정 C-03 · live · 누적 $0.0062
+23:28:37 [verdict] C-03 CHANGED (0.95) 한국은행 기준금리는 3.50%입니다.
+23:28:37 [verdict] C-06 CHANGED (0.95) https://www.bok.or.kr/archive/2024/fin-a
+23:28:39 [call] Router openai/gpt-6-luna · 판정 C-04 · live · 누적 $0.0066
+23:28:39 [verdict] C-04 UNVERIFIED (0.59) 전자금융거래법 개정안은 2024년 9월 15일부터 시행됩니다.
+23:28:42 [call] Search web · "인공지능 기본법 현행 개정 시행일" · 8 results · 55a9fc53-b56 · live · 누적 $0.0076
+23:28:43 [call] Search web · "국내 기업 생성형 AI 도입률 발표기관 최신 발표" · 8 results · 2dadc24e-d00 · live · 누적 $0.0086
+23:28:45 [call] Search web · "GPT-4o API 요금 OpenAI 최신 발표" · 8 results · 96b28d82-dc7 · live · 누적 $0.0096
+23:28:47 [call] Router openai/gpt-6-luna · 판정 C-02 · live · 누적 $0.0104
+23:28:47 [verdict] C-02 UNVERIFIED (0.40) 코딩 벤치마크에서는 Claude 3.5 Sonnet이 1위를 차지하고 있
+23:28:47 [call] Router openai/gpt-6-luna · 판정 C-08 · live · 누적 $0.0108
+23:28:47 [verdict] C-08 UNVERIFIED (0.59) 인공지능 기본법은 2026년 1월에 시행될 예정입니다.
+23:28:49 [call] Router openai/gpt-6-luna · 판정 C-05 · live · 누적 $0.0113
+23:28:49 [verdict] C-05 UNVERIFIED (0.20) 연구에 따르면 국내 기업의 생성형 AI 도입률은 5.8%에 그칩니다.
+23:28:50 [call] Router openai/gpt-6-luna · 판정 C-07 · live · 누적 $0.0116
+23:28:50 [verdict] C-07 UNVERIFIED (0.59) GPT-4o API 요금은 입력 100만 토큰당 5달러입니다.
+23:28:50 [stage] S4 리포트 생성
+23:28:50 [done] 완료: 변경 2 · 유효 0 · 확인불가 6 · 50초 · $0.0116
+
+# Liner API 호출 원장
+23:28:20 /chat/completions      liner_model         live  n=0   $0.001043 req=chatcmpl-eab222fe38614a2bb368365eb3bc1f0a model=openai/gpt-6-luna :: claim 추출 1
+23:28:24 /chat/completions      liner_model         live  n=0   $0.000144 req=chatcmpl-31dfa708dee1474ba1f5940c68c842f5 model=openai/gpt-6-luna :: claim 추출 2
+23:28:30 /tools/search/web      search_web          live  n=8   $0.001000 req=42c2698b-8bfe-4db5-ba51-8c513804bda1 model= :: OpenAI GPT-4 Turbo 최신 버전 2026
+23:28:30 /tools/search/web      search_web          live  n=8   $0.001000 req=1422a146-0d88-4461-8497-11727da8159c model= :: 전자금융거래법 현행 개정 시행일
+23:28:32 /tools/search/web      search_web          live  n=8   $0.001000 req=39b3077f-12a8-4ae6-aff6-d3282fb1faf1 model= :: 한국은행 기준금리 한국은행 최신 발표
+23:28:32 /tools/search/web      search_web_premium  cache n=1   $0.000000 req=481caaef-7645-4257-ba89-52ab099cd9f6 model= :: South Korea central bank policy rate
+23:28:32 /tools/search/web      search_web          live  n=8   $0.001000 req=c6f379c1-6074-4923-91ee-48c42733927c model= :: Claude 3.5 Sonnet 코딩 벤치마크 최신 순위 2026
+23:28:36 /chat/completions      liner_model         live  n=0   $0.000316 req=chatcmpl-83d4c19fa9ad4ba98552a4b19bedada5 model=openai/gpt-6-luna :: 판정 C-01
+23:28:36 /tools/search/scholar  search_scholar      live  n=5   $0.000300 req=21cc4141-5ce3-49f8-adf7-4f99a2a40934 model= :: 국내 기업 생성형 AI 도입률 발표기관 최신 발표
+23:28:37 /chat/completions      liner_model         live  n=0   $0.000371 req=chatcmpl-b73e5cb892ed40619b217025fed5f9c0 model=openai/gpt-6-luna :: 판정 C-03
+23:28:39 /chat/completions      liner_model         live  n=0   $0.000446 req=chatcmpl-1c24c76d3d9148e59f0d9c6f42495dda model=openai/gpt-6-luna :: 판정 C-04
+23:28:42 /tools/search/web      search_web          live  n=8   $0.001000 req=55a9fc53-b56c-4ef7-8531-feed85c26366 model= :: 인공지능 기본법 현행 개정 시행일
+23:28:43 /tools/search/web      search_web          live  n=8   $0.001000 req=2dadc24e-d003-4b39-8391-49be7630611c model= :: 국내 기업 생성형 AI 도입률 발표기관 최신 발표
+23:28:45 /tools/search/web      search_web          live  n=8   $0.001000 req=96b28d82-dc7d-4a25-b370-e59940915db5 model= :: GPT-4o API 요금 OpenAI 최신 발표
+23:28:47 /chat/completions      liner_model         live  n=0   $0.000785 req=chatcmpl-623abf4911114ee290105786629d5eb1 model=openai/gpt-6-luna :: 판정 C-02
+23:28:47 /chat/completions      liner_model         live  n=0   $0.000347 req=chatcmpl-c109d2fa09024cfbbb97088e2c327d5b model=openai/gpt-6-luna :: 판정 C-08
+23:28:49 /chat/completions      liner_model         live  n=0   $0.000572 req=chatcmpl-6901e88f5ce449df8a4e9264c726eebb model=openai/gpt-6-luna :: 판정 C-05
+23:28:50 /chat/completions      liner_model         live  n=0   $0.000293 req=chatcmpl-f70aca31c33e4dc69aebfb174a9ad5e6 model=openai/gpt-6-luna :: 판정 C-07
+합계: live 17회 · $0.011617

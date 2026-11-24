@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>VERIFY.exe 데모</title>
+<style>
+:root{
+  --bg:#070a12;--surface:#111726;--surface2:#0d1220;--line:#222b3d;--text:#eef2f8;--muted:#8f9ab0;
+  --accent:#5b8cff;--accent2:#8b5cf6;--chg:#ff8a3d;--ok:#2fbf71;--unv:#9aa3b5;--red:#ff5d5d;
+  --ease:cubic-bezier(.2,.7,.2,1);
+  font-family:Pretendard,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1920px;height:1080px;overflow:hidden;background:var(--bg);color:var(--text);word-break:keep-all;-webkit-font-smoothing:antialiased}
+#stage{position:relative;width:1920px;height:1080px;overflow:hidden;
+  background:radial-gradient(1200px 700px at 85% -10%,rgba(91,140,255,.16),transparent 60%),radial-gradient(900px 600px at -5% 110%,rgba(139,92,246,.14),transparent 60%),var(--bg)}
+.grid-bg{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.028) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.028) 1px,transparent 1px);background-size:64px 64px;mask-image:radial-gradient(ellipse at center,#000 30%,transparent 80%)}
+.scene{position:absolute;inset:0;padding:96px 120px 170px;opacity:0;display:none}
+.mono{font-family:"Cascadia Code","D2Coding",Consolas,monospace}
+.eyebrow{font-size:22px;font-weight:700;letter-spacing:.12em;color:var(--accent)}
+h1{font-size:150px;font-weight:900;letter-spacing:-.04em;line-height:1}
+h2{font-size:64px;font-weight:800;letter-spacing:-.03em;line-height:1.15;text-wrap:balance}
+.lead{font-size:30px;color:var(--muted);line-height:1.55}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:32px}
+.big{font-size:104px;font-weight:900;letter-spacing:-.04em;font-variant-numeric:tabular-nums;line-height:1}
+.big small{font-size:38px;font-weight:700;color:var(--muted);margin-left:6px}
+.pill{display:inline-block;border-radius:999px;padding:4px 16px;font-size:20px;font-weight:800}
+.p-chg{background:var(--chg);color:#1a0d00}.p-ok{background:var(--ok);color:#00170a}.p-unv{background:#3a4254;color:#e4e8f0}
+.tag{display:inline-block;border:1px solid var(--line);border-radius:8px;padding:2px 10px;font-size:18px;color:var(--muted);font-weight:700}
+/* HUD */
+#hud{position:absolute;left:120px;right:120px;top:36px;display:flex;justify-content:space-between;align-items:center;font-size:20px;color:var(--muted);z-index:5}
+#hud b{color:var(--text)}
+#crit{border:1px solid var(--line);border-radius:999px;padding:6px 16px;background:rgba(17,23,38,.7)}
+#badge{position:absolute;right:120px;top:84px;z-index:6;background:rgba(255,93,93,.14);border:1px solid rgba(255,93,93,.5);color:#ffb3b3;border-radius:12px;padding:8px 16px;font-size:18px;font-weight:700;display:none}
+#sub{position:absolute;left:50%;bottom:58px;transform:translateX(-50%);max-width:1500px;text-align:center;font-size:34px;font-weight:600;line-height:1.45;z-index:6;
+  background:rgba(5,8,15,.78);border-radius:14px;padding:12px 28px;text-wrap:balance;opacity:0}
+#bar{position:absolute;left:0;bottom:0;height:6px;background:linear-gradient(90deg,var(--accent),var(--accent2));transform-origin:0 50%;z-index:6}
+/* scene 1 */
+.orb{position:absolute;border-radius:50%;filter:blur(90px);opacity:.5}
+.docs{position:absolute;right:170px;top:250px;width:520px;height:640px}
+.page{position:absolute;width:440px;height:580px;border-radius:18px;background:#f4f6fb;box-shadow:0 30px 80px rgba(0,0,0,.5);padding:44px 40px}
+.page i{display:block;height:14px;border-radius:7px;background:#d5dbe7;margin:0 0 20px}
+.page i.hl{background:#ffd8bd}
+.scan{position:absolute;left:-20px;right:-20px;height:4px;background:var(--accent);box-shadow:0 0 30px 8px rgba(91,140,255,.6);border-radius:4px}
+/* scene 3 pipeline */
+.pipe{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:56px;margin-top:70px}
+.node{position:relative;z-index:2}
+.node .num{width:68px;height:68px;border-radius:20px;display:grid;place-items:center;font-size:30px;font-weight:900;background:linear-gradient(135deg,var(--accent),var(--accent2));margin-bottom:20px}
+.node h3{font-size:36px;font-weight:800;margin-bottom:8px}
+.node p{font-size:23px;color:var(--muted);line-height:1.5}
+.node .api{margin-top:16px;font-size:18px;color:#bcd0ff;background:rgba(91,140,255,.12);border:1px solid rgba(91,140,255,.35);border-radius:10px;padding:6px 10px;display:inline-block}
+.prin{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:60px}
+.prin .card{padding:26px 30px}.prin b{font-size:30px;display:block;margin-bottom:6px}.prin span{font-size:22px;color:var(--muted)}
+/* scene 4 run */
+.run{display:grid;grid-template-columns:820px 1fr;gap:40px;margin-top:34px;height:690px}
+.claims{display:flex;flex-direction:column;gap:8px;overflow:hidden}
+.cl{display:grid;grid-template-columns:76px 120px 1fr 120px;align-items:center;gap:12px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:9px 16px;font-size:20px;border-left:5px solid #2a3346}
+.cl .id{font-weight:800;color:var(--muted)}.cl .tx{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cl.CHANGED{border-left-color:var(--chg)}.cl.VALID{border-left-color:var(--ok)}.cl.UNVERIFIED{border-left-color:var(--unv)}
+.term{background:#05070d;border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
+.term .top{display:flex;align-items:center;gap:10px;padding:14px 20px;border-bottom:1px solid var(--line);font-size:18px;color:var(--muted)}
+.term .top i{width:14px;height:14px;border-radius:50%;display:inline-block}
+.term .body{flex:1;padding:16px 22px;font-size:19px;line-height:1.62;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end}
+.ln{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ln.stage{color:#7fb0ff;font-weight:700;margin-top:6px}.ln.call{color:#8d97ad}.ln.call b{color:#c9b6ff;font-weight:600}
+.ln.v-CHANGED{color:var(--chg)}.ln.v-VALID{color:var(--ok)}.ln.v-UNVERIFIED{color:#c0c7d4}.ln.info{color:#dfe5f0}
+.cost{display:flex;gap:26px;padding:14px 22px;border-top:1px solid var(--line);font-size:20px;color:var(--muted)}
+.cost b{color:var(--text);font-size:26px;font-variant-numeric:tabular-nums}
+/* scene 5 */
+.res{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin-top:56px}
+.res .card{padding:40px}.res .lbl{font-size:28px;color:var(--muted);margin-top:14px}
+.stack{display:flex;height:40px;border-radius:12px;overflow:hidden;margin-top:46px;background:var(--line)}
+.stack div{height:100%;transform-origin:0 50%}
+.meta{display:flex;gap:30px;margin-top:34px}
+.meta .card{flex:1;padding:26px 32px;font-size:24px;color:var(--muted)}.meta b{display:block;font-size:46px;color:var(--text);font-variant-numeric:tabular-nums}
+/* scene 6 diff */
+.diffs{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-top:40px}
+.diff{padding:30px 34px;border-left:6px solid var(--chg)}
+.diff .hd{display:flex;gap:10px;align-items:center;font-size:20px;color:var(--muted);margin-bottom:18px}
+.del{position:relative;font-size:27px;padding:14px 18px;border-radius:12px;background:rgba(255,93,93,.1);color:#ffcfcf}
+.del s{position:absolute;left:18px;top:50%;height:3px;background:var(--red);border-radius:2px}
+.ins{font-size:27px;padding:14px 18px;border-radius:12px;background:rgba(47,191,113,.13);color:#c9f5dc;margin-top:12px;min-height:62px}
+.ev{margin-top:16px;font-size:19px;color:#a9b9e0;display:flex;flex-direction:column;gap:6px}
+.ev span{background:rgba(91,140,255,.1);border:1px solid rgba(91,140,255,.3);border-radius:10px;padding:6px 12px}
+.lower{display:grid;grid-template-columns:1.1fr 1fr;gap:30px;margin-top:30px}
+.files{display:flex;gap:18px;align-items:flex-end}
+.file{width:150px;height:180px;border-radius:16px;background:var(--surface);border:1px solid var(--line);display:flex;flex-direction:column;justify-content:flex-end;padding:16px;font-size:19px;font-weight:700}
+.file em{font-style:normal;font-size:15px;color:var(--muted);font-weight:500}
+/* scene 7 */
+.api-t{margin-top:40px;display:flex;flex-direction:column;gap:14px}
+.api-r{display:grid;grid-template-columns:260px 520px 1fr;gap:20px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px 26px;font-size:24px}
+.api-r code{font-family:"Cascadia Code",Consolas,monospace;color:#bcd0ff;font-size:22px}
+.api-r span{color:var(--muted);font-size:21px}
+.price{display:grid;grid-template-columns:1fr 520px;gap:40px;margin-top:36px;align-items:center}
+.pb{display:grid;grid-template-columns:330px 1fr 120px;gap:14px;align-items:center;font-size:22px;margin-bottom:14px}
+.pb .tr{height:30px;background:var(--line);border-radius:8px;overflow:hidden}.pb .tr div{height:100%;border-radius:8px;transform-origin:0 50%}
+/* scene 8 */
+.exp{display:grid;grid-template-columns:repeat(5,1fr);gap:22px;margin-top:50px}
+.exp .card{padding:26px;min-height:250px}.exp b{display:block;font-size:28px;margin-bottom:10px}.exp p{font-size:20px;color:var(--muted);line-height:1.5}.exp em{display:block;font-style:normal;margin-top:14px;color:var(--ok);font-weight:700;font-size:20px}
+.cmd{margin-top:40px;background:#05070d;border:1px solid var(--line);border-radius:18px;padding:22px 30px;font-size:24px;line-height:1.8;color:#cfd8ea}
+.cmd i{color:#6a7590;font-style:normal}
+</style>
+</head>
+<body>
+<div id="stage">
+  <div class="grid-bg"></div>
+  <div id="hud"><div><b>VERIFY.exe</b> · 교안·보고서 최신화 팩트체크 에이전트</div><div id="crit"></div></div>
+  <div id="badge">미리보기 · 테스트 픽스처 데이터 (실제 키로 실행 후 재렌더 필요)</div>
+
+  <!-- S1 타이틀 -->
+  <section class="scene" id="s1">
+    <div class="orb" style="width:620px;height:620px;background:var(--accent);right:-120px;top:-160px"></div>
+    <div class="orb" style="width:520px;height:520px;background:var(--accent2);left:-160px;bottom:-200px"></div>
+    <div style="position:relative;margin-top:150px">
+      <div class="eyebrow" id="s1e">LINER .EXE-THON 2026 · 예선 출품작</div>
+      <h1 id="s1t" style="margin-top:26px">VERIFY<span style="color:var(--accent)">.exe</span></h1>
+      <div class="lead" id="s1l" style="font-size:42px;color:var(--text);margin-top:34px;font-weight:700">낡은 교안·보고서를 넣으면<br>어디가 언제 틀렸는지, 출처와 함께</div>
+      <div class="lead" id="s1m" style="margin-top:26px">대화창 챗봇이 아니라 · 수정 제안 리포트와 근거 JSON이 떨어지는 실행 도구</div>
+    </div>
+    <div class="docs" id="s1d">
+      <div class="page" style="left:60px;top:40px;opacity:.5;transform:rotate(6deg)"></div>
+      <div class="page" style="left:30px;top:20px;opacity:.75;transform:rotate(3deg)"></div>
+      <div class="page" id="s1p" style="left:0;top:0">
+        <div style="font-size:22px;font-weight:800;color:#1b2335;margin-bottom:28px">2024 금융 AI 교안</div>
+        <i style="width:90%"></i><i style="width:76%" class="hl"></i><i style="width:84%"></i><i style="width:60%"></i>
+        <i style="width:88%" class="hl"></i><i style="width:70%"></i><i style="width:92%"></i><i style="width:66%" class="hl"></i><i style="width:80%"></i><i style="width:56%"></i>
+        <div class="scan" id="s1s"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S2 문제 정의 -->
+  <section class="scene" id="s2">
+    <div class="eyebrow">01 · 문제 정의</div>
+    <h2 id="s2h" style="margin-top:18px">매년 같은 문서를 다시 쓰는 사람들.<br><span style="color:var(--accent)">진짜 문제는 낡았다는 걸 모른다는 것</span></h2>
+    <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:30px;margin-top:56px" id="s2g">
+      <div class="card"><div class="big"><span data-n="4">4</span><small>시간</small></div><div class="lead" style="margin-top:12px">A4 25쪽 교안 1건 수작업 검수<br>(검증 대상 문장 120~150개)</div></div>
+      <div class="card"><div class="big"><span data-n="5">5</span><small>건 / 하루</small></div><div class="lead" style="margin-top:12px">금융위원회 규정변경예고<br>2026-10-02 하루 동안</div></div>
+      <div class="card"><div class="big"><span data-n="1449">1,449</span><small>건</small></div><div class="lead" style="margin-top:12px">금융투자협회 법규 제·개정 누적<br>2026-11-13 기준</div></div>
+    </div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-top:30px">
+      <div class="card" id="s2r" style="display:flex;align-items:center;gap:26px;white-space:nowrap">
+        <div style="font-size:24px;color:var(--muted);line-height:1.4">2024년 교안의<br>기준금리</div>
+        <div style="position:relative;font-size:64px;font-weight:900;color:#ffb3b3">3.50%<s id="s2x" style="position:absolute;left:0;top:50%;height:6px;background:var(--red);border-radius:3px"></s></div>
+        <div id="s2n" style="font-size:64px;font-weight:900;color:var(--ok)">→ 3.00%</div>
+        <div style="font-size:18px;color:var(--muted);line-height:1.5">2026-10 · BIS<br>Liner Premium Data</div>
+      </div>
+      <div class="card" id="s2y" style="display:flex;align-items:center;gap:26px">
+        <div class="big" style="font-size:92px;white-space:nowrap"><span data-n="80">80</span><small>시간/년</small></div>
+        <div class="lead">연 20건 기준, 근 열흘.<br>강의 중 틀린 숫자는 시간으로 환산되지 않는다.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S3 해결 방식 -->
+  <section class="scene" id="s3">
+    <div class="eyebrow">02 · 해결 방식</div>
+    <h2 style="margin-top:18px">문서를 넣으면 네 단계가 자동으로 흐른다</h2>
+    <div class="pipe">
+      <svg id="s3svg" style="position:absolute;left:34px;top:34px;width:calc(100% - 68px);height:4px;overflow:visible;z-index:1"><line id="s3line" x1="0" y1="2" x2="1500" y2="2" stroke="url(#gr)" stroke-width="4" stroke-linecap="round"/><defs><linearGradient id="gr"><stop offset="0" stop-color="#5b8cff"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient></defs></svg>
+      <div class="node"><div class="num">1</div><h3>파싱·청킹</h3><p>PDF·MD·TXT에서<br>문단·표 블록, 목차 경로 유지</p></div>
+      <div class="node"><div class="num">2</div><h3>검증 대상 추출</h3><p>검증 가치가 있는 문장만<br>법규·수치·제도·버전·URL·일정</p><div class="api">Liner Router</div></div>
+      <div class="node"><div class="num">3</div><h3>교차 검증·판정</h3><p>근거 수집 → 규칙 엔진 + LLM<br>유효 / 변경됨 / 확인불가</p><div class="api">Liner Search · Premium · Scholar</div></div>
+      <div class="node"><div class="num">4</div><h3>리포트</h3><p>원문↔수정안 diff, 근거표<br>report.html · evidence.json</p></div>
+    </div>
+    <div class="prin">
+      <div class="card"><b>자동 반영은 없다</b><span>모든 수정은 제안. 사람이 승인한 것만 최종본에</span></div>
+      <div class="card"><b>모르면 '확인불가'</b><span>근거가 부족하면 그럴듯하게 메우지 않는다</span></div>
+      <div class="card"><b>출처 없는 판정은 버린다</b><span>URL과 발행일이 없으면 판정 자체를 폐기</span></div>
+    </div>
+  </section>
+
+  <!-- S4 실행 -->
+  <section class="scene" id="s4">
+    <div class="eyebrow">03 · 실제 동작</div>
+    <h2 style="margin-top:12px;font-size:52px" id="s4h"></h2>
+    <div class="run">
+      <div class="claims" id="s4c"></div>
+      <div class="term">
+        <div class="top"><i style="background:#ff5f57"></i><i style="background:#febc2e"></i><i style="background:#28c840"></i>
+          <span class="mono" style="margin-left:10px">$ python -m app.main run samples/mock_lecture_2024.md</span></div>
+        <div class="body mono" id="s4t"></div>
+        <div class="cost"><div>Liner 호출 <b id="s4n">0</b>회</div><div>누적 비용 <b id="s4$">$0.0000</b></div><div id="s4st" style="margin-left:auto;color:#7fb0ff"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S5 결과 -->
+  <section class="scene" id="s5">
+    <div class="eyebrow">04 · 결과</div>
+    <h2 style="margin-top:18px">확인불가를 숨기지 않는다</h2>
+    <div class="res">
+      <div class="card" style="border-top:6px solid var(--chg)"><div class="big" style="color:var(--chg)"><span id="s5c">0</span><small>건</small></div><div class="lbl">변경됨 — 수정 제안</div></div>
+      <div class="card" style="border-top:6px solid var(--ok)"><div class="big" style="color:var(--ok)"><span id="s5v">0</span><small>건</small></div><div class="lbl">유효 — 그대로 둬도 됨</div></div>
+      <div class="card" style="border-top:6px solid var(--unv)"><div class="big" style="color:#c7cdd8"><span id="s5u">0</span><small>건</small></div><div class="lbl">확인불가 — 사람이 확인</div></div>
+    </div>
+    <div class="stack" id="s5s"><div style="background:var(--chg)"></div><div style="background:var(--ok)"></div><div style="background:var(--unv)"></div></div>
+    <div class="meta">
+      <div class="card">검증 대상<b><span id="s5t">0</span>건</b></div>
+      <div class="card">Liner 호출<b><span id="s5n">0</span>회</b></div>
+      <div class="card">이번 실행 비용<b id="s5$">$0</b></div>
+      <div class="card">소요 시간<b id="s5e">—</b></div>
+    </div>
+  </section>
+
+  <!-- S6 수정 제안 -->
+  <section class="scene" id="s6">
+    <div class="eyebrow">05 · 산출물</div>
+    <h2 style="margin-top:12px;font-size:56px">결재에 붙일 수 있는 수정 제안</h2>
+    <div class="diffs" id="s6d"></div>
+    <div class="lower">
+      <div class="card" id="s6k" style="padding:24px 30px"></div>
+      <div class="card" style="padding:24px 30px;display:flex;flex-direction:column;justify-content:space-between">
+        <div style="font-size:22px;color:var(--muted)">outputs/<span id="s6doc"></span>/</div>
+        <div class="files" id="s6f">
+          <div class="file">report.html<em>오프라인 열람</em></div><div class="file">report.md<em>diff·근거표</em></div>
+          <div class="file">evidence.json<em>기계 판독</em></div><div class="file">run.log<em>호출·비용 원장</em></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S7 Liner API -->
+  <section class="scene" id="s7">
+    <div class="eyebrow">06 · Liner API 활용</div>
+    <h2 style="margin-top:18px">Model API와 Search API를 둘 다 핵심에</h2>
+    <div class="api-t" id="s7t">
+      <div class="api-r"><b>검증 대상 추출·판정</b><code>POST /chat/completions</code><span>liner-gpt-router · JSON 강제 · 발췌문만 보고 판정</span></div>
+      <div class="api-r"><b>웹 근거 수집</b><code>POST /tools/search/web</code><span>Claim별 검색어 자동 생성 · title·url·date를 근거로</span></div>
+      <div class="api-r"><b>수치 직접 대조</b><code>include_knowledge: true</code><span>금리·환율·요금을 정형 표로 받아 원문 숫자와 비교</span></div>
+      <div class="api-r"><b>학술 근거</b><code>POST /tools/search/scholar</code><span>'연구에 따르면' 류 · 원논문·인용수 · 2 req/s 별도 제어</span></div>
+    </div>
+    <div class="price">
+      <div id="s7p">
+        <div class="pb"><span>Web + Premium Data</span><div class="tr"><div style="background:var(--accent2);width:100%"></div></div><b>$2.00</b></div>
+        <div class="pb"><span>Web (include_knowledge:false)</span><div class="tr"><div style="background:var(--accent);width:50%"></div></div><b>$1.00</b></div>
+        <div class="pb"><span>Scholar</span><div class="tr"><div style="background:var(--ok);width:15%"></div></div><b>$0.30</b></div>
+        <div style="font-size:19px;color:var(--muted)">1,000건당 · 2026-11-16 실호출 실측 (GET /credits/usage)</div>
+      </div>
+      <div class="card" id="s7c" style="text-align:center"><div style="font-size:24px;color:var(--muted)">실무 문서 1건 (120문장) · 실측 단가로 환산</div><div class="big" style="font-size:84px;margin-top:10px">약 1,300<small>원</small></div><div style="font-size:22px;color:var(--muted);margin-top:10px">기본 (liner-gpt-router) · 저가 모드 (gpt-6-luna) 약 280원</div></div>
+    </div>
+  </section>
+
+  <!-- S8 확장 + 클로징 -->
+  <section class="scene" id="s8">
+    <div class="eyebrow">07 · 확장성과 임팩트</div>
+    <h2 style="margin-top:18px">문서만 바꾸면 같은 구조가 그대로</h2>
+    <div class="exp" id="s8e">
+      <div class="card"><b>금융사 준법</b><p>상품설명서·약관<br>금소법 설명의무, 금리·수수료</p><em>건당 2일 → 40분</em></div>
+      <div class="card"><b>공공기관</b><p>지침·안내문·매뉴얼<br>상위 법령 개정, 시행일</p><em>개정 누락 방지</em></div>
+      <div class="card"><b>기업 IT·보안</b><p>사내 규정·매뉴얼<br>도구 버전·라이선스</p><em>연 1회 전수 점검 자동화</em></div>
+      <div class="card"><b>교육·자격</b><p>교안·시험문항<br>통계·사례·도구 버전</p><em>강사 1인 연 80시간</em></div>
+      <div class="card"><b>의료·제약</b><p>학술 근거 자료<br>논문 인용·발행연도</p><em>Scholar로 인용 검증</em></div>
+    </div>
+    <div class="cmd mono" id="s8c"><i># 실행 3단계</i><br>pip install -r requirements.txt<br>copy .env.example .env   <i># LINER_API_KEY 입력</i><br>python -m app.main run samples/mock_lecture_2024.md</div>
+  </section>
+
+  <!-- S9 엔딩 -->
+  <section class="scene" id="s9" style="display:none;text-align:center;padding-top:300px">
+    <h1 id="s9t">VERIFY<span style="color:var(--accent)">.exe</span></h1>
+    <div class="lead" id="s9l" style="margin-top:36px;font-size:36px;color:var(--text)">근거 없는 판정은 버리고, 모르면 모른다고 말하는 검수 에이전트</div>
+    <div class="lead" id="s9m" style="margin-top:22px">다음 단계 · 같은 문서를 매달 다시 검수하는 '최신화 구독'</div>
+  </section>
+
+  <div id="sub"></div>
+  <div id="bar"></div>
+</div>
+
+<script src="data.js"></script>
+<script src="timing.js" onerror="window.TIMING=null"></script>
+<script>
+(() => {
+const R = window.RUN;
+const $ = s => document.querySelector(s);
+const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const ease = p => 1 - Math.pow(1 - p, 3);
+const P = (t, a, d = .9) => ease(clamp((t - a) / d));
+const show = (el, p, dy = 34, dx = 0) => { if (!el) return; el.style.opacity = p; el.style.transform = `translate(${(1 - p) * dx}px,${(1 - p) * dy}px)`; };
+const fmt = (v, dec = 0) => v.toLocaleString('ko-KR', { minimumFractionDigits: dec, maximumFractionDigits: dec });
+const VKO = { CHANGED: '변경됨', VALID: '유효', UNVERIFIED: '확인불가' };
+const PILL = { CHANGED: 'p-chg', VALID: 'p-ok', UNVERIFIED: 'p-unv' };
+const TKO = { LAW: '법규', STAT: '수치', PRODUCT: '제도·상품', TOOL_VERSION: '도구 버전', URL: '링크', DATE: '일정' };
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+if (R.source === 'fixture') $('#badge').style.display = 'block';
+
+// ── 장면 정의 (base 길이는 내레이션 길이에 맞춰 timing.js 가 늘린다) ─────────────
+const SCENES = [
+  { id: 's1', base: 13, crit: 'Liner .EXE-THON' },
+  { id: 's2', base: 40, crit: '문제 정의 30%' },
+  { id: 's3', base: 30, crit: '완성도 30%' },
+  { id: 's4', base: 62, crit: '완성도 · Liner API 20%' },
+  { id: 's5', base: 24, crit: '완성도 30%' },
+  { id: 's6', base: 34, crit: '완성도 30%' },
+  { id: 's7', base: 32, crit: 'Liner API 활용 20%' },
+  { id: 's8', base: 28, crit: '확장성과 임팩트 20%' },
+  { id: 's9', base: 9, crit: 'VERIFY.exe' },
+];
+const T = window.TIMING || {};
+let acc = 0;
+SCENES.forEach(s => { const m = T[s.id]; s.dur = Math.max(s.base, m ? m.dur : 0); s.start = acc; acc += s.dur; s.el = $('#' + s.id); s.subs = m ? m.subs : []; });
+window.DURATION = acc;
+window.SCENE_TIMES = SCENES.map(s => ({ id: s.id, start: s.start, dur: s.dur }));
+
+// ── S4 데이터 준비 ─────────────────────────────────────────────────────────────
+$('#s4h').textContent = `가상 교안 「${R.doc.title.replace(/\s*\(.*\)\s*$/, '')}」 ${R.doc.pages}쪽`;
+const s4c = $('#s4c');
+R.claims.forEach(c => {
+  const d = document.createElement('div'); d.className = 'cl'; d.dataset.v = c.verdict;
+  d.innerHTML = `<span class="id">${c.id}</span><span class="tag">${TKO[c.type]}</span><span class="tx">${esc(c.text)}</span><span class="vp"></span>`;
+  s4c.appendChild(d);
+});
+const stream = R.stream;
+const term = $('#s4t');
+const lines = stream.map(s => {
+  const d = document.createElement('div');
+  let cls = s.k, html = esc(s.m);
+  if (s.k === 'stage') html = '▸ ' + html;
+  if (s.k === 'call') { html = '  ↳ ' + html.replace(/(&quot;.*?&quot;)/, '<b>$1</b>'); }
+  if (s.k === 'verdict') { const v = s.m.split(' ')[1]; cls = 'v-' + v; html = '  ■ ' + html; }
+  d.className = 'ln ' + cls; d.innerHTML = html; return d;
+});
+const costs = stream.map(s => { const m = s.m.match(/누적 \$([\d.]+)/); return m ? parseFloat(m[1]) : null; });
+
+// ── S6 데이터 준비 ─────────────────────────────────────────────────────────────
+const changed = R.claims.filter(c => c.verdict === 'CHANGED' && c.type !== 'URL');
+const pick = [];
+const withK = changed.find(c => c.evidence.some(e => e.knowledge)); if (withK) pick.push(withK);
+const sup = changed.find(c => c.kind === 'superseded' && !pick.includes(c)); if (sup) pick.push(sup);
+changed.forEach(c => { if (pick.length < 2 && !pick.includes(c)) pick.push(c); });
+const s6d = $('#s6d');
+pick.forEach(c => {
+  const d = document.createElement('div'); d.className = 'card diff';
+  const ev = c.evidence.map(e => `<span>${e.grade}등급 · ${esc(e.date || '발행일 없음')} · ${esc(e.title.slice(0, 46))} — ${esc(e.host)}</span>`).join('');
+  d.innerHTML = `<div class="hd"><span class="pill p-chg">변경됨${c.kind === 'superseded' ? '(보완)' : ''}</span><span>${c.id} · p.${c.page} · ${TKO[c.type]} · 신뢰도 ${c.conf.toFixed(2)}</span></div>
+    <div class="del">${esc(c.text)}<s></s></div><div class="ins" data-full="${esc(c.proposed)}"></div><div class="ev">${ev}</div>`;
+  s6d.appendChild(d);
+});
+$('#s6doc').textContent = R.doc.doc_id;
+const K = R.knowledge;
+const s6k = $('#s6k');
+if (K && K.rows.length > 1) {
+  const vals = K.rows.map(r => parseFloat(r[r.length - 1])).filter(v => !isNaN(v));
+  const W = 760, H = 190, pad = 44, mn = Math.min(...vals) - .5, mx = Math.max(...vals) + .5;
+  const pts = vals.map((v, i) => [pad + i * (W - 2 * pad) / (vals.length - 1), H - pad - (v - mn) / (mx - mn) * (H - 2 * pad)]);
+  s6k.innerHTML = `<div style="font-size:22px;color:var(--muted)">수치는 Liner Premium Data 표로 직접 대조 · ${esc(K.title)} · dataAsOf ${esc(K.asof)}</div>
+   <svg viewBox="0 0 ${W} ${H}" width="100%" height="200" role="img" aria-label="knowledge 표 추이"><polyline id="kline" fill="none" stroke="#5b8cff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" points="${pts.map(p => p.join(',')).join(' ')}"/>
+   ${pts.map((p, i) => { const lab = i === 0 || i === pts.length - 1 || (i > 0 && vals[i] !== vals[i - 1] && i % 4 === 0);
+      return `<g class="kpt" opacity="0"><circle cx="${p[0]}" cy="${p[1]}" r="${lab ? 8 : 4}" fill="#5b8cff"/>${lab ? `<text x="${p[0]}" y="${p[1] - 18}" fill="#eef2f8" font-size="22" font-weight="800" text-anchor="middle">${vals[i]}%</text><text x="${p[0]}" y="${H - 2}" fill="#8f9ab0" font-size="18" text-anchor="middle">${esc(K.rows[i][0])}</text>` : ''}</g>`; }).join('')}</svg>`;
+} else {
+  const u = R.claims.find(c => c.verdict === 'UNVERIFIED');
+  s6k.innerHTML = u ? `<div style="font-size:22px;color:var(--muted)">확인불가도 그대로 보고</div><div style="font-size:26px;margin-top:14px">${esc(u.text)}</div><div style="font-size:20px;color:var(--muted);margin-top:10px">${esc(u.reason)}</div>` : '';
+}
+
+// ── 장면별 렌더 (lt = 장면 내 시간) ──────────────────────────────────────────
+const render = {
+  s1(lt, d) {
+    show($('#s1e'), P(lt, .2)); show($('#s1t'), P(lt, .5, 1.1), 50); show($('#s1l'), P(lt, 1.3)); show($('#s1m'), P(lt, 2.2));
+    const pd = P(lt, .6, 1.4); $('#s1d').style.opacity = pd; $('#s1d').style.transform = `translateX(${(1 - pd) * 120}px) rotate(${(1 - pd) * -6}deg)`;
+    const sc = ((lt - 1.5) % 3.2) / 3.2; $('#s1s').style.top = (40 + clamp(sc) * 500) + 'px'; $('#s1s').style.opacity = lt > 1.5 ? 1 : 0;
+    $('#s1p').querySelectorAll('i.hl').forEach((el, i) => el.style.background = lt > 2.2 + i * .9 ? '#ffb07a' : '#d5dbe7');
+  },
+  s2(lt) {
+    show($('#s2h'), P(lt, .2));
+    [...$('#s2g').children].forEach((c, i) => { const p = P(lt, 4 + i * 6, .9); show(c, p); const n = c.querySelector('[data-n]'); n.textContent = fmt(+n.dataset.n * P(lt, 4 + i * 6, 1.6)); });
+    show($('#s2r'), P(lt, 21)); $('#s2x').style.width = (P(lt, 23, .8) * 100) + '%'; show($('#s2n'), P(lt, 24), 0, -30);
+    show($('#s2y'), P(lt, 28)); const n = $('#s2y [data-n]'); n.textContent = fmt(80 * P(lt, 28, 1.8));
+  },
+  s3(lt) {
+    const nodes = document.querySelectorAll('#s3 .node');
+    nodes.forEach((n, i) => show(n, P(lt, 1 + i * 2.6), 40));
+    const L = $('#s3line'); L.setAttribute('x2', 1500 * P(lt, 1, 9));
+    document.querySelectorAll('#s3 .prin .card').forEach((c, i) => show(c, P(lt, 14 + i * 3.4)));
+  },
+  s4(lt, d) {
+    const t0 = 1.2, t1 = d - 4;
+    const k = Math.min(stream.length, Math.floor(clamp((lt - t0) / (t1 - t0)) * stream.length + (lt > t0 ? 1 : 0)));
+    const vis = lines.slice(Math.max(0, k - 22), k);
+    if (term._k !== k) { term.replaceChildren(...vis); term._k = k; }
+    let calls = 0, cost = 0, stage = '';
+    for (let i = 0; i < k; i++) { if (stream[i].k === 'call' && !/· cache ·/.test(stream[i].m)) calls++; if (costs[i] != null) cost = costs[i]; if (stream[i].k === 'stage') stage = stream[i].m; }
+    $('#s4n').textContent = calls; $('#s4\\$').textContent = '$' + cost.toFixed(4); $('#s4st').textContent = stage;
+    // 추출된 Claim 은 'claims' 이벤트 이후 순서대로, 판정은 verdict 라인이 지나가면 칠한다
+    const ci = stream.findIndex(s => s.k === 'claims');
+    const shownClaims = k > ci && ci >= 0 ? R.claims.length : 0;
+    [...s4c.children].forEach((el, i) => {
+      const appearAt = ci < 0 ? 0 : t0 + (ci + 1 + i * .25) / stream.length * (t1 - t0);
+      show(el, shownClaims ? P(lt, appearAt, .5) : 0, 0, -40);
+      const c = R.claims[i];
+      const vi = stream.findIndex(s => s.k === 'verdict' && s.m.startsWith(c.id + ' '));
+      const done = vi >= 0 && k > vi;
+      el.className = 'cl ' + (done ? c.verdict : '');
+      el.querySelector('.vp').innerHTML = done ? `<span class="pill ${PILL[c.verdict]}">${VKO[c.verdict]}</span>` : '';
+    });
+  },
+  s5(lt) {
+    const S = R.summary, p = P(lt, 1, 1.8);
+    $('#s5c').textContent = Math.round(S.changed * p); $('#s5v').textContent = Math.round(S.valid * P(lt, 1.6, 1.8)); $('#s5u').textContent = Math.round(S.unverified * P(lt, 2.2, 1.8));
+    document.querySelectorAll('#s5 .res .card').forEach((c, i) => show(c, P(lt, .4 + i * .6)));
+    const tot = Math.max(1, S.total); const parts = [S.changed, S.valid, S.unverified];
+    [...$('#s5s').children].forEach((el, i) => { el.style.width = (parts[i] / tot * 100) + '%'; el.style.transform = `scaleX(${P(lt, 4 + i * .5, 1.2)})`; });
+    document.querySelectorAll('#s5 .meta .card').forEach((c, i) => show(c, P(lt, 7 + i * .5)));
+    $('#s5t').textContent = Math.round(S.total * P(lt, 7, 1.4)); $('#s5n').textContent = Math.round(S.api_calls * P(lt, 7.5, 1.4));
+    $('#s5\\$').textContent = '$' + (S.cost_usd * P(lt, 8, 1.4)).toFixed(4);
+    $('#s5e').textContent = R.source === 'fixture' ? '—' : `${Math.floor(S.elapsed_sec / 60)}분 ${Math.round(S.elapsed_sec % 60)}초`;
+  },
+  s6(lt) {
+    [...s6d.children].forEach((c, i) => {
+      const a = 1 + i * 9; show(c, P(lt, a));
+      const del = c.querySelector('.del'), s = del.querySelector('s');
+      s.style.width = `calc((100% - 36px) * ${P(lt, a + 2, 1)})`;
+      const ins = c.querySelector('.ins'), full = ins.dataset.full; const n = Math.floor(full.length * clamp((lt - a - 3) / 2.6));
+      ins.textContent = full.slice(0, Math.max(0, n));
+      c.querySelectorAll('.ev span').forEach((e, j) => show(e, P(lt, a + 5.8 + j * .4), 14));
+    });
+    show($('#s6k'), P(lt, 19));
+    const kl = $('#kline'); if (kl) { const len = kl.getTotalLength(); kl.style.strokeDasharray = len; kl.style.strokeDashoffset = len * (1 - P(lt, 20, 2.4)); const kp = document.querySelectorAll('.kpt'); kp.forEach((g, i) => g.setAttribute('opacity', P(lt, 20.2 + i / kp.length * 2.4, .3))); }
+    document.querySelectorAll('#s6f .file').forEach((f, i) => show(f, P(lt, 25 + i * .45), 50));
+  },
+  s7(lt) {
+    document.querySelectorAll('#s7t .api-r').forEach((r, i) => show(r, P(lt, 1 + i * 2.6), 0, -50));
+    show($('#s7p'), P(lt, 13));
+    document.querySelectorAll('#s7p .tr div').forEach((b, i) => b.style.transform = `scaleX(${P(lt, 14 + i * 1.2, 1.4)})`);
+    show($('#s7c'), P(lt, 21));
+  },
+  s8(lt) {
+    document.querySelectorAll('#s8e .card').forEach((c, i) => show(c, P(lt, 1 + i * 1.6)));
+    show($('#s8c'), P(lt, 14));
+  },
+  s9(lt) { show($('#s9t'), P(lt, .2, 1.2), 40); show($('#s9l'), P(lt, 1.2)); show($('#s9m'), P(lt, 2.2)); },
+};
+
+// ── seek: 프레임 캡처용 결정론적 렌더 ────────────────────────────────────────
+window.seek = t => {
+  t = clamp(t, 0, acc - 1e-3);
+  SCENES.forEach(s => {
+    const lt = t - s.start, on = lt >= -0.6 && lt < s.dur + 0.6;
+    s.el.style.display = on ? 'block' : 'none';
+    if (!on) return;
+    const fade = Math.min(clamp((lt + .6) / .6), clamp((s.dur + .6 - lt) / .6));
+    s.el.style.opacity = s.id === 's1' && lt < 0 ? 1 : fade;
+    render[s.id](Math.max(0, lt), s.dur);
+  });
+  const cur = SCENES.find(s => t >= s.start && t < s.start + s.dur) || SCENES[SCENES.length - 1];
+  $('#crit').textContent = cur.crit;
+  $('#bar').style.transform = `scaleX(${t / acc})`;
+  // 자막
+  const lt = t - cur.start; const sub = (cur.subs || []).find(x => lt >= x.a && lt < x.b);
+  const el = $('#sub'); el.textContent = sub ? sub.text : ''; el.style.opacity = sub ? 1 : 0;
+};
+window.seek(0);
+// 브라우저로 직접 열면 실시간 재생 (?t=초 로 특정 시점 확인)
+if (!navigator.webdriver) {
+  const q = new URLSearchParams(location.search); const start = parseFloat(q.get('t') || '0');
+  const t0 = performance.now() - start * 1000;
+  const loop = () => { window.seek((performance.now() - t0) / 1000); requestAnimationFrame(loop); };
+  requestAnimationFrame(loop);
+}
+})();
+</script>
+</body>
+</html>

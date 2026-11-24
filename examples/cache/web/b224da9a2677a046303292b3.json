@@ -1,0 +1,70 @@
+{
+ "requestId": "e13c2daf-6279-458a-9edd-a03d990fbaaa",
+ "results": [
+  {
+   "title": "GPT-4o mini: advancing cost-efficient intelligence",
+   "url": "https://openai.com/index/gpt-4o-mini-advancing-cost-efficient-intelligence/",
+   "hostname": "openai.com",
+   "faviconUrl": "https://www.google.com/s2/favicons?domain=openai.com&sz=128",
+   "description": "Developers pay 15 cents per 1M input tokens and 60 cents per 1M output tokens (roughly the equivalent of 2500 pages in a standard book). We plan ...",
+   "date": "2024-07-18"
+  },
+  {
+   "title": "Pricing | OpenAI API",
+   "url": "https://developers.openai.com/api/docs/pricing",
+   "hostname": "developers.openai.com",
+   "faviconUrl": "https://www.google.com/s2/favicons?domain=developers.openai.com&sz=128",
+   "description": "For GPT‑6.2 Astra, GPT‑6.2 Sol, GPT‑6.1 Terra, and GPT‑6 Luna, model token rates for eligible background requests are 30% below Standard for the 2‑hour ...",
+   "date": null
+  },
+  {
+   "title": "After a recent price reduction by OpenAI, GPT-4o tokens now cost $4 ...",
+   "url": "https://x.com/AndrewYNg/status/1829190549842321758",
+   "hostname": "x.com",
+   "faviconUrl": "https://www.google.com/s2/favicons?domain=x.com&sz=128",
+   "description": "GPT-4 cost $36 per million tokens at its initial release in March 2023. This price reduction over 17 months corresponds to about a 79% drop in ...",
+   "date": null
+  },
+  {
+   "title": "OpenAI offering 1 million GPT-4o and o1 tokens a day for free if you share ...",
+   "url": "https://www.reddit.com/r/ChatGPT/comments/1hke8d8/openai_offering_1_million_gpt4o_and_o1_tokens_a/",
+   "hostname": "reddit.com",
+   "faviconUrl": "https://www.google.com/s2/favicons?domain=reddit.com&sz=128",
+   "description": "OpenAI offering 1 million GPT-4o and o1 tokens a day for free if you share API usage with them. News 📰.",
+   "date": null
+  },
+  {
+   "title": "OpenAI API Pricing per 1M Tokens (2026): All Models Compared",
+   "url": "https://www.silicondata.com/use-cases/openai-api-pricing-per-1m-tokens",
+   "hostname": "silicondata.com",
+   "faviconUrl": "https://www.google.com/s2/favicons?domain=silicondata.com&sz=128",
+   "description": "Short-context GPT-5.4 starts at $2.50 input and $15 output per million tokens; the long-context schedule moves to $5.00 and $22.50. GPT-5.4 Pro ...",
+   "date": "2026-03-16"
+  },
+  {
+   "title": "GPT 4o by OpenAI — Pricing, Specs & API Access",
+   "url": "https://inworld.ai/models/openai-gpt-4o",
+   "hostname": "inworld.ai",
+   "faviconUrl": "https://www.google.com/s2/favicons?domain=inworld.ai&sz=128",
+   "description": "Priced at $2.5 per million input tokens and $10 per million output tokens. Access GPT 4o through Inworld LLM Inference with OpenAI SDK compatibility, built-in ...",
+   "date": null
+  },
+  {
+   "title": "Confused about OpenAI Batch API (GPT-4o-mini) pricing – Why are the ...",
+   "url": "https://community.openai.com/t/confused-about-openai-batch-api-gpt-4o-mini-pricing-why-are-the-total-costs-higher/936262",
+   "hostname": "community.openai.com",
+   "faviconUrl": "https://www.google.com/s2/favicons?domain=community.openai.com&sz=128",
+   "description": "$0.075 per 1M input tokens; $0.300 per 1M output tokens. Are there any other hidden costs? The price should be much lower than 0.9 USD based on ...",
+   "date": "2024-09-11"
+  },
+  {
+   "title": "OpenAI once again lowers its prices for the latest model of GPT-4o",
+   "url": "https://www.techzine.eu/news/applications/123252/openai-once-again-lowers-its-prices-for-the-latest-model-of-gpt-4o/",
+   "hostname": "techzine.eu",
+   "faviconUrl": "https://www.google.com/s2/favicons?domain=techzine.eu&sz=128",
+   "description": "This latest version, fully named gpt-4o-2024-08-06, now costs 2.50 dollars (2.29 euros) for the input of 1 million tokens and 10 dollars (9.16 ...",
+   "date": "2024-08-07"
+  }
+ ],
+ "totalCount": 8
+}

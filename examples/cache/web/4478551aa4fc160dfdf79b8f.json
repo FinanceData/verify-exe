@@ -1,0 +1,70 @@
+{
+ "requestId": "cb868360-4194-4805-bb16-cb7cdd2fbe78",
+ "results": [
+  {
+   "title": "Pricing | OpenAI API",
+   "url": "https://developers.openai.com/api/docs/pricing",
+   "hostname": "developers.openai.com",
+   "faviconUrl": "https://www.google.com/s2/favicons?domain=developers.openai.com&sz=128",
+   "description": "Realtime & Audio ; gpt-realtime-2.1 · Image, $5.00 ; gpt-realtime-2.1-mini, Audio, $10.00 ; gpt-realtime-2.1-mini · Text, $0.60 ; gpt-realtime-2.1-mini · Image, $0.80 ...",
+   "date": null
+  },
+  {
+   "title": "GPT-4o - API Pricing & Benchmarks",
+   "url": "https://openrouter.ai/openai/gpt-4o",
+   "hostname": "openrouter.ai",
+   "faviconUrl": "https://www.google.com/s2/favicons?domain=openrouter.ai&sz=128",
+   "description": "OpenAI: GPT-4o ; Modalities ; In / out price. $2.50 / $10per 1M ; Context. 128K ; Released. May 13, 2024 ; Knowledge cutoff. Oct 2023.",
+   "date": null
+  },
+  {
+   "title": "GPT-4o Model | OpenAI API",
+   "url": "https://developers.openai.com/api/docs/models/gpt-4o",
+   "hostname": "developers.openai.com",
+   "faviconUrl": "https://www.google.com/s2/favicons?domain=developers.openai.com&sz=128",
+   "description": "Pricing is based on the number of tokens used, or other metrics based on the model type. For tool-specific models, like search and computer use, there's a fee ...",
+   "date": null
+  },
+  {
+   "title": "Plans and Pricing",
+   "url": "https://chatgpt.com/pricing/",
+   "hostname": "chatgpt.com",
+   "faviconUrl": "https://www.google.com/s2/favicons?domain=chatgpt.com&sz=128",
+   "description": "Compare ChatGPT plans and pricing for Plus, Pro, Business, and Enterprise, with monthly and annual billing options available.",
+   "date": null
+  },
+  {
+   "title": "New GPT-4o API Pricing : r/OpenAI",
+   "url": "https://www.reddit.com/r/OpenAI/comments/1cr53am/new_gpt4o_api_pricing/",
+   "hostname": "reddit.com",
+   "faviconUrl": "https://www.google.com/s2/favicons?domain=reddit.com&sz=128",
+   "description": "GPT-4.5 has an API price of $75/1M input and $150/1M output. ChatGPT Plus users are going to get 5 queries per month with this level of pricing.",
+   "date": null
+  },
+  {
+   "title": "GPT-4o API Pricing is confusing",
+   "url": "https://community.openai.com/t/gpt-4o-api-pricing-is-confusing/953145",
+   "hostname": "community.openai.com",
+   "faviconUrl": "https://www.google.com/s2/favicons?domain=community.openai.com&sz=128",
+   "description": "OpenAI lists the price for 1M input Tokens with $5 for “gpt-4o” model and with $2.5 for “gpt-4o-2024-08-06” which seems to be the lastest model.",
+   "date": "2024-09-23"
+  },
+  {
+   "title": "Azure OpenAI Service - Pricing",
+   "url": "https://azure.microsoft.com/en-us/pricing/details/azure-openai/",
+   "hostname": "azure.microsoft.com",
+   "faviconUrl": "https://www.google.com/s2/favicons?domain=azure.microsoft.com&sz=128",
+   "description": "Azure OpenAI Service pricing information. Try popular services with a free Azure account, and pay as you go with no upfront costs.",
+   "date": null
+  },
+  {
+   "title": "GPT 4o API Pricing 2026 - Costs, Performance & Providers",
+   "url": "https://pricepertoken.com/pricing-page/model/openai-gpt-4o",
+   "hostname": "pricepertoken.com",
+   "faviconUrl": "https://www.google.com/s2/favicons?domain=pricepertoken.com&sz=128",
+   "description": "GPT 4o was released on May 13, 2024. Pricing starts at $2.50 per million input tokens and $10.00 per million output tokens. The model supports a context window ...",
+   "date": null
+  }
+ ],
+ "totalCount": 8
+}
