@@ -124,8 +124,12 @@ def test_bundled_replay_any_day_without_network(tmp_path):
     def no_network(url):
         raise AssertionError("오프라인 재현이 인터넷에 접속함")
 
+    # 나중에 새로 검수하면 같은 검색어의 응답이 바뀌어 저장된다
+    for f in (config.RECORDED_CACHE / "web").glob("*.json"):
+        (tmp_path / "web").mkdir(exist_ok=True)
+        (tmp_path / "web" / f.name).write_text('{"requestId": "new", "results": []}', encoding="utf-8")
     res = run(SAMPLE, Options(out=tmp_path / "out", offline_cache=True),
-              settings=config.Settings(api_key="", cache_dir=tmp_path / "empty"), url_checker=no_network)
+              settings=config.Settings(api_key="", cache_dir=tmp_path), url_checker=no_network)
     s = res.report.summary
     assert (s.changed, s.valid, s.unverified) == (3, 0, 7) and s.api_calls == 0
     assert res.report.doc.as_of == "2026-11-24"
@@ -188,6 +192,16 @@ def test_events_only_on_main_thread(tmp_path):
               url_checker=fake_url_checker)
     assert seen.count("verdict") == res.report.summary.total
     assert not any(r.reason.startswith("처리 실패") for r in res.report.claims)
+
+
+def test_changed_needs_dated_source_plus_corroboration():
+    from app.rules import decide
+    ev = lambda i, g, host, d: Evidence(evidence_id=i, grade=g, source="web", url=f"https://{host}", hostname=host, published_date=d)  # noqa: E731
+    official, news, blog = ev("E1", "A", "bok.or.kr", None), ev("E2", "C", "hankyung.com", "2026-11-26"), ev("E3", "D", "blog.x", "2026-11-26")
+    assert decide("CHANGED", [official, news], .9)[0] == "CHANGED"     # 날짜 있는 기사 + 공식 페이지
+    assert decide("CHANGED", [news], .9)[0] == "UNVERIFIED"            # 기사 하나뿐
+    assert decide("CHANGED", [official], .9)[0] == "UNVERIFIED"        # 시점을 모름
+    assert decide("CHANGED", [official, blog], .9)[0] == "UNVERIFIED"  # 시점 근거가 블로그뿐
 
 
 def test_clamp_max_results():

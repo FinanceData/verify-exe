@@ -11,29 +11,32 @@ Liner .EXE-THON 2026 예선 출품작 · 주제 "직접 겪은 업무 문제를 
 
 ## 실행 3단계
 
+[uv](https://docs.astral.sh/uv/) 로 설치하면 어느 폴더에서든 `verify_exe` 명령을 쓸 수 있습니다.
+
 ```powershell
-# 1) 설치 — uv 가 Python 과 가상환경까지 준비합니다 (https://docs.astral.sh/uv/)
-uv sync
+# 1) 설치
+git clone https://github.com/FinanceData/verify-exe.git
+cd verify-exe
+uv tool install --editable .
 
 # 2) API 키 — 코드에 적지 않고 .env 에서만 읽습니다 (심사 시 운영팀 키로 교체)
 copy .env.example .env      # 그리고 .env 의 LINER_API_KEY= 뒤에 키 입력
 
-# 3) 실행 — 가상 교안 24쪽 검수 → outputs/mock_lecture_2024/
-uv run python -m app.main run samples/mock_lecture_2024.md
+# 3) 실행
+verify_exe ui                                  # 웹 화면
+verify_exe samples/mock_lecture_2024.md        # 명령줄 → outputs/mock_lecture_2024/
 ```
 
-macOS/Linux 는 `cp .env.example .env` 로 바꾸면 됩니다. uv 없이 쓰려면 Python 3.11+ 가상환경에서 `pip install -r requirements.txt` 후 아래 명령의 `uv run` 을 빼고 실행하세요.
+macOS/Linux 는 `cp .env.example .env` 로 바꾸면 됩니다.
 
-의존성은 `pyproject.toml`·`uv.lock` 으로 관리합니다. 추가는 `uv add 패키지`, 그 뒤 `uv export --no-dev --no-hashes -o requirements.txt` 로 pip용 목록을 갱신합니다.
-
-| 다른 실행 방법 | 명령 |
+| 하고 싶은 일 | 명령 |
 | --- | --- |
-| 웹 화면 (입력 → 진행 로그 → 결과 카드) | `uv run streamlit run ui/streamlit_app.py` |
-| 키 없이 재현 (동봉한 2026-11-24 실측 응답으로) | `uv run python -m app.main run samples/mock_lecture_2024.md --offline-cache` |
-| 저가 모드 (판정 모델 고정, 약 1/5 비용) | `uv run python -m app.main run 문서.md --model openai/gpt-6-luna` |
-| Claim 미리보기만 (검색 비용 0) | `uv run python -m app.main run 문서.pdf --dry-run` |
-| 잔액 확인 (무료 엔드포인트) | `uv run python -m app.main balance` |
+| 키·인터넷 없이 실측 결과 재현 (2026-11-24 기록) | `verify_exe samples/mock_lecture_2024.md --offline-cache` |
+| 저가 모드 (판정 모델 고정, 약 1/5 비용) | `verify_exe 문서.md --model openai/gpt-6-luna` |
+| 검증할 문장만 미리보기 (검색 비용 0) | `verify_exe 문서.pdf --dry-run` |
+| 잔액 확인 (무료) | `verify_exe balance` |
 | 테스트 (키 없이, 가짜 API) | `uv run pytest -q` |
+| 의존성 추가 | `uv add 패키지` |
 
 입력: `.md` `.txt` `.pdf`(텍스트 PDF). 주요 옵션: `--as-of 2026-11-24`(검수 기준일), `--max-claims 40`, `--no-knowledge`, `--no-scholar`, `--concurrency 4`.
 
@@ -151,7 +154,7 @@ verify-exe/
 │  ├─ liner.py          # Liner API 클라이언트: 캐시(7일)·재시도·비용 원장
 │  ├─ models.py         # pydantic 스키마 (원칙 3 강제)
 │  └─ prompts/          # extract.md, judge.md
-├─ ui/streamlit_app.py  # 웹 3화면
+├─ ui/streamlit_app.py  # 웹 화면 (verify_exe ui)
 ├─ samples/mock_lecture_2024.md   # 직접 만든 가상 교안
 ├─ examples/            # 2026-11-24 실측 결과 + 오프라인 재현용 응답 캐시
 ├─ tests/               # 가짜 Liner API(httpx.MockTransport)로 18개 테스트

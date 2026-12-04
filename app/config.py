@@ -9,9 +9,15 @@ from dataclasses import dataclass, field
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+IN_REPO = (ROOT / "pyproject.toml").exists()
+RES = ROOT if IN_REPO else Path(__file__).resolve().parent / "_bundle"  # 샘플·웹 화면·기록 (읽기 전용)
+HOME = ROOT if IN_REPO else Path.home() / ".verify_exe"                 # .env·캐시·웹 화면 결과
+ENV_FILE = HOME / ".env"
+SAMPLE = RES / "samples" / "mock_lecture_2024.md"
+UI_APP = RES / "ui" / "streamlit_app.py"
 
 # 동봉한 실측 응답 — --offline-cache 는 이 기록을 그날 기준일로 재현한다(프롬프트에 기준일이 들어가 캐시 키가 된다)
-RECORDED_CACHE = ROOT / "examples" / "cache"
+RECORDED_CACHE = RES / "examples" / "cache"
 RECORDED_AS_OF = "2026-11-24"
 
 # ── Liner API 실측 단가 (2026-11-16 실호출, GET /credits/usage 대조) ─────────
@@ -33,7 +39,7 @@ SCHOLAR_MAX_RPS = 2                # Scholar 2 req/s, Web Search 는 초당 제�
 
 def load_dotenv(path: Path | None = None) -> None:
     """의존성 없이 .env 를 읽는다. 이미 설정된 OS 환경변수는 덮어쓰지 않는다."""
-    path = path or ROOT / ".env"
+    path = path or ENV_FILE
     if not path.exists():
         return
     for raw in path.read_text(encoding="utf-8").splitlines():
@@ -51,7 +57,7 @@ class Settings:
     base_url: str = "https://platform.liner.com/api/v1"
     model: str = "liner-gpt-router-1.0"
     routing: str = "balanced"
-    cache_dir: Path = field(default_factory=lambda: ROOT / ".cache")
+    cache_dir: Path = field(default_factory=lambda: HOME / ".cache")
 
     @classmethod
     def from_env(cls) -> "Settings":
@@ -64,6 +70,4 @@ class Settings:
         )
 
 
-MISSING_KEY_MESSAGE = (
-    "LINER_API_KEY is not set — .env.example을 복사해 .env를 만들고 키를 넣어 주세요"
-)
+MISSING_KEY_MESSAGE = f"LINER_API_KEY is not set — {ENV_FILE} 파일에 LINER_API_KEY=키 를 넣어 주세요"

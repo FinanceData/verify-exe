@@ -5,7 +5,7 @@ import queue
 import threading
 import time
 from concurrent.futures import FIRST_COMPLETED, ThreadPoolExecutor, wait
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from datetime import date, datetime
 from pathlib import Path
 from typing import Callable, Optional
@@ -73,7 +73,10 @@ def run(path: str | Path, opts: Options, *, on_event: Optional[Event] = None,
 
     t0 = time.time()
     settings = settings or config.Settings.from_env()
-    as_of = opts.as_of or (config.RECORDED_AS_OF if opts.offline_cache else date.today().isoformat())
+    as_of = opts.as_of or date.today().isoformat()
+    if opts.offline_cache and not opts.as_of:
+        # 동봉한 기록만 읽는다 — 이후 실행이 남긴 새 검색 결과와 섞이면 같은 결과가 나오지 않는다
+        as_of, settings = config.RECORDED_AS_OF, replace(settings, cache_dir=config.RECORDED_CACHE)
 
     def on_call(rec: CallRecord, total: float) -> None:
         tag = "cache" if rec.cached else "live"

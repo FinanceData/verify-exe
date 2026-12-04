@@ -1,6 +1,7 @@
-"""CLI 엔트리 — uv run python -m app.main run <문서> [옵션]"""
+"""CLI 엔트리 — verify_exe <문서> [옵션] · verify_exe ui"""
 from __future__ import annotations
 
+import subprocess
 import sys
 from pathlib import Path
 
@@ -14,7 +15,7 @@ from .liner import LinerAuthError, LinerClient, LinerError
 from .models import TYPE_KO, VERDICT_KO
 from .pipeline import Options, run as run_pipeline
 
-app = typer.Typer(add_completion=False, help="교안·보고서 최신화 팩트체크 에이전트 (VERIFY.exe)")
+app = typer.Typer(add_completion=False, no_args_is_help=True, help="교안·보고서 최신화 팩트체크 에이전트 (VERIFY.exe)")
 console = Console()
 COLORS = {"VALID": "green", "CHANGED": "dark_orange", "UNVERIFIED": "grey62"}
 
@@ -102,10 +103,29 @@ def balance():
         raise typer.Exit(1)
 
 
-if __name__ == "__main__":
-    if sys.platform == "win32":
-        try:
-            sys.stdout.reconfigure(encoding="utf-8")
-        except Exception:
-            pass
+@app.command()
+def ui(port: int = typer.Option(8501, "--port", help="웹 화면 포트")):
+    """브라우저에서 웹 화면을 연다."""
+    # localhost 로만 연다 — 같은 네트워크의 다른 사람이 내 API 키로 검수하지 못하게
+    cmd = [sys.executable, "-m", "streamlit", "run", str(config.UI_APP), "--server.address", "localhost",
+           "--server.port", str(port), "--server.showEmailPrompt", "false", "--browser.gatherUsageStats", "false",
+           "--client.toolbarMode", "minimal"]
+    try:
+        raise typer.Exit(subprocess.call(cmd))
+    except KeyboardInterrupt:
+        pass
+
+
+def main() -> None:
+    for stream in (sys.stdout, sys.stderr):
+        if hasattr(stream, "reconfigure"):
+            stream.reconfigure(encoding="utf-8")
+    # 'verify_exe 문서.md' 는 'verify_exe run 문서.md' 와 같다
+    commands = {c.name or c.callback.__name__ for c in app.registered_commands}
+    if len(sys.argv) > 1 and not sys.argv[1].startswith("-") and sys.argv[1] not in commands:
+        sys.argv.insert(1, "run")
     app()
+
+
+if __name__ == "__main__":
+    main()

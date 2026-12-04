@@ -1,6 +1,6 @@
 [project]
 name = "verify-exe"
-version = "0.9.1"
+version = "0.10.0"
 description = "교안·보고서 최신화 팩트체크 에이전트 (Liner .EXE-THON 2026)"
 readme = "README.md"
 requires-python = ">=3.11"
@@ -9,17 +9,30 @@ dependencies = [
     "pydantic>=2.7",
     "pymupdf>=1.24",
     "rich>=13.7",
-    "streamlit>=1.38",
+    "streamlit>=1.43",
     "typer>=0.12",
 ]
+
+[project.scripts]
+verify_exe = "app.main:main"
 
 [dependency-groups]
 dev = ["pytest>=8"]
 # 데모 영상(demo/)·기획서 PDF(docs/) 제작용: uv run --group media ...
 media = ["playwright>=1.45", "reportlab>=4.2"]
 
-[tool.uv]
-package = false  # 설치형 패키지가 아니라 저장소에서 바로 실행하는 앱
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["app"]
+
+# 저장소 없이 설치해도 웹 화면·샘플·오프라인 재현이 되도록 함께 담는다 (app/config.py 의 RES)
+[tool.hatch.build.targets.wheel.force-include]
+"ui" = "app/_bundle/ui"
+"samples" = "app/_bundle/samples"
+"examples/cache" = "app/_bundle/examples/cache"
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

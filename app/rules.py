@@ -90,12 +90,12 @@ def decide(verdict: str, cited: list[Evidence], conf: float) -> tuple[str, str]:
         dated = [e for e in cited if is_dated_source(e)]
         if not dated:
             return "UNVERIFIED", "출처 URL·발행일이 있는 근거 없음 → 판정 폐기(원칙 3)"
-        strong = [e for e in dated if e.grade in "AB"]
-        independent = {e.hostname for e in dated if e.grade != "D"}
-        if not any(e.grade == "A" for e in dated) and len(independent) < 2:
+        if all(e.grade == "D" for e in dated):
             return "UNVERIFIED", "A등급 1개 또는 독립 출처 2개 이상 조건 미충족"
-        if not strong and all(e.grade == "D" for e in dated):
-            return "UNVERIFIED", "D등급(블로그·커뮤니티)은 단독 근거 금지"
+        # 시점은 dated 가 보증하고, 발행일 없는 공식 페이지(A)도 같은 값을 말하면 뒷받침 근거로 센다
+        independent = {e.hostname for e in cited if e.grade != "D"}
+        if not any(e.grade == "A" for e in cited) and len(independent) < 2:
+            return "UNVERIFIED", "A등급 1개 또는 독립 출처 2개 이상 조건 미충족"
     if verdict == "VALID":
         if not any(e.grade in "AB" for e in cited):
             return "UNVERIFIED", "유효 판정을 뒷받침할 A·B등급(공식·공공·학술) 근거 없음"

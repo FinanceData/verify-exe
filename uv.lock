@@ -1774,8 +1774,8 @@ wheels = [
 
 [[package]]
 name = "verify-exe"
-version = "0.9.1"
-source = { virtual = "." }
+version = "0.10.0"
+source = { editable = "." }
 dependencies = [
     { name = "httpx" },
     { name = "pydantic" },
@@ -1800,7 +1800,7 @@ requires-dist = [
     { name = "pydantic", specifier = ">=2.7" },
     { name = "pymupdf", specifier = ">=1.24" },
     { name = "rich", specifier = ">=13.7" },
-    { name = "streamlit", specifier = ">=1.38" },
+    { name = "streamlit", specifier = ">=1.43" },
     { name = "typer", specifier = ">=0.12" },
 ]
 
