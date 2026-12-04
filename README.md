@@ -46,14 +46,14 @@ macOS/Linux 는 `cp .env.example .env` 로 바꾸면 됩니다.
 
 **Liner Model API(Router)와 Search API(Web·Premium Data·Scholar)를 둘 다 핵심 기능에 씁니다.** 모든 호출은 [`app/liner.py`](app/liner.py) 한 곳을 거칩니다.
 
-| 기능 | Liner API | 호출 위치 | 하는 일 |
-| --- | --- | --- | --- |
-| ① 검증 대상 추출·분류 | `POST /chat/completions` (`liner-gpt-router-1.0`) | [app/claims.py:57](app/claims.py) | 블록 20개씩 묶어 "시간이 지나면 틀릴 수 있는 사실 문장"만 고르고 6종(법규·수치·제도·도구 버전·URL·일정)으로 분류, 문장별 검색어 생성 |
-| ② 웹 근거 수집 | `POST /tools/search/web` (`include_knowledge:false`) | [app/verify.py:50](app/verify.py) | Claim별 검색 → `title·url·date·description`을 근거로 저장. 숫자가 필요 없으므로 Premium Data 를 꺼서 **$1/1,000건** |
-| ③ 수치 직접 대조 | `POST /tools/search/web` (`include_knowledge:true`) | [app/verify.py:54](app/verify.py) | 금리·환율·주가 같은 시장 수치는 짧은 영어 구문으로 **Premium Data 정형 표(columns/rows)** 를 받아 원문 숫자와 직접 비교 |
-| ④ 학술 근거 | `POST /tools/search/scholar` | [app/verify.py:45](app/verify.py) | "연구에 따르면 ~%" 류는 원논문·발행연도·인용수로 확인. **2 req/s** 제한을 별도 세마포어로 지킴 |
-| ⑤ 판정·수정안 | `POST /chat/completions` (`liner-gpt-router-1.0`) | [app/verify.py:86](app/verify.py) | 검색 발췌만 보고 유효/변경됨/확인불가 판정 + 최소 수정안. JSON 강제, temperature 0 |
-| ⑥ 잔액 확인 | `GET /credits/balance` | [app/liner.py](app/liner.py) `balance()` | 실행 시작 시 1회(무료), 리포트 로그에 기록 |
+| 기능 | Liner API | 하는 일 |
+| --- | --- | --- |
+| ① 검증 대상 추출·분류 | `POST /chat/completions` (`liner-gpt-router-1.0`) | 블록 20개씩 묶어 "시간이 지나면 틀릴 수 있는 사실 문장"만 고르고 6종(법규·수치·제도·도구 버전·URL·일정)으로 분류, 문장별 검색어 생성 |
+| ② 웹 근거 수집 | `POST /tools/search/web` (`include_knowledge:false`) | Claim별 검색 → `title·url·date·description`을 근거로 저장. 숫자가 필요 없으므로 Premium Data 를 꺼서 **$1/1,000건** |
+| ③ 수치 직접 대조 | `POST /tools/search/web` (`include_knowledge:true`) | 금리·환율·주가 같은 시장 수치는 짧은 영어 구문으로 **Premium Data 정형 표(columns/rows)** 를 받아 원문 숫자와 직접 비교 |
+| ④ 학술 근거 | `POST /tools/search/scholar` | "연구에 따르면 ~%" 류는 원논문·발행연도·인용수로 확인. **2 req/s** 제한을 별도 세마포어로 지킴 |
+| ⑤ 판정·수정안 | `POST /chat/completions` (`liner-gpt-router-1.0`) | 검색 발췌만 보고 유효/변경됨/확인불가 판정 + 최소 수정안. JSON 강제, temperature 0 |
+| ⑥ 잔액 확인 | `GET /credits/balance` | 실행 시작 시 1회(무료), 리포트 로그에 기록 |
 
 ### 실호출로 확인하고 코드에 반영한 Liner API 동작
 
@@ -71,9 +71,16 @@ macOS/Linux 는 `cp .env.example .env` 로 바꾸면 됩니다.
 
 ## 어떻게 동작하나 — 4단계 파이프라인
 
-```
-문서 → S1 파싱·청킹 → S2 검증 대상 추출(Router) → S3 근거 수집(Search) + 판정(Router) + 결정표 → S4 리포트
-       ingest.py        claims.py                    verify.py · rules.py                          report.py
+```mermaid
+flowchart LR
+    D([문서]) --> S1["<b>S1 파싱·청킹</b><br/>ingest.py"]
+    S1 --> S2["<b>S2 검증 대상 추출</b><br/>Liner Router<br/>claims.py"]
+    S2 --> S3
+    subgraph S3["S3 교차 검증"]
+        direction TB
+        E["<b>근거 수집</b><br/>Liner Search<br/>verify.py"] --> J["<b>판정</b><br/>Liner Router<br/>verify.py"] --> R["<b>결정표</b><br/>rules.py"]
+    end
+    S3 --> S4["<b>S4 리포트</b><br/>report.py"]
 ```
 
 **판정 원칙 3가지 — 코드로 강제합니다.**
@@ -169,16 +176,6 @@ verify-exe/
 - 시연 문서는 **직접 만든 가상 교안**입니다. 회사 내부 문서·영업비밀·고객 정보·개인정보를 쓰지 않았습니다. 등장 기관은 공개된 실명 공공기관·기업뿐이고, 인물·사례는 없습니다.
 - `uv run python scripts/check_samples.py` — 전화번호·이메일·주민번호·카드번호·API 키 모양을 스캔해 0건이어야 제출합니다. 발주처명 같은 금지어는 저장소에 올라가지 않는 `scripts/forbidden_terms.txt` 에 적어 함께 검사합니다.
 - API 키는 `.env` 에서만 읽고 코드·리포트·로그·캐시에 남기지 않습니다(`tests/test_pipeline.py::test_key_never_written`).
-
-## 기존 결과물과 이번 대회 기간 중 새로 만든 부분
-
-| 구분 | 내용 | 시기 |
-| --- | --- | --- |
-| 기존 결과물 | **없음.** 기존 코드를 가져오지 않았습니다. | — |
-| 기간 내 신규 — 기획 | 기획서, 기능 명세서 v0.9.1, Liner API 교차 검증(실호출 17회) | 2026-11-12 ~ 11-16 |
-| 기간 내 신규 — 구현 | 이 저장소의 모든 코드(`app/`, `ui/`, `tests/`, `scripts/`, `demo/`), 가상 교안, 실측 실행 | 2026-11-24 |
-
-개발 참여자는 신청서에 등록한 팀원뿐입니다.
 
 ## 한계와 다음 단계
 
