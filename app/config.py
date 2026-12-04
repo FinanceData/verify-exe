@@ -18,7 +18,7 @@ UI_APP = RES / "ui" / "streamlit_app.py"
 
 # 동봉한 실측 응답 — --offline-cache 는 이 기록을 그날 기준일로 재현한다(프롬프트에 기준일이 들어가 캐시 키가 된다)
 RECORDED_CACHE = RES / "examples" / "cache"
-RECORDED_AS_OF = "2026-11-24"
+RECORDED_AS_OF = "2026-12-04"
 
 # ── Liner API 실측 단가 (2026-11-16 실호출, GET /credits/usage 대조) ─────────
 # 1 크레딧 = $0.000001

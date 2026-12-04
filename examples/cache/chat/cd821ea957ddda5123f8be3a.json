@@ -1,0 +1,33 @@
+{
+ "id": "chatcmpl-b1fff895dbf545b38cbc9b9356196dc2",
+ "object": "chat.completion",
+ "created": 1796375501,
+ "model": "gpt-6.1-sol",
+ "choices": [
+  {
+   "index": 0,
+   "message": {
+    "role": "assistant",
+    "content": "{\"verdict\":\"CHANGED\",\"change_kind\":\"superseded\",\"confidence\":0.99,\"current_value\":\"2026년 1월 22일 시행\",\"proposed_text\":\"인공지능 기본법은 2026년 1월 22일에 시행되었습니다(2026년 12월 기준).\",\"reason\":\"E5는 인공지능 기본법이 2026년 1월 22일 시행되었다고 명시하며, A등급 E7도 같은 시행일을 확인합니다. 검수 기준일에는 이미 시행되었으므로 '시행될 예정'이라는 표현을 고쳐야 합니다.\",\"evidence_ids\":[\"E5\",\"E7\"],\"dated_in_text\":{\"E7\":\"2026년 1월 22일\"}}"
+   },
+   "finish_reason": "stop"
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 1990,
+  "completion_tokens": 169,
+  "total_tokens": 2159,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 1987,
+   "cache_write_tokens_details": {
+    "ttl_5m_tokens": 0,
+    "ttl_1h_tokens": 0,
+    "ttl_30m_tokens": 1987
+   }
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ }
+}

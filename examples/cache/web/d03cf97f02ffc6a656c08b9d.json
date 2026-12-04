@@ -1,12 +1,12 @@
 {
- "requestId": "481caaef-7645-4257-ba89-52ab099cd9f6",
+ "requestId": "97eb6943-44a1-4699-8cb9-4a6a311098ef",
  "results": [
   {
    "title": "South Korea Interest Rate",
    "url": "https://tradingeconomics.com/south-korea/interest-rate",
    "hostname": "tradingeconomics.com",
    "faviconUrl": "https://www.google.com/s2/favicons?domain=tradingeconomics.com&sz=128",
-   "description": "The Bank of Korea (BoK) left its base rate unchanged at 3.00% at its October 2026 meeting, the end of this quarter,",
+   "description": "The Bank of Korea (BoK) raised its base rate by 25 basis points to 3.25% at its final rate-setting meeting of the year, lifting borrowing costs to a ...",
    "date": null
   }
  ],
@@ -14,22 +14,17 @@
  "knowledge": [
   {
    "title": "South Korea Interest Rate",
-   "description": "The interest rate of South Korea is 3.0% as of Oct 2026. It is up 0.5 percentage points year-over-year. Monthly data from May 1999 to Oct 2026, max is 5.2% in Oct 2000 and min is 0.5% in May 2020. Japan's interest rate is 1.2% as of Oct 2026, max is 1.2% in Sep 2026 and min is -0.1% in Sep 2016.",
+   "description": "The interest rate of South Korea is 3.0% as of Oct 2026. It is up 0.5 percentage points year-over-year. Monthly data from May 1999 to Oct 2026, max is 5.2% in Oct 2000 and min is 0.5% in May 2020. Japan's interest rate is 1.2% as of Nov 2026, max is 1.2% in Sep 2026 and min is -0.1% in Sep 2016.",
    "sources": [
     "Bank for International Settlements"
    ],
-   "dataAsOf": "2026-10-01",
+   "dataAsOf": "2026-11-01",
    "columns": [
     "Timestamp",
     "Interest Rate (Percent) - South Korea",
     "Interest Rate (Percent) - Japan"
    ],
    "rows": [
-    [
-     "2024-05",
-     "3.5",
-     "0.05"
-    ],
     [
      "2024-06",
      "3.5",
@@ -173,6 +168,11 @@
     [
      "2026-10",
      "3.0",
+     "1.25"
+    ],
+    [
+     "2026-11",
+     "",
      "1.25"
     ]
    ]

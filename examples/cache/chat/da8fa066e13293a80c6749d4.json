@@ -1,0 +1,33 @@
+{
+ "id": "chatcmpl-25538a6444a3471cbfd3509c33044560",
+ "object": "chat.completion",
+ "created": 1796375498,
+ "model": "gpt-6.1-sol",
+ "choices": [
+  {
+   "index": 0,
+   "message": {
+    "role": "assistant",
+    "content": "{\"verdict\":\"CHANGED\",\"change_kind\":\"superseded\",\"confidence\":0.9,\"current_value\":\"2026년 12월 17일 시행 예정\",\"proposed_text\":\"전자금융거래법의 최신 개정법은 2026년 12월 17일부터 시행될 예정입니다(2025년 12월 24일 자료 기준).\",\"reason\":\"E8은 2025년 12월 16일 공포된 후속 개정법의 시행 예정일을 2026년 12월 17일로 명시하며, E2도 이를 확인합니다. 원문의 2024년 시행일 자체가 틀렸다는 뜻은 아니지만, 최신 개정법을 안내하려면 후속 개정 내용을 반영해야 합니다.\",\"evidence_ids\":[\"E8\",\"E2\"],\"dated_in_text\":{}}"
+   },
+   "finish_reason": "stop"
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 1982,
+  "completion_tokens": 398,
+  "total_tokens": 2380,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 1979,
+   "cache_write_tokens_details": {
+    "ttl_5m_tokens": 0,
+    "ttl_1h_tokens": 0,
+    "ttl_30m_tokens": 1979
+   }
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 206
+  }
+ }
+}

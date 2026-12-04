@@ -1,0 +1,33 @@
+{
+ "id": "chatcmpl-249b1277bba64e26a81a97d05551f0f7",
+ "object": "chat.completion",
+ "created": 1796375498,
+ "model": "gpt-6.1-sol",
+ "choices": [
+  {
+   "index": 0,
+   "message": {
+    "role": "assistant",
+    "content": "{\"verdict\":\"UNVERIFIED\",\"change_kind\":null,\"confidence\":0.98,\"current_value\":\"\",\"proposed_text\":\"\",\"reason\":\"제공된 발췌에는 국내 기업의 생성형 AI 도입률이 5.8%라는 수치를 확인하는 근거가 없습니다. E6의 2026년 도입률 관련 제목과 E9의 전 세계 기업 대상 전망만으로는 검수 기준일의 국내 기업 실제 도입률을 확정할 수 없습니다.\",\"evidence_ids\":[\"E6\",\"E9\"],\"dated_in_text\":{}}"
+   },
+   "finish_reason": "stop"
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 3434,
+  "completion_tokens": 176,
+  "total_tokens": 3610,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 3431,
+   "cache_write_tokens_details": {
+    "ttl_5m_tokens": 0,
+    "ttl_1h_tokens": 0,
+    "ttl_30m_tokens": 3431
+   }
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 47
+  }
+ }
+}

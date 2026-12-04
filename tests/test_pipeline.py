@@ -131,8 +131,8 @@ def test_bundled_replay_any_day_without_network(tmp_path):
     res = run(SAMPLE, Options(out=tmp_path / "out", offline_cache=True),
               settings=config.Settings(api_key="", cache_dir=tmp_path), url_checker=no_network)
     s = res.report.summary
-    assert (s.changed, s.valid, s.unverified) == (3, 0, 7) and s.api_calls == 0
-    assert res.report.doc.as_of == "2026-11-24"
+    assert (s.changed, s.valid, s.unverified) == (4, 0, 6) and s.api_calls == 0
+    assert res.report.doc.as_of == config.RECORDED_AS_OF
 
 
 def test_unauthorized_aborts(tmp_path):  # TC-09 류
@@ -202,6 +202,35 @@ def test_changed_needs_dated_source_plus_corroboration():
     assert decide("CHANGED", [news], .9)[0] == "UNVERIFIED"            # 기사 하나뿐
     assert decide("CHANGED", [official], .9)[0] == "UNVERIFIED"        # 시점을 모름
     assert decide("CHANGED", [official, blog], .9)[0] == "UNVERIFIED"  # 시점 근거가 블로그뿐
+
+
+def test_date_written_on_official_page(tmp_path):
+    """발행일이 빈 공식 페이지라도 발췌에 시점이 적혀 있으면 인정하고, 지어낸 날짜는 거른다."""
+    from app.models import Claim
+    from app.verify import verify_claim
+
+    class Stub:
+        offline_cache, quoted, host = False, "2026, 11월 26일", "www.bok.or.kr"
+        def search_web(self, *a, **k):
+            return {"results": [{"title": "기준금리 추이", "url": f"https://{self.host}/x", "date": None,
+                                 "description": "2026, 11월 26일, 3.25"}]}
+        def chat_json(self, *a, **k):
+            return {"verdict": "CHANGED", "proposed_text": "3.25%", "evidence_ids": ["E1"], "dated_in_text": {"E1": self.quoted}}
+
+    def verdict(**kw):
+        s = Stub(); s.__dict__.update(kw)
+        c = Claim(claim_id="C-01", block_id="B1", heading_path="", page=1, text="기준금리는 3.50%", claim_type="STAT", search_query="q")
+        return verify_claim(s, c, as_of="2026-12-04", doc_date=None, lang="ko", max_results=8, allow_knowledge=False, allow_scholar=False)
+
+    ok = verdict()
+    assert ok.verdict == "CHANGED" and ok.evidence[0].when == "2026-11-26 (본문 표기)"
+    assert verdict(quoted="2026년 12월 1일").verdict == "UNVERIFIED"   # 발췌에 없는 날짜
+    assert verdict(host="blog.naver.com").verdict == "UNVERIFIED"      # 공식 페이지가 아님
+
+
+def test_grade_matches_whole_domain():
+    from app.rules import grade_for
+    assert grade_for("https://www.ey.com/kr") == "C" and grade_for("https://justinmckelvey.com/x") == "D"
 
 
 def test_clamp_max_results():

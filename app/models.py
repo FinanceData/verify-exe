@@ -48,6 +48,11 @@ class Evidence(BaseModel):
     published_date: Optional[str] = None
     snippet: str = ""
     knowledge_used: bool = False
+    date_in_text: bool = False  # 검색 결과에는 발행일이 없고, 공식 페이지 본문에 적힌 시점을 쓴 경우
+
+    @property
+    def when(self) -> str:
+        return f"{self.published_date} (본문 표기)" if self.date_in_text else self.published_date or "발행일 없음"
 
 
 def is_dated_source(e: "Evidence") -> bool:

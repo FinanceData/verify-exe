@@ -1,5 +1,7 @@
 # VERIFY.exe — 교안·보고서 최신화 팩트체크 에이전트
 
+[![VERIFY.exe 데모 영상 (4분 32초)](docs/demo-thumbnail.jpg)](https://www.youtube.com/watch?v=HgwnnJRJoH0)
+
 > 낡은 교안·보고서를 넣으면 **어디가 언제 틀렸고 무엇으로 고쳐야 하는지**를 출처 링크·발행일과 함께 돌려주는 에이전트.
 > 대화창 챗봇이 아니라, 수정 제안 리포트(`report.html`·`report.md`)와 근거 파일(`evidence.json`)이 떨어지는 실행 도구입니다.
 
@@ -31,7 +33,7 @@ macOS/Linux 는 `cp .env.example .env` 로 바꾸면 됩니다.
 
 | 하고 싶은 일 | 명령 |
 | --- | --- |
-| 키·인터넷 없이 실측 결과 재현 (2026-11-24 기록) | `verify_exe samples/mock_lecture_2024.md --offline-cache` |
+| 키·인터넷 없이 실측 결과 재현 (2026-12-04 기록) | `verify_exe samples/mock_lecture_2024.md --offline-cache` |
 | 저가 모드 (판정 모델 고정, 약 1/5 비용) | `verify_exe 문서.md --model openai/gpt-6-luna` |
 | 검증할 문장만 미리보기 (검색 비용 0) | `verify_exe 문서.pdf --dry-run` |
 | 잔액 확인 (무료) | `verify_exe balance` |
@@ -164,7 +166,7 @@ verify-exe/
 ├─ ui/streamlit_app.py  # 웹 화면 (verify_exe ui)
 ├─ samples/mock_lecture_2024.md   # 직접 만든 가상 교안
 ├─ examples/            # 2026-11-24 실측 결과 + 오프라인 재현용 응답 캐시
-├─ tests/               # 가짜 Liner API(httpx.MockTransport)로 18개 테스트
+├─ tests/               # 가짜 Liner API(httpx.MockTransport)로 21개 테스트
 ├─ scripts/check_samples.py       # 개인정보 패턴·금지어 스캔
 └─ demo/                # 데모 영상 생성기 (아래)
 ```

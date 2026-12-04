@@ -21,7 +21,7 @@ B_SUFFIX = (".or.kr", ".re.kr", ".ac.kr", ".edu", "doi.org", "arxiv.org", "aclan
 # 로펌·컨설팅·전문지 — 1차 출처는 아니지만 블로그보다 신뢰 (C)
 C_PRO = ("kimchang.com", "leeko.com", "jipyong.com", "shinkim.com", "bkl.co.kr", "yulchon.com", "yoonyang.com",
          "lexology.com", "deloitte.com", "pwc.com", "mckinsey.com", "kpmg.com", "ey.com", "gartner.com")
-C_NEWS = ("yna.co.kr", "yonhapnews", "chosun.com", "joongang.co.kr", "donga.com", "hani.co.kr",
+C_NEWS = ("yna.co.kr", "yonhapnews.co.kr", "chosun.com", "joongang.co.kr", "donga.com", "hani.co.kr",
           "khan.co.kr", "mk.co.kr", "hankyung.com", "sedaily.com", "edaily.co.kr", "etnews.com",
           "zdnet.co.kr", "kbs.co.kr", "mbc.co.kr", "sbs.co.kr", "ytn.co.kr", "news1.kr", "newsis.com",
           "reuters.com", "bloomberg.com", "ft.com", "wsj.com", "nytimes.com", "theverge.com",
@@ -44,7 +44,7 @@ def grade_for(url: str, source: str = "web") -> str:
         return "D"
     if host.endswith(A_SUFFIX) or any(host == v or host.endswith("." + v) for v in A_VENDOR):
         return "A"
-    if any(host == n or host.endswith("." + n) or n in host for n in C_NEWS + C_PRO):
+    if any(host == n or host.endswith("." + n) for n in C_NEWS + C_PRO):
         return "C"
     if host.endswith(B_SUFFIX) or any(host == b or host.endswith("." + b) for b in B_SUFFIX):
         return "B"
@@ -55,13 +55,17 @@ def grade_for(url: str, source: str = "web") -> str:
 def parse_date(s: Optional[str]) -> Optional[date]:
     if not s:
         return None
-    m = re.search(r"(\d{4})[-./년\s]*(\d{1,2})?(?:[-./월\s]*(\d{1,2}))?", str(s))
+    m = re.search(r"(\d{4})[-./,년\s]*(\d{1,2})?(?:[-./,월\s]*(\d{1,2}))?", str(s))
     if not m:
         return None
     y, mo, d = int(m.group(1)), int(m.group(2) or 1), int(m.group(3) or 1)
     if not 1900 < y < 2200:
         return None
-    return date(y, min(max(mo, 1), 12), min(max(d, 1), 28))
+    mo = min(max(mo, 1), 12)
+    try:
+        return date(y, mo, d)
+    except ValueError:
+        return date(y, mo, 28)
 
 
 def months_between(older: date, newer: date) -> float:

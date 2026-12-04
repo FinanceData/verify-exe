@@ -1,69 +1,69 @@
 {
- "requestId": "45ba4d57-36f1-4a5a-9506-3546b22620a0",
+ "requestId": "2d1e4a1e-c841-4b5e-8b4d-0551fa904753",
  "results": [
   {
    "title": "Model Release Notes | OpenAI Help Center",
    "url": "https://help.openai.com/en/articles/9624314-model-release-notes",
    "hostname": "help.openai.com",
    "faviconUrl": "https://www.google.com/s2/favicons?domain=help.openai.com&sz=128",
-   "description": "Review OpenAI model releases, capability updates, retirements, and changes to the Model Spec. Updated: 4 days ago. November 17, 2026. GPT-6.2 Astra and GPT-6.2 ...",
+   "description": "As of March 11, 2026, GPT-5.1 models are no longer available in ChatGPT. ... For more information, refer to the GPT-5-codex model page. Note: GPT-5-Codex ...",
    "date": null
   },
   {
-   "title": "GPT-6 and Intelligent UI for everyone",
-   "url": "https://openai.com/index/gpt-6-for-everyone/",
+   "title": "GPT-5.4를 소개합니다",
+   "url": "https://openai.com/ko-KR/index/introducing-gpt-5-4/",
    "hostname": "openai.com",
    "faviconUrl": "https://www.google.com/s2/favicons?domain=openai.com&sz=128",
-   "description": "GPT‑6 is rolling out globally in ChatGPT with Intelligent UI, delivering faster responses with visuals and interactive experiences you can ...",
-   "date": "2026-10-07"
+   "description": "GPT‑5.4는 추론, 코딩, 에이전트 기반 워크플로 영역에서 최근 이루어진 주요 기술 발전을 하나의 프런티어 모델로 통합합니다. · 이러한 기능은 ChatGPT ...",
+   "date": "2026-03-05"
   },
   {
-   "title": "ChatGPT release notes | OpenAI Help Center",
-   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-   "hostname": "help.openai.com",
-   "faviconUrl": "https://www.google.com/s2/favicons?domain=help.openai.com&sz=128",
-   "description": "June 12, 2026. Retiring GPT-5.2 models. As of June 12, 2026, GPT-5.2 models are no longer available in ChatGPT. This applies to GPT-5.2 Instant, GPT-5.2 ...",
+   "title": "GPT-6 Astra: 새로운 세대의 지능",
+   "url": "https://openai.com/ko-KR/index/gpt-6-astra/",
+   "hostname": "openai.com",
+   "faviconUrl": "https://www.google.com/s2/favicons?domain=openai.com&sz=128",
+   "description": "2026년 9월 22일 업데이트: GPT‑6 Sol과 GPT‑6 Luna를 추가해 GPT‑6 제품군을 확장합니다. 자세히 알아보세요. 세계에서 가장 뛰어난 지능과 정렬 수준을 갖춘 모델, GPT‑6 ...",
    "date": null
   },
   {
-   "title": "OpenAI GPT Model Release Timeline - Model Lineage, ChatGPT and ...",
-   "url": "https://hidekazu-konishi.com/entry/openai_gpt_model_release_timeline.html",
-   "hostname": "hidekazu-konishi.com",
-   "faviconUrl": "https://www.google.com/s2/favicons?domain=hidekazu-konishi.com&sz=128",
-   "description": "On September 29, 2026, GPT-6.1 Sol followed for complex coding and professional work, and on October 7, 2026, GPT-6 reached the Chat experience ...",
-   "date": "2026-06-19"
+   "title": "GPT-5.5 소개",
+   "url": "https://openai.com/ko-KR/index/introducing-gpt-5-5/",
+   "hostname": "openai.com",
+   "faviconUrl": "https://www.google.com/s2/favicons?domain=openai.com&sz=128",
+   "description": "2026년 4월 24일 업데이트: GPT‑5.5 및 GPT‑5.5 Pro가 이제 API에서 사용 가능합니다. 시스템 카드도 적용되는 추가 안전 장치를 설명하도록 업데이트 ...",
+   "date": "2026-04-23"
+  },
+  {
+   "title": "OpenAI GPT, 2026년 글쓰기 시간 줄이는 최신 모델·요금제 비교",
+   "url": "https://wikidocs.net/blog/@history/25705/",
+   "hostname": "wikidocs.net",
+   "faviconUrl": "https://www.google.com/s2/favicons?domain=wikidocs.net&sz=128",
+   "description": "GPT-5.5는 2026년 4월 23일에 출시된 모델로, 글쓰기, 코드 디버깅, 온라인 연구, 데이터 분석, 문서 및 스프레드시트 생성, 소프트웨어 조작 등 다양한 ...",
+   "date": "2026-07-23"
+  },
+  {
+   "title": "Previewing GPT-5.6 Sol: a next-generation model",
+   "url": "https://openai.com/index/previewing-gpt-5-6-sol/",
+   "hostname": "openai.com",
+   "faviconUrl": "https://www.google.com/s2/favicons?domain=openai.com&sz=128",
+   "description": "OpenAI previews GPT-5.6 Sol, a next-generation model with stronger capabilities in coding, science, and cybersecurity, paired with its most advanced safety ...",
+   "date": null
+  },
+  {
+   "title": "GPT models explained: ChatGPT models from GPT-1 to GPT-6.1",
+   "url": "https://toloka.ai/blog/gpt-models-explained/",
+   "hostname": "toloka.ai",
+   "faviconUrl": "https://www.google.com/s2/favicons?domain=toloka.ai&sz=128",
+   "description": "OpenAI's most capable model is GPT-6 Astra, released in September 2026, while GPT-6.1 Sol, released September 29, offers near-Astra ...",
+   "date": "2026-10-26"
   },
   {
    "title": "OpenAI Models Updates & Release Notes",
    "url": "https://releasebot.io/updates/openai/openai-models",
    "hostname": "releasebot.io",
    "faviconUrl": "https://www.google.com/s2/favicons?domain=releasebot.io&sz=128",
-   "description": "GPT-6.2 Astra and GPT-6.2 Sol in the OpenAI API (November 18, 2026) ... OpenAI Models releases GPT-6.2 Astra for coding and professional work, plus GPT-6.2 Sol ...",
-   "date": null
-  },
-  {
-   "title": "ChatGPT models in 2026: what each one does and which is right for you",
-   "url": "https://www.lisdatasolutions.com/en/blog/chatgpt-models-in-2026-what-each-one-does-and-which-is-right-for-you/",
-   "hostname": "lisdatasolutions.com",
-   "faviconUrl": "https://www.google.com/s2/favicons?domain=lisdatasolutions.com&sz=128",
-   "description": "What changes with GPT-6.1 Sol. OpenAI positions GPT-6.1 Sol as a model with performance close to Astra for complex work, but at a lower cost.",
-   "date": "2026-11-18"
-  },
-  {
-   "title": "ChatGPT 5.1: Full Guide to OpenAI's 2026 Upgrade & Features",
-   "url": "https://www.youtube.com/watch?v=3QxiTfTSU8Q",
-   "hostname": "youtube.com",
-   "faviconUrl": "https://www.google.com/s2/favicons?domain=youtube.com&sz=128",
-   "description": "... model modes (Auto, Instant, Thinking), upgraded Memory, Canvas ... GPT 5.1 work for your workflow. ⏱️ TIMESTAMPS: 00:00 - What's New ...",
-   "date": null
-  },
-  {
-   "title": "Introducing GPT-Live",
-   "url": "https://openai.com/index/introducing-gpt-live/",
-   "hostname": "openai.com",
-   "faviconUrl": "https://www.google.com/s2/favicons?domain=openai.com&sz=128",
-   "description": "At launch, GPT‑Live will use GPT‑5.5 in the background. As we release new frontier models, we'll continuously update the model used by GPT‑Live.",
-   "date": "2026-07-08"
+   "description": "GPT-6.2 Astra and GPT-6.2 Sol in the OpenAI API (November 18, 2026) ... OpenAI Models releases GPT-6.2 Astra for coding and professional work, ...",
+   "date": "2026-11-24"
   }
  ],
  "totalCount": 8

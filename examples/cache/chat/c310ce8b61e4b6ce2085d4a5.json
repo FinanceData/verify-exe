@@ -1,0 +1,33 @@
+{
+ "id": "chatcmpl-a7a2481b745943d7ae90947fe4fbfd8d",
+ "object": "chat.completion",
+ "created": 1796375487,
+ "model": "gpt-6.1-sol",
+ "choices": [
+  {
+   "index": 0,
+   "message": {
+    "role": "assistant",
+    "content": "{\"verdict\":\"UNVERIFIED\",\"change_kind\":null,\"confidence\":0.99,\"current_value\":\"\",\"proposed_text\":\"\",\"reason\":\"제시된 근거는 AI 기본법 및 행정안전부의 공공 AI 가이드라인에 관한 내용으로, 개인정보보호위원회의 생성형 AI 가이드라인 발표 시점을 확인해 주지 않습니다. 따라서 2023년 8월 발표 여부나 이를 대체하는 최신판 유무를 판정할 수 없습니다.\",\"evidence_ids\":[],\"dated_in_text\":{}}"
+   },
+   "finish_reason": "stop"
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 1734,
+  "completion_tokens": 119,
+  "total_tokens": 1853,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 1731,
+   "cache_write_tokens_details": {
+    "ttl_5m_tokens": 0,
+    "ttl_1h_tokens": 0,
+    "ttl_30m_tokens": 1731
+   }
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ }
+}

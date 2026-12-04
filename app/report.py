@@ -23,7 +23,7 @@ def _cited(r: ClaimResult):
 
 
 def _src(e) -> str:
-    d = e.published_date or "발행일 없음"
+    d = e.when
     return f"[{e.title or e.hostname}]({e.url}) ({d}, {e.grade}등급)" if e.url else f"{e.title} ({d})"
 
 
@@ -121,7 +121,7 @@ def write_html(rep: EvidenceReport, path: Path, ledger: Ledger) -> None:
         parts.append(f"</div><div class='reason'>{e(r.reason)}</div><ul class='ev'>")
         for ev in _cited(r) or r.evidence[:2]:
             link = f"<a href='{e(ev.url)}'>{e(ev.title or ev.url)}</a>" if ev.url else e(ev.title)
-            parts.append(f"<li>{ev.evidence_id} · {ev.grade}등급 · {e(ev.published_date or '발행일 없음')} · {link}</li>")
+            parts.append(f"<li>{ev.evidence_id} · {ev.grade}등급 · {e(ev.when)} · {link}</li>")
         parts.append("</ul></div>")
     parts.append("<h2>Liner API 호출 원장</h2><table><tr><th>endpoint</th><th>유형</th><th>내용</th><th>결과</th><th>비용</th><th>requestId</th></tr>")
     for c in ledger.records:

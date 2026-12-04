@@ -1,20 +1,20 @@
 {
- "requestId": "243e2113-c7e1-45b8-aa30-769f6d054038",
+ "requestId": "3c450796-6c45-418c-b29b-acdac24a284f",
  "results": [
   {
    "title": "데이터 3법",
-   "url": "https://m.korea.kr/special/policyCurationView.do?newsId=148867915",
-   "hostname": "m.korea.kr",
-   "faviconUrl": "https://www.google.com/s2/favicons?domain=m.korea.kr&sz=128",
-   "description": "데이터 3법 개정안은 2020년 1월 9일 국회 본회의를 통과했다. 법률 개정안 주요내용. - 데이터 이용 활성화를 위한 가명정보 개념 도입- 관련 법률의 ...",
-   "date": "2020-01-09"
+   "url": "https://www.korea.kr/special/policyCurationView.do?newsId=148867915",
+   "hostname": "korea.kr",
+   "faviconUrl": "https://www.google.com/s2/favicons?domain=korea.kr&sz=128",
+   "description": "데이터 3법 개정안은 2020년 1월 9일 국회 본회의를 통과했다. 법률 개정안 주요내용. - 데이터 이용 활성화를 위한 가명정보 개념 도입- 관련 법률의 유사·중복 규정을 ...",
+   "date": null
   },
   {
    "title": "개정 데이터 3법 시행일 안내 - Kim & Chang",
    "url": "https://www.kimchang.com/ko/insights/detail.kc?sch_section=4&idx=20884",
    "hostname": "kimchang.com",
    "faviconUrl": "https://www.google.com/s2/favicons?domain=kimchang.com&sz=128",
-   "description": "그에 따라 개정법은 공포 후 6개월이 경과한 날인 2020. 8. 5. 시행될 예정입니다(단, 개정 신용정보법 중 일부 규정들은 위 일자에 시행되지 않고, 공포 후 1년 ...",
+   "description": "구체적으로, 정부는 (1) 금년 2월까지 시행령 개정안을 마련하고, (2) 3월까지 고시 등 행정규칙 개정안을 마련하며, (3) 법 시행 시점에 각 분야별 가이드라인과 해설서 ...",
    "date": null
   },
   {
@@ -26,44 +26,44 @@
    "date": "2020-02-24"
   },
   {
-   "title": "데이터 3법이란? 데이터 3법 주요 개정 내용",
-   "url": "https://m.blog.naver.com/highwaypat/221768003745",
+   "title": "[특집] '데이터 3법'이 무엇? 발의 배경 및 주요 내용",
+   "url": "https://m.blog.naver.com/skinfosec2000/221849546782",
    "hostname": "m.blog.naver.com",
    "faviconUrl": "https://www.google.com/s2/favicons?domain=m.blog.naver.com&sz=128",
-   "description": "데이터 이용을 활성화하는 '개인정보 보호법', '정보통신망 이용촉진 및 ... 안전조치 의무의 내용을 구체적으로 규정하고, 과징금을 도입하여 개인 ...",
-   "date": "2020-01-12"
+   "description": "지난 '18년 11월, 국회의 개정안 발의 내용에 따르면 데이터 3법은 2가지 목적에 따라 개정되었습니다. 바로 '데이터 이용에 따른 규제 혁신'과 '개인정보 ...",
+   "date": "2020-03-12"
   },
   {
    "title": "데이터 3법 시행령 개정안 입법예고",
    "url": "https://www.fsc.go.kr/no010101/74238?srchCtgry=&curPage=15&srchKey=all&srchText=%EC%A4%91%EA%B0%9C&srchBeginDt=&srchEndDt=",
    "hostname": "fsc.go.kr",
    "faviconUrl": "https://www.google.com/s2/favicons?domain=fsc.go.kr&sz=128",
-   "description": "안전한 데이터 결합 절차 마련, 가명정보 안전성 강화,. 개인정보 관련 시행령 일원화, 금융분야 마이데이터 산업 육성 등 -.",
+   "description": "시행령 개정안의 주요 내용은 다음과 같다. ○ 데이터 3법 개정으로 온라인 상의 개인정보 보호를 규율하던 정보통신망법의 개인정보 보호",
    "date": "2020-03-30"
   },
   {
-   "title": "데이터 3법",
-   "url": "https://namu.wiki/w/%EB%8D%B0%EC%9D%B4%ED%84%B0%203%EB%B2%95",
-   "hostname": "namu.wiki",
-   "faviconUrl": "https://www.google.com/s2/favicons?domain=namu.wiki&sz=128",
-   "description": "1. 개요2. 특징3. 기대효과4. 문제점5. 문제의 의문점6. 해결방안7. 미국 법안 예시. 1. 개요[편집]. 데이터 3법 신용정보법 개정안은 상업 통계 작성, 연구, ...",
-   "date": null
+   "title": "개정 데이터 3법 2020. 8. 5. 시행",
+   "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=160382",
+   "hostname": "lawtimes.co.kr",
+   "faviconUrl": "https://www.google.com/s2/favicons?domain=lawtimes.co.kr&sz=128",
+   "description": "개정 데이터3법은 흩어져 있던 개인정보 관련 규정을 정비하고 가명정보 개념을 도입하여 빅데이터시대 정보활용도를 제고하는 것을 주 내용으로 하고 ...",
+   "date": "2020-03-20"
   },
   {
-   "title": "데이터 3법 시행 2개월...'마이데이터' 확대하고 '가명ㆍ익명 정보'활용 ...",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=132650",
-   "hostname": "aitimes.com",
-   "faviconUrl": "https://www.google.com/s2/favicons?domain=aitimes.com&sz=128",
-   "description": "데이터 3법은 기존 불필요한 규제를 제거하고 개인ㆍ기업의 정보 활용 폭을 넓혀 신산업 연구개발(R&D)을 비교적 활발히 할 수 있도록 했다는 점에 의의가 ...",
-   "date": "2020-10-07"
+   "title": "데이터3법 개정안 입법예고...8월5일 시행",
+   "url": "https://www.asiae.co.kr/article/2020033016021765051",
+   "hostname": "asiae.co.kr",
+   "faviconUrl": "https://www.google.com/s2/favicons?domain=asiae.co.kr&sz=128",
+   "description": "이번 시행령 개정안의 입법예고 기간은 오는 31일부터 5월 11일까지다. 관계기관 협의, 규제 및 법제처 심사, 국무회의 등을 거쳐 8월 5일 공포?시행된다.",
+   "date": "2020-03-30"
   },
   {
-   "title": "'데이터 3법' 마침내 시행...동의없는 개인정보 이용·가명정보 결합 방법은",
-   "url": "https://byline.network/2020/08/4-70/",
-   "hostname": "byline.network",
-   "faviconUrl": "https://www.google.com/s2/favicons?domain=byline.network&sz=128",
-   "description": "'데이터 3법'으로 불리는 개정 개인정보보호법, 신용정보법, 정보통신망법이 5일 본격 시행된다. 데이터 3법의 핵심인 개인정보보호법에 가명정보 개념을 ...",
-   "date": "2020-08-05"
+   "title": "데이터 3법 개정안, 8월 시행되는데...개인정보 처리 무엇이 달라지나",
+   "url": "https://www.greened.kr/news/articleView.html?idxno=244390",
+   "hostname": "greened.kr",
+   "faviconUrl": "https://www.google.com/s2/favicons?domain=greened.kr&sz=128",
+   "description": "데이터 3법이 오는 8월5일부터 시행되고, 3법 개정안 시행일정(8월5일)에 앞서 입법예고, 규제심사 등의 일정을 고려한 시점이다.",
+   "date": "2020-03-29"
   }
  ],
  "totalCount": 8

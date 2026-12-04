@@ -24,7 +24,7 @@ COLORS = {"VALID": "green", "CHANGED": "dark_orange", "UNVERIFIED": "grey62"}
 def run(
     document: Path = typer.Argument(..., help="검수할 문서 (.md .txt .pdf)"),
     out: Path = typer.Option(Path("outputs"), "--out", help="결과 폴더"),
-    as_of: str = typer.Option("", "--as-of", help="검수 기준일 YYYY-MM-DD (기본 오늘, 오프라인 재현은 2026-11-24)"),
+    as_of: str = typer.Option("", "--as-of", help=f"검수 기준일 YYYY-MM-DD (기본 오늘, 오프라인 재현은 {config.RECORDED_AS_OF})"),
     lang: str = typer.Option("ko", "--lang", help="검색 언어"),
     max_claims: int = typer.Option(40, "--max-claims", help="검증 건수 상한(비용·시간)"),
     max_results: int = typer.Option(8, "--max-results", help="Claim 당 검색 결과 수 (1~20)"),

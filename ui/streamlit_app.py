@@ -37,7 +37,7 @@ def card(r: ClaimResult) -> str:
         name = escape(e.title or e.hostname)
         if e.url.startswith(("https://", "http://")):
             name = f"<a href='{escape(e.url, quote=True)}' target='_blank' rel='noopener'>{name}</a>"
-        sources += f"<li>{name} · {escape(e.published_date or '발행일 없음')} · {e.grade}등급</li>"
+        sources += f"<li>{name} · {escape(e.when)} · {e.grade}등급</li>"
     return (f"<div style='border:1px solid rgba(128,128,128,.28);border-left:5px solid {COLOR[r.verdict]};border-radius:12px;padding:14px 18px;word-break:keep-all;overflow-wrap:anywhere'>"
             f"<div style='font-size:14px;margin-bottom:8px'><b style='color:{COLOR[r.verdict]}'>{label}</b> · {TYPE_KO[r.claim_type]} · {r.page}쪽 · 신뢰도 {r.confidence:.2f}</div>"
             f"{body}<div style='font-size:14px;opacity:.8;margin-top:8px'>{escape(r.reason)}</div>"

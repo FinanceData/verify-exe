@@ -144,6 +144,13 @@ def verify_claim(client: LinerClient, claim: Claim, *, as_of: str, doc_date: Opt
     cited_ids = [i for i in out.get("evidence_ids") or [] if i in by_id]
     cited = [by_id[i] for i in cited_ids]
     as_of_d = rules.parse_date(as_of) or date.today()
+    in_text = out.get("dated_in_text")
+    for e in cited:
+        written = str(in_text.get(e.evidence_id) or "") if isinstance(in_text, dict) else ""
+        when = rules.parse_date(written)
+        # LLM 이 지어낸 날짜를 막는다: 공식(A) 페이지 발췌에 글자 그대로 있고 미래가 아닐 때만 인정
+        if e.grade == "A" and not e.published_date and when and when <= as_of_d and written in e.snippet:
+            e.published_date, e.date_in_text = when.isoformat(), True
     conf = rules.confidence(cited, as_of_d)
     final, downgrade = rules.decide(verdict, cited, conf)
     reason = str(out.get("reason", "")).strip()

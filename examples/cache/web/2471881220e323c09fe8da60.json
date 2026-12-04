@@ -1,20 +1,12 @@
 {
- "requestId": "7b82a427-4088-4fd4-909e-70189bd8ff73",
+ "requestId": "52c8a356-6de0-4eb0-8d9d-be9b9c727f24",
  "results": [
   {
    "title": "| 한국은행 기준금리 추이(목록) | 통화정책방향 결정회의 일정 및 자료",
    "url": "https://www.bok.or.kr/portal/singl/baseRate/list.do?dataSeCd=01&menuNo=200643",
    "hostname": "bok.or.kr",
    "faviconUrl": "https://www.google.com/s2/favicons?domain=bok.or.kr&sz=128",
-   "description": "한국은행 기준금리 추이 ; 2023, 01월 13일, 3.50 ; 2022, 11월 24일, 3.25 ; 2022, 10월 12일, 3.00 ; 2022, 08월 25일, 2.50.",
-   "date": null
-  },
-  {
-   "title": "한국은행",
-   "url": "https://www.bok.or.kr/portal/main/main.do",
-   "hostname": "bok.or.kr",
-   "faviconUrl": "https://www.google.com/s2/favicons?domain=bok.or.kr&sz=128",
-   "description": "금융통화위원회는 다음 통화정책방향 결정시까지 한국은행 기준금리를 현 수준(3.00%)에서 유지하여 통화정책을 운용하기로 하였습니다. ... 향후 통화정책은 물가·경기 흐름 ...",
+   "description": "한국은행 기준금리 추이 ; 2026, 11월 26일, 3.25 ; 2026, 08월 27일, 3.00 ; 2026, 07월 16일, 2.75 ; 2025, 05월 29일, 2.50.",
    "date": null
   },
   {
@@ -22,15 +14,15 @@
    "url": "https://kr.investing.com/economic-calendar/interest-rate-decision-473",
    "hostname": "kr.investing.com",
    "faviconUrl": "https://www.google.com/s2/favicons?domain=kr.investing.com&sz=128",
-   "description": "한국은행, 중동 불확실성 속 기준금리 동결 · Ambar Warrick. 2026년 5월 28일. 한국은행, 기준금리 연 2.50% 3연속 동결…집값·환율 부담. 알파경제 alphabiz. 2025년 10월 ...",
+   "description": "한국은행, 중동 불확실성 속 기준금리 동결 · Ambar Warrick. 2026년 5월 28일. 한국은행, 기준금리를 2년 만에 최고 수준으로 인상 · Ambar Warrick. 2026년 11월 26일.",
    "date": null
   },
   {
-   "title": "[속보] 한은, 기준금리 2연속 인상…연 2.75%→3.00%｜3년 7개월 만에 첫 ' ...",
-   "url": "https://www.youtube.com/watch?v=ZziN6wXC7W0",
-   "hostname": "youtube.com",
-   "faviconUrl": "https://www.google.com/s2/favicons?domain=youtube.com&sz=128",
-   "description": "한국은행이 기준금리를 연 3%로 인상했습니다. 한은 금융 ... 결정으로 보입니다. 아울러, 한은은 올해 실질 국내총생산 성장률 전망치 ...",
+   "title": "한국은행",
+   "url": "https://www.bok.or.kr/portal/main/main.do",
+   "hostname": "bok.or.kr",
+   "faviconUrl": "https://www.google.com/s2/favicons?domain=bok.or.kr&sz=128",
+   "description": "금융통화위원회는 다음 통화정책방향 결정시까지 한국은행 기준금리를 3.00%에서 ... 최근 원화는 반도체 수출 호조, 선제적 금리인상 등에 힘입어 주요국 통화에 ...",
    "date": null
   },
   {
@@ -42,15 +34,15 @@
    "date": null
   },
   {
-   "title": "한국은행, 3연속 기준금리 인상?...오늘 오전 결정",
-   "url": "https://www.ytn.co.kr/_ln/0102_202610220032581479",
-   "hostname": "ytn.co.kr",
-   "faviconUrl": "https://www.google.com/s2/favicons?domain=ytn.co.kr&sz=128",
-   "description": "한국은행 금융통화위원회가 오늘(22일) 오전 통화정책방향 회의에서 기준금리 조정 여부를 결정합니다.현재 기준금리는 연 3%로, 앞서 한은은 두 차례 ...",
-   "date": "2026-10-22"
+   "title": "기준금리",
+   "url": "https://namu.wiki/w/%EA%B8%B0%EC%A4%80%EA%B8%88%EB%A6%AC",
+   "hostname": "namu.wiki",
+   "faviconUrl": "https://www.google.com/s2/favicons?domain=namu.wiki&sz=128",
+   "description": "2022/08/25 (한국은행) 한국은행이 0.25%p 인상을 결정해 한국의 기준금리는 2.5%가 되었다. 22년 한국의 기준금리 결정 시기가 2회 남았기 때문에 연말 ...",
+   "date": "2026-11-26"
   },
   {
-   "title": "한국은행 기준금리 8월 발표 일정, 예상은? 발표일 및 시간 총 정리",
+   "title": "한국은행 기준금리 8월 발표 일정, 예상은? 발표일 및 시간 총 정리 - 네이버 블로그",
    "url": "https://m.blog.naver.com/nodae321/224379822790",
    "hostname": "m.blog.naver.com",
    "faviconUrl": "https://www.google.com/s2/favicons?domain=m.blog.naver.com&sz=128",
@@ -58,12 +50,20 @@
    "date": "2026-08-15"
   },
   {
-   "title": "기준금리",
-   "url": "https://namu.wiki/w/%EA%B8%B0%EC%A4%80%EA%B8%88%EB%A6%AC",
-   "hostname": "namu.wiki",
-   "faviconUrl": "https://www.google.com/s2/favicons?domain=namu.wiki&sz=128",
-   "description": "2022/08/25 (한국은행) 한국은행이 0.25%p 인상을 결정해 한국의 기준금리는 2.5%가 되었다. 22년 한국의 기준금리 결정 시기가 2회 남았기 때문에 연말 ...",
-   "date": "2026-10-31"
+   "title": "한국 이자율",
+   "url": "https://ko.tradingeconomics.com/south-korea/interest-rate",
+   "hostname": "ko.tradingeconomics.com",
+   "faviconUrl": "https://www.google.com/s2/favicons?domain=ko.tradingeconomics.com&sz=128",
+   "description": "한국은행(BoK)은 2026년 10월 회의에서 기준금리를 3.00%로 동결했으며, 이는 예상과 일치하며 인플레이션 위험을 해결하기 위해 7월과 8월에 연속으로 25bp 인상한 후 ...",
+   "date": null
+  },
+  {
+   "title": "| 한국은행 기준금리 추이 | 통화정책방향 결정회의 일정 및 자료",
+   "url": "https://www.bok.or.kr/portal/main/contents.do?menuNo=200643",
+   "hostname": "bok.or.kr",
+   "faviconUrl": "https://www.google.com/s2/favicons?domain=bok.or.kr&sz=128",
+   "description": "한국은행 기준금리 변동추이 ; 2015, 03월 12일, 1.75 ; 2014, 10월 15일, 2.00 ; 2014, 08월 14일, 2.25 ; 2013, 05월 09일, 2.50.",
+   "date": null
   }
  ],
  "totalCount": 8

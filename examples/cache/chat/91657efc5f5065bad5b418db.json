@@ -1,0 +1,33 @@
+{
+ "id": "chatcmpl-263fdee733784b4f9b63aabbaa2ec4c4",
+ "object": "chat.completion",
+ "created": 1796375487,
+ "model": "gpt-6.1-sol",
+ "choices": [
+  {
+   "index": 0,
+   "message": {
+    "role": "assistant",
+    "content": "{\"verdict\":\"UNVERIFIED\",\"change_kind\":null,\"confidence\":0.99,\"current_value\":\"\",\"proposed_text\":\"\",\"reason\":\"제공된 발췌에는 코딩 벤치마크의 순위나 평가 결과가 없습니다. 릴리스 및 후속 모델 관련 정보만으로는 Claude 3.5 Sonnet이 현재 1위인지, 다른 모델로 바뀌었는지 확인할 수 없습니다.\",\"evidence_ids\":[],\"dated_in_text\":{}}"
+   },
+   "finish_reason": "stop"
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 1741,
+  "completion_tokens": 110,
+  "total_tokens": 1851,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 1738,
+   "cache_write_tokens_details": {
+    "ttl_5m_tokens": 0,
+    "ttl_1h_tokens": 0,
+    "ttl_30m_tokens": 1738
+   }
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ }
+}

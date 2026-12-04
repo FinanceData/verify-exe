@@ -1,0 +1,33 @@
+{
+ "id": "chatcmpl-f25d4a5df99047e3aecbee3f7a0ee6fd",
+ "object": "chat.completion",
+ "created": 1796375493,
+ "model": "gpt-6.1-sol",
+ "choices": [
+  {
+   "index": 0,
+   "message": {
+    "role": "assistant",
+    "content": "{\"verdict\":\"UNVERIFIED\",\"change_kind\":null,\"confidence\":0.94,\"current_value\":\"\",\"proposed_text\":\"\",\"reason\":\"공식 출처 E1과 E5의 발췌에는 2020년 8월 5일 시행을 확인하는 내용이 없습니다. E3과 E8은 해당 날짜를 시행 예정일로 제시하지만, 실제 시행되었다는 원문 내용을 확인하기에는 근거가 부족합니다.\",\"evidence_ids\":[\"E1\",\"E5\",\"E3\",\"E8\"],\"dated_in_text\":{}}"
+   },
+   "finish_reason": "stop"
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 1852,
+  "completion_tokens": 125,
+  "total_tokens": 1977,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 1849,
+   "cache_write_tokens_details": {
+    "ttl_5m_tokens": 0,
+    "ttl_1h_tokens": 0,
+    "ttl_30m_tokens": 1849
+   }
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ }
+}

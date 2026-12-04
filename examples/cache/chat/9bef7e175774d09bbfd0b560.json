@@ -1,0 +1,33 @@
+{
+ "id": "chatcmpl-3b5c504241024ce88f117e136fcdc2ef",
+ "object": "chat.completion",
+ "created": 1796375495,
+ "model": "gpt-6.1-sol",
+ "choices": [
+  {
+   "index": 0,
+   "message": {
+    "role": "assistant",
+    "content": "{\"verdict\":\"CHANGED\",\"change_kind\":\"superseded\",\"confidence\":0.8,\"current_value\":\"GPT-6.2 Astra 및 GPT-6.2 Sol(API)\",\"proposed_text\":\"현재 OpenAI의 최신 모델로는 GPT-6.2 Astra와 GPT-6.2 Sol이 있습니다(2026년 11월 18일 API 출시 기준).\",\"reason\":\"E8은 GPT-6.2 Astra와 GPT-6.2 Sol의 2026년 11월 18일 API 출시를 명시하므로 GPT-4 Turbo가 최신이라는 설명은 구판이다. 다만 E8은 D등급 출처이며, 발췌만으로 최상위 모델의 단일 순위나 컨텍스트 크기는 확인할 수 없다.\",\"evidence_ids\":[\"E8\"],\"dated_in_text\":{}}"
+   },
+   "finish_reason": "stop"
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 1687,
+  "completion_tokens": 478,
+  "total_tokens": 2165,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 1684,
+   "cache_write_tokens_details": {
+    "ttl_5m_tokens": 0,
+    "ttl_1h_tokens": 0,
+    "ttl_30m_tokens": 1684
+   }
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 287
+  }
+ }
+}

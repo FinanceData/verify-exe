@@ -1,69 +1,69 @@
 {
- "requestId": "ee552cd5-54eb-484d-8614-df0465d97d6b",
+ "requestId": "9f584ca5-5f86-46e5-a803-d72cd79cc9cd",
  "results": [
   {
-   "title": "16 Newest Claude Features of 2026: From Chatbot to AI Assistant! ...",
-   "url": "https://www.youtube.com/watch?v=G1EJfOmaJZI",
-   "hostname": "youtube.com",
-   "faviconUrl": "https://www.google.com/s2/favicons?domain=youtube.com&sz=128",
-   "description": "감독_김보연 #생성형AI출판콘텐츠작가_김보연 2026 클로드(Claude) 최신 기능 16가지 총정리｜챗봇을 넘어 나만의 AI 비서로! 클로드(Claude) ...",
+   "title": "릴리스 노트 | Anthropic 지원 센터",
+   "url": "https://support.claude.com/ko/articles/12138966-%EB%A6%B4%EB%A6%AC%EC%8A%A4-%EB%85%B8%ED%8A%B8",
+   "hostname": "support.claude.com",
+   "faviconUrl": "https://www.google.com/s2/favicons?domain=support.claude.com&sz=128",
+   "description": "2026년 11월 12일. 회의에 Claude 추가. Claude Meetings는 Claude 및 Claude Desktop의 Team 및 Enterprise 요금제에서 베타 버전으로 출시되고 있습니다 ...",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "The Complete Guide to Every Claude Update in Q1 2026 (Tested by Two AI Builders)",
+   "url": "https://aimaker.substack.com/p/anthropic-claude-updates-q1-2026-guide",
+   "hostname": "aimaker.substack.com",
+   "faviconUrl": "https://www.google.com/s2/favicons?domain=aimaker.substack.com&sz=128",
+   "description": "Cowork, Opus 4.6, Skills 2.0, Dispatch, 1M tokens and 30 more Claude updates. Two builders tested them all. Here's what actually matters for ...",
    "date": null
   },
   {
-   "title": "클로드 ai 사용법 2026년 최신판 챗GPT와 차별화되는 5가지 핵심 기능",
-   "url": "https://m.blog.naver.com/solution-note/224273760988?targetKeyword=%ED%81%B4%EB%A1%9C%EB%93%9Cai",
-   "hostname": "m.blog.naver.com",
-   "faviconUrl": "https://www.google.com/s2/favicons?domain=m.blog.naver.com&sz=128",
-   "description": "특화 기능. 아티팩트(실시간 시각화). 멀티모달(DALL-E 등) 및 GPTs ; 데이터 보안. 기업용 보안 및 안전성 중심. 사용자 편의성 및 확장성 위주 ; 권장 ...",
-   "date": "2026-05-03"
-  },
-  {
-   "title": "[2026년 최신·완전판] 중학생도 이해하는! Claude 활용 가이드",
-   "url": "https://note.com/howtoclaude/n/n275d3416b486?hl=ko",
-   "hostname": "note.com",
-   "faviconUrl": "https://www.google.com/s2/favicons?domain=note.com&sz=128",
-   "description": "일반적인 Claude는 채팅으로 대화하는 것만 가능합니다. 하지만 MCP를 사용하면 Claude가 직접 Google 캘린더에 일정을 추가하거나, Notion 페이지를 ...",
-   "date": "2026-03-28"
+   "title": "Claude Updates by Anthropic - December 2026",
+   "url": "https://releasebot.io/updates/anthropic/claude",
+   "hostname": "releasebot.io",
+   "faviconUrl": "https://www.google.com/s2/favicons?domain=releasebot.io&sz=128",
+   "description": "Claude Updates & Release Notes · November 30, 2026 · Claude projects are now in beta on Team and Enterprise plans · Verified U.S. public sector ...",
+   "date": "2026-12-01"
   },
   {
    "title": "Claude Platform 릴리스 노트",
    "url": "https://platform.claude.com/docs/ko/release-notes/overview",
    "hostname": "platform.claude.com",
    "faviconUrl": "https://www.google.com/s2/favicons?domain=platform.claude.com&sz=128",
-   "description": "2026년 4월 30일에 Claude Sonnet 4.5 및 Claude Sonnet 4의 1M 토큰 “context ... API에 웹 검색 도구를 출시하여, Claude가 웹에서 최신 정보에 액세스할 수 있습니다.",
+   "description": "2026년 12월 3일. Terraform 프로바이더를 베타로 출시하여 Claude Platform 리소스를 코드로 관리할 수 있게 되었습니다. 이 프로바이더는 워크스페이스, ...",
    "date": null
   },
   {
-   "title": "2026년 11월 1일 Claude Code 잘 활용하기",
-   "url": "https://www.youtube.com/watch?v=5Xjdrp_QJn0",
-   "hostname": "youtube.com",
-   "faviconUrl": "https://www.google.com/s2/favicons?domain=youtube.com&sz=128",
-   "description": "... 기능들을 소개하는 세미나 영상입니다. #claudecode #클로드코드 # ... 2026년 최신 클로드 올인원 무료 강의 (코워크, 코드, 디자인, 챗).",
-   "date": null
+   "title": "2026년 최고의 AI 클로드(Claude)를 절반 가격에 쓰는 법 - 네이버 블로그",
+   "url": "https://m.blog.naver.com/anne7715/224245176498",
+   "hostname": "m.blog.naver.com",
+   "faviconUrl": "https://www.google.com/s2/favicons?domain=m.blog.naver.com&sz=128",
+   "description": "✓ 공식 구독 대비 약 70% 저렴하게 Claude 4.6 프로 기능 전부 이용. ✓ 한국어·코딩·대용량 문서 처리 — 세 가지 모두 업계 최고 수준. ✓ Claude ...",
+   "date": "2026-04-08"
   },
   {
-   "title": "클로드(Claude) 2026 초보자 가이드! 챗GPT 뛰어넘는 무료 플랜 핵심 기능 ...",
-   "url": "https://likeshow.tistory.com/314",
-   "hostname": "likeshow.tistory.com",
-   "faviconUrl": "https://www.google.com/s2/favicons?domain=likeshow.tistory.com&sz=128",
-   "description": "클로드(Claude) 2026 초보자 가이드! 챗GPT 뛰어넘는 무료 플랜 핵심 기능 7가지 · 1. 클로드 기본 설정 및 개인 맞춤 설정 (소크라테스 모드) · 2. 웹 검색 ...",
-   "date": "2026-08-19"
+   "title": "Claude by Anthropic in 2026: what it is, history, models, features, pricing and limitations",
+   "url": "https://itsoftware.com.co/content/claude-by-anthropic-2026-what-it-is-history-models-features-pricing-limitations/",
+   "hostname": "itsoftware.com.co",
+   "faviconUrl": "https://www.google.com/s2/favicons?domain=itsoftware.com.co&sz=128",
+   "description": "Quick answer: Claude is Anthropic's family of AI models, known for its reasoning capabilities and safety focus. In 2026 it offers different ...",
+   "date": "2026-11-07"
   },
   {
-   "title": "[2026 최신] Claude 신기능 총정리 — 코딩 몰라도, 무료 버전으로도 여기 ...",
-   "url": "https://ideas42422.tistory.com/21",
-   "hostname": "ideas42422.tistory.com",
-   "faviconUrl": "https://www.google.com/s2/favicons?domain=ideas42422.tistory.com&sz=128",
-   "description": "Claude 신기능 2026 총정리. 코딩 몰라도 쓸 수 있는 인라인 시각화·파일 생성·Artifacts 기능만 골라서 직장인·블로거 실전 활용법으로 풀었습니다.",
+   "title": "When Was Claude Released? Every Claude Release Date, 2023 to 2026",
+   "url": "https://www.taskade.com/blog/claude-release-dates",
+   "hostname": "taskade.com",
+   "faviconUrl": "https://www.google.com/s2/favicons?domain=taskade.com&sz=128",
+   "description": "The newest Claude models, Claude Fable 5.2 and Mythos 5.2, came out on November 9, 2026, and between those two dates Anthropic shipped a new ...",
+   "date": "2026-09-29"
+  },
+  {
+   "title": "Everything Claude Has Shipped in 2026. And How to Actually Use It",
+   "url": "https://www.the-ai-corner.com/p/everything-claude-shipped-2026-complete-guide",
+   "hostname": "the-ai-corner.com",
+   "faviconUrl": "https://www.google.com/s2/favicons?domain=the-ai-corner.com&sz=128",
+   "description": "Claude Sonnet 4.6 launched February 17, 2026. The default model for Free and Pro plans. 1M context window, 30-50% faster than Sonnet 4.5, ...",
    "date": "2026-03-28"
-  },
-  {
-   "title": "[Claude] 2026년 Claude(클로드) 모델 비교 - Opus, Sonnet, Haiku 특징 정리",
-   "url": "https://leevigong.tistory.com/30",
-   "hostname": "leevigong.tistory.com",
-   "faviconUrl": "https://www.google.com/s2/favicons?domain=leevigong.tistory.com&sz=128",
-   "description": "Opus 4.6 · 출시일: 2026년 2월 5일 · 컨텍스트 윈도우: 1,000,000 토큰 (1M) - 약 75만 단어 · 최대 출력: 128K 토큰 · 사용 조건: Pro($20/월) 이상 구독 ...",
-   "date": "2026-03-19"
   }
  ],
  "totalCount": 8
