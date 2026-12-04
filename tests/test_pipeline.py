@@ -119,6 +119,18 @@ def test_offline_cache_mode(tmp_path):
     assert res.report.summary.total >= 10
 
 
+def test_bundled_replay_any_day_without_network(tmp_path):
+    """동봉한 기록 재현은 날짜·키·인터넷과 무관하게 같은 결과여야 한다 (현장 시연 대비)."""
+    def no_network(url):
+        raise AssertionError("오프라인 재현이 인터넷에 접속함")
+
+    res = run(SAMPLE, Options(out=tmp_path / "out", offline_cache=True),
+              settings=config.Settings(api_key="", cache_dir=tmp_path / "empty"), url_checker=no_network)
+    s = res.report.summary
+    assert (s.changed, s.valid, s.unverified) == (3, 0, 7) and s.api_calls == 0
+    assert res.report.doc.as_of == "2026-11-24"
+
+
 def test_unauthorized_aborts(tmp_path):  # TC-09 류
     from app.liner import LinerAuthError
     with pytest.raises(LinerAuthError):

@@ -90,7 +90,7 @@ if start:
             log_box.markdown(data["msg"])
 
     try:
-        res = run(doc_path, Options(out=ROOT / "outputs", as_of=as_of.isoformat(), max_claims=int(max_claims),
+        res = run(doc_path, Options(out=ROOT / "outputs", as_of="" if offline else as_of.isoformat(), max_claims=int(max_claims),
                                     knowledge=knowledge, scholar=scholar, offline_cache=offline),
                   on_event=on_event, settings=settings)
     except LinerAuthError as exc:

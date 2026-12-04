@@ -1,4 +1,4 @@
-"""제출용 소스 zip 생성 — python scripts/package.py → dist/verify-exe-source.zip
+"""제출용 소스 zip 생성 — uv run python scripts/package.py → dist/verify-exe-source.zip
 
 .env·가상환경·캐시·실행 산출물·영상 중간 파일은 빼고, .env 의 키 문자열이 어떤 파일에도 없을 때만 만든다.
 """

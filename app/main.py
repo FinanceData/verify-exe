@@ -1,8 +1,7 @@
-"""CLI 엔트리 — python -m app.main run <문서> [옵션]"""
+"""CLI 엔트리 — uv run python -m app.main run <문서> [옵션]"""
 from __future__ import annotations
 
 import sys
-from datetime import date
 from pathlib import Path
 
 import typer
@@ -24,7 +23,7 @@ COLORS = {"VALID": "green", "CHANGED": "dark_orange", "UNVERIFIED": "grey62"}
 def run(
     document: Path = typer.Argument(..., help="검수할 문서 (.md .txt .pdf)"),
     out: Path = typer.Option(Path("outputs"), "--out", help="결과 폴더"),
-    as_of: str = typer.Option(date.today().isoformat(), "--as-of", help="검수 기준일 (YYYY-MM-DD)"),
+    as_of: str = typer.Option("", "--as-of", help="검수 기준일 YYYY-MM-DD (기본 오늘, 오프라인 재현은 2026-11-24)"),
     lang: str = typer.Option("ko", "--lang", help="검색 언어"),
     max_claims: int = typer.Option(40, "--max-claims", help="검증 건수 상한(비용·시간)"),
     max_results: int = typer.Option(8, "--max-results", help="Claim 당 검색 결과 수 (1~20)"),
@@ -39,8 +38,6 @@ def run(
     settings = config.Settings.from_env()
     if model:
         settings.model = model
-    if offline_cache and not any(settings.cache_dir.rglob("*.json")):
-        settings.cache_dir = config.ROOT / "examples" / "cache"  # 동봉된 실측 응답(2026-11-24)으로 재현
     if not settings.api_key and not offline_cache:
         console.print(f"[red]{config.MISSING_KEY_MESSAGE}[/red]")
         raise typer.Exit(1)

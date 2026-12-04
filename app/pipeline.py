@@ -5,7 +5,7 @@ import queue
 import threading
 import time
 from concurrent.futures import FIRST_COMPLETED, ThreadPoolExecutor, wait
-from dataclasses import dataclass, field
+from dataclasses import dataclass
 from datetime import date, datetime
 from pathlib import Path
 from typing import Callable, Optional
@@ -26,7 +26,7 @@ Event = Callable[[str, dict], None]
 @dataclass
 class Options:
     out: Path = Path("outputs")
-    as_of: str = field(default_factory=lambda: date.today().isoformat())
+    as_of: str = ""  # 비우면 오늘 (오프라인 재현이면 기록한 날)
     lang: str = "ko"
     max_claims: int = 40
     max_results: int = 8
@@ -73,6 +73,7 @@ def run(path: str | Path, opts: Options, *, on_event: Optional[Event] = None,
 
     t0 = time.time()
     settings = settings or config.Settings.from_env()
+    as_of = opts.as_of or (config.RECORDED_AS_OF if opts.offline_cache else date.today().isoformat())
 
     def on_call(rec: CallRecord, total: float) -> None:
         tag = "cache" if rec.cached else "live"
@@ -97,10 +98,10 @@ def run(path: str | Path, opts: Options, *, on_event: Optional[Event] = None,
 
         # S2
         say("stage", "S2 검증 대상 추출·분류", stage=2)
-        claims, doc_date, dropped = extract_claims(client, blocks, as_of=opts.as_of, max_claims=opts.max_claims)
+        claims, doc_date, dropped = extract_claims(client, blocks, as_of=as_of, max_claims=opts.max_claims)
         say("claims", f"검증 대상 {len(claims)}건 (문서 기준일 {doc_date or '미기재'})",
             claims=[c.model_dump() for c in claims])
-        doc = DocInfo(doc_id=Path(path).stem, title=title, as_of=opts.as_of, doc_date=doc_date, pages=pages)
+        doc = DocInfo(doc_id=Path(path).stem, title=title, as_of=as_of, doc_date=doc_date, pages=pages)
         out_dir = Path(opts.out) / doc.doc_id
 
         if opts.dry_run:
@@ -114,9 +115,9 @@ def run(path: str | Path, opts: Options, *, on_event: Optional[Event] = None,
         aborted = ""
 
         def work(c):
-            r = verify_claim(client, c, as_of=opts.as_of, doc_date=doc_date, lang=opts.lang,
+            r = verify_claim(client, c, as_of=as_of, doc_date=doc_date, lang=opts.lang,
                              max_results=opts.max_results, allow_knowledge=opts.knowledge,
-                             allow_scholar=opts.scholar, url_checker=url_checker)
+                             allow_scholar=opts.scholar, url_checker=lambda u: client.check_url(u, url_checker))
             say("verdict", f"{r.claim_id} {r.verdict} ({r.confidence:.2f}) {r.text[:40]}", result=r.model_dump())
             return r
 

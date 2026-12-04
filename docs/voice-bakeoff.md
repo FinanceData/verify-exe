@@ -40,4 +40,4 @@ GPT-Audio(marin)는 첫 단어("저는")를 빼고 읽어서 대본 충실도에
 - **배경음**: Liner Gateway 의 `google/lyria-3-clip-preview` 로 만든 23초 클립을 크로스페이드로 이어 붙이고,
   말할 때 내려가도록(sidechain) 섞은 뒤 -16 LUFS 로 맞췄습니다. 배경음은 음성보다 약 11 dB 낮습니다.
 
-다른 목소리로 바꾸려면: `VOICE_MODEL=... VOICE=... VOICE_STYLE=... python demo/narration.py` 후 `python demo/render.py`.
+다른 목소리로 바꾸려면: `VOICE_MODEL=... VOICE=... VOICE_STYLE=... uv run python demo/narration.py` 후 `uv run --group media python demo/render.py`.

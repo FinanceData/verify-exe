@@ -103,6 +103,8 @@ class LinerClient:
 
     def _cache_get(self, kind: str, key: dict) -> Optional[dict]:
         p = self._cache_path(kind, key)
+        if not p.exists() and self.offline_cache:
+            p = config.RECORDED_CACHE / kind / p.name
         if not p.exists():
             return None
         if not self.offline_cache and time.time() - p.stat().st_mtime > self.ttl:
@@ -113,6 +115,15 @@ class LinerClient:
         p = self._cache_path(kind, key)
         p.parent.mkdir(parents=True, exist_ok=True)
         p.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
+
+    def check_url(self, url: str, checker: Callable) -> tuple[Optional[int], str]:
+        """링크 상태를 확인하고 기록한다. 오프라인 재현에서는 인터넷에 접속하지 않고 기록만 읽는다."""
+        if self.offline_cache:
+            rec = self._cache_get("url", {"url": url})
+            return (rec["status"], rec["detail"]) if rec else (None, "오프라인 — 저장된 링크 확인 기록 없음")
+        status, detail = checker(url)
+        self._cache_put("url", {"url": url}, {"status": status, "detail": detail})
+        return status, detail
 
     # ── HTTP + 재시도 ────────────────────────────────────────────────────
     def _request(self, method: str, path: str, *, headers: dict, body: Optional[dict] = None) -> dict:

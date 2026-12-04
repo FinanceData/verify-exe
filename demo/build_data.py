@@ -1,7 +1,7 @@
 """실행 결과(outputs/<doc>/evidence.json + run.log)를 데모 영상 데이터(demo/data.js)로 바꾼다.
 
 영상의 '실행 화면'·'결과'·'수정 제안' 장면은 이 데이터로만 그린다(정답 하드코딩 없음).
-사용: python demo/build_data.py outputs/mock_lecture_2024 [--source live|fixture]
+사용: uv run python demo/build_data.py outputs/mock_lecture_2024 [--source live|fixture]
 """
 from __future__ import annotations
 

@@ -12,27 +12,28 @@ Liner .EXE-THON 2026 예선 출품작 · 주제 "직접 겪은 업무 문제를 
 ## 실행 3단계
 
 ```powershell
-# 1) 설치 (Python 3.11+)
-python -m venv .venv; .\.venv\Scripts\Activate.ps1
-pip install -r requirements.txt
+# 1) 설치 — uv 가 Python 과 가상환경까지 준비합니다 (https://docs.astral.sh/uv/)
+uv sync
 
 # 2) API 키 — 코드에 적지 않고 .env 에서만 읽습니다 (심사 시 운영팀 키로 교체)
 copy .env.example .env      # 그리고 .env 의 LINER_API_KEY= 뒤에 키 입력
 
 # 3) 실행 — 가상 교안 24쪽 검수 → outputs/mock_lecture_2024/
-python -m app.main run samples/mock_lecture_2024.md
+uv run python -m app.main run samples/mock_lecture_2024.md
 ```
 
-macOS/Linux 는 `source .venv/bin/activate`, `cp .env.example .env` 로 바꾸면 됩니다.
+macOS/Linux 는 `cp .env.example .env` 로 바꾸면 됩니다. uv 없이 쓰려면 Python 3.11+ 가상환경에서 `pip install -r requirements.txt` 후 아래 명령의 `uv run` 을 빼고 실행하세요.
+
+의존성은 `pyproject.toml`·`uv.lock` 으로 관리합니다. 추가는 `uv add 패키지`, 그 뒤 `uv export --no-dev --no-hashes -o requirements.txt` 로 pip용 목록을 갱신합니다.
 
 | 다른 실행 방법 | 명령 |
 | --- | --- |
-| 웹 화면 (입력 → 진행 로그 → 결과 카드) | `streamlit run ui/streamlit_app.py` |
-| 키 없이 재현 (동봉한 2026-11-24 실측 응답으로) | `python -m app.main run samples/mock_lecture_2024.md --offline-cache` |
-| 저가 모드 (판정 모델 고정, 약 1/5 비용) | `python -m app.main run 문서.md --model openai/gpt-6-luna` |
-| Claim 미리보기만 (검색 비용 0) | `python -m app.main run 문서.pdf --dry-run` |
-| 잔액 확인 (무료 엔드포인트) | `python -m app.main balance` |
-| 테스트 (키 없이, 가짜 API) | `python -m pytest -q` |
+| 웹 화면 (입력 → 진행 로그 → 결과 카드) | `uv run streamlit run ui/streamlit_app.py` |
+| 키 없이 재현 (동봉한 2026-11-24 실측 응답으로) | `uv run python -m app.main run samples/mock_lecture_2024.md --offline-cache` |
+| 저가 모드 (판정 모델 고정, 약 1/5 비용) | `uv run python -m app.main run 문서.md --model openai/gpt-6-luna` |
+| Claim 미리보기만 (검색 비용 0) | `uv run python -m app.main run 문서.pdf --dry-run` |
+| 잔액 확인 (무료 엔드포인트) | `uv run python -m app.main balance` |
+| 테스트 (키 없이, 가짜 API) | `uv run pytest -q` |
 
 입력: `.md` `.txt` `.pdf`(텍스트 PDF). 주요 옵션: `--as-of 2026-11-24`(검수 기준일), `--max-claims 40`, `--no-knowledge`, `--no-scholar`, `--concurrency 4`.
 
@@ -153,7 +154,7 @@ verify-exe/
 ├─ ui/streamlit_app.py  # 웹 3화면
 ├─ samples/mock_lecture_2024.md   # 직접 만든 가상 교안
 ├─ examples/            # 2026-11-24 실측 결과 + 오프라인 재현용 응답 캐시
-├─ tests/               # 가짜 Liner API(httpx.MockTransport)로 16개 테스트
+├─ tests/               # 가짜 Liner API(httpx.MockTransport)로 18개 테스트
 ├─ scripts/check_samples.py       # 개인정보 패턴·금지어 스캔
 └─ demo/                # 데모 영상 생성기 (아래)
 ```
@@ -163,7 +164,7 @@ verify-exe/
 ## 데이터 규정 준수
 
 - 시연 문서는 **직접 만든 가상 교안**입니다. 회사 내부 문서·영업비밀·고객 정보·개인정보를 쓰지 않았습니다. 등장 기관은 공개된 실명 공공기관·기업뿐이고, 인물·사례는 없습니다.
-- `python scripts/check_samples.py` — 전화번호·이메일·주민번호·카드번호·API 키 모양을 스캔해 0건이어야 제출합니다. 발주처명 같은 금지어는 저장소에 올라가지 않는 `scripts/forbidden_terms.txt` 에 적어 함께 검사합니다.
+- `uv run python scripts/check_samples.py` — 전화번호·이메일·주민번호·카드번호·API 키 모양을 스캔해 0건이어야 제출합니다. 발주처명 같은 금지어는 저장소에 올라가지 않는 `scripts/forbidden_terms.txt` 에 적어 함께 검사합니다.
 - API 키는 `.env` 에서만 읽고 코드·리포트·로그·캐시에 남기지 않습니다(`tests/test_pipeline.py::test_key_never_written`).
 
 ## 기존 결과물과 이번 대회 기간 중 새로 만든 부분

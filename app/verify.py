@@ -86,11 +86,12 @@ def judge(client: LinerClient, claim: Claim, evidence: list[Evidence], *, as_of:
     return client.chat_json(system, user, purpose=f"판정 {claim.claim_id}")
 
 
-def verify_url_claim(claim: Claim, url_checker: Callable[[str], tuple[Optional[int], str]]) -> ClaimResult:
+def verify_url_claim(claim: Claim, url_checker: Callable[[str], tuple[Optional[int], str]],
+                     checked_on: str) -> ClaimResult:
     status, detail = url_checker(claim.text)
     ev = Evidence(evidence_id="E1", grade="A", source="http", title=f"HTTP 상태 확인: {detail}",
                   url=claim.text, hostname=rules.hostname_of(claim.text),
-                  published_date=date.today().isoformat(), snippet=f"HEAD/GET 결과 {detail}")
+                  published_date=checked_on, snippet=f"HEAD/GET 결과 {detail}")
     if status in (404, 410):
         return ClaimResult(**claim.model_dump(), verdict="CHANGED", change_kind="replaced", confidence=0.95,
                            current_value=f"HTTP {status} (링크 사망)",
@@ -111,7 +112,7 @@ def verify_claim(client: LinerClient, claim: Claim, *, as_of: str, doc_date: Opt
                  max_results: int, allow_knowledge: bool, allow_scholar: bool,
                  url_checker: Callable[[str], tuple[Optional[int], str]] = rules.check_url) -> ClaimResult:
     if claim.claim_type == "URL":
-        return verify_url_claim(claim, url_checker)
+        return verify_url_claim(claim, url_checker, as_of if client.offline_cache else date.today().isoformat())
 
     try:
         evidence = collect_evidence(client, claim, lang=lang, max_results=max_results,

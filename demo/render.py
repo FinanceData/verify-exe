@@ -1,8 +1,8 @@
 """video.html → mp4. 프레임마다 seek(t) 후 스크린샷을 ffmpeg 로 흘려 넣고, 내레이션 wav 를 장면 시각에 맞춰 섞는다.
 
 사용:
-  python demo/render.py --preview 5 30 90      # 특정 시점 PNG (demo/qa/)
-  python demo/render.py                         # dist/VERIFY-exe_demo.mp4
+  uv run --group media python demo/render.py --preview 5 30 90      # 특정 시점 PNG (demo/qa/)
+  uv run --group media python demo/render.py                         # dist/VERIFY-exe_demo.mp4
 """
 from __future__ import annotations
 

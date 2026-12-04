@@ -10,6 +10,10 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 
+# 동봉한 실측 응답 — --offline-cache 는 이 기록을 그날 기준일로 재현한다(프롬프트에 기준일이 들어가 캐시 키가 된다)
+RECORDED_CACHE = ROOT / "examples" / "cache"
+RECORDED_AS_OF = "2026-11-24"
+
 # ── Liner API 실측 단가 (2026-11-16 실호출, GET /credits/usage 대조) ─────────
 # 1 크레딧 = $0.000001
 PRICE_SEARCH_WEB = 0.001          # include_knowledge:false  → $1 / 1,000건

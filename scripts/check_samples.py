@@ -1,7 +1,7 @@
 """시연 문서 안전 점검 — 개인정보 패턴·금지어가 0건이어야 커밋/제출한다.
 
 금지어(발주처명 등)는 저장소에 올리지 않도록 gitignore 된 scripts/forbidden_terms.txt 에 한 줄씩 적는다.
-사용: python scripts/check_samples.py [경로 ...]   (기본: samples/)
+사용: uv run python scripts/check_samples.py [경로 ...]   (기본: samples/)
 """
 from __future__ import annotations
 

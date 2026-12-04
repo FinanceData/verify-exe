@@ -1,4 +1,4 @@
-"""기획서 PDF(A4 2쪽) 생성 — python docs/make_proposal.py → dist/VERIFY-exe_proposal.pdf"""
+"""기획서 PDF(A4 2쪽) 생성 — uv run --group media python docs/make_proposal.py → dist/VERIFY-exe_proposal.pdf"""
 from __future__ import annotations
 
 import json
